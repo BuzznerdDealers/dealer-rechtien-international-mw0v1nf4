@@ -250,17 +250,6 @@
               ]
             }
           }
-        },
-        {
-          "id": "bl-posts",
-          "type": "postsList",
-          "props": {
-            "heading": "Latest posts",
-            "count": 9,
-            "cta": {
-              "ctaId": "all-articles"
-            }
-          }
         }
       ]
     },

@@ -1,0 +1,97 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "pp-article",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "top"
+      },
+      "children": [
+        {
+          "id": "pp-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pp-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pp-crumbs",
+                  "type": "text",
+                  "props": {
+                    "text": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a>",
+                    "width": "full",
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "pp-article-widget",
+                  "type": "widget",
+                  "props": {
+                    "widget": "post-article"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pp-more",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "paper"
+      },
+      "children": [
+        {
+          "id": "pp-more-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pp-more-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pp-more-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "More from the blog",
+                    "headingLevel": 2,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "pp-more-feed",
+                  "type": "widget",
+                  "props": {
+                    "widget": "post-feed"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
