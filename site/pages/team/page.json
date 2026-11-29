@@ -76,7 +76,6 @@
       "props": {
         "sectionId": "team-directory",
         "values": {
-          "tagline": "Trucks, trailers, parts and service — one team across 11 locations.",
           "groups": [
             {
               "key": "executive",
