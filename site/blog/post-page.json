@@ -5,8 +5,8 @@
       "id": "pp-article",
       "type": "section",
       "props": {
-        "width": "boxed",
-        "paddingY": 8,
+        "width": "full",
+        "paddingY": 0,
         "anchor": "top"
       },
       "children": [
@@ -26,15 +26,6 @@
               },
               "children": [
                 {
-                  "id": "pp-crumbs",
-                  "type": "text",
-                  "props": {
-                    "text": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a>",
-                    "width": "full",
-                    "align": "left"
-                  }
-                },
-                {
                   "id": "pp-article-widget",
                   "type": "widget",
                   "props": {
@@ -52,7 +43,7 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 8,
+        "paddingY": 0,
         "background": "paper"
       },
       "children": [
@@ -75,7 +66,8 @@
                   "id": "pp-more-h",
                   "type": "heading",
                   "props": {
-                    "text": "More from the blog",
+                    "text": "More from Rechtien International Trucks",
+                    "eyebrow": "Keep reading",
                     "headingLevel": 2,
                     "align": "left"
                   }
@@ -85,6 +77,18 @@
                   "type": "widget",
                   "props": {
                     "widget": "post-feed"
+                  }
+                },
+                {
+                  "id": "pp-more-cta",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "all-blog-posts"
+                      }
+                    ],
+                    "align": "left"
                   }
                 }
               ]
