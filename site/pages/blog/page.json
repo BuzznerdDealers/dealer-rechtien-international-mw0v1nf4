@@ -91,14 +91,6 @@
       },
       "children": [
         {
-          "id": "bl-cats",
-          "type": "text",
-          "props": {
-            "text": "Service, Diagnostics, Fleet, Parts, Maintenance",
-            "width": "full"
-          }
-        },
-        {
           "id": "bl-latest-h",
           "type": "heading",
           "props": {

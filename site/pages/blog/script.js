@@ -6,9 +6,8 @@
    so the filters and the count cover every published post rather than the first page. Each card is
    that post's own title, featured image, category, date and excerpt, linked to its own address.
    Categories are the tags assigned to the posts in the Posts section. The filters offered are the names
-   typed in the page's hidden "bl-cats" text (Service, Diagnostics, Fleet, Parts, Maintenance), matched
-   to each post's own tags; clear that text and every tag the posts carry is offered instead. Nothing
-   about a post is written in here.
+   listed in `preset` below, matched to each post's own tags. The filters are off for now (the list is
+   empty); the code that builds and runs them is kept. Nothing about a post is written in here.
    If the posts cannot be loaded, the platform's own list is left on screen. */
 (function () {
   var section = document.querySelector('[data-bz-node="bl-latest"]');
@@ -23,8 +22,9 @@
   var PLACEHOLDER = '/images/post-placeholder.svg';
   var config = {};
   try { config = JSON.parse(widget.getAttribute('data-bz-config') || '{}') || {}; } catch (e) { config = {}; }
-  var presetNode = section.querySelector('[data-bz-node="bl-cats"]');
-  var preset = (presetNode ? presetNode.textContent : '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+  // Category filters are switched off for now. To turn them on, list the category names here, for example
+  // ['Service', 'Diagnostics', 'Fleet', 'Parts', 'Maintenance']; each must match a tag assigned to posts in Posts.
+  var preset = [];
 
   var posts = [];
   var state = { cat: '', page: 1 };
@@ -62,8 +62,6 @@
     posts.forEach(function (p) { labels(p).forEach(function (l) { if (!found[key(l)]) found[key(l)] = l; }); });
     var out = [], used = {};
     preset.forEach(function (l) { if (!used[key(l)]) { used[key(l)] = 1; out.push(found[key(l)] || l); } });
-    // With a list typed on the page, exactly that list is offered; with none, every category the posts carry.
-    if (!preset.length) Object.keys(found).sort().forEach(function (k) { out.push(found[k]); });
     return out;
   }
   function filtered() {
@@ -133,13 +131,16 @@
   loadAll().then(function (list) {
     if (!list.length) return;
     posts = list;
-    chips.appendChild(chip('All', ''));
-    categories().forEach(function (c) { chips.appendChild(chip(c, c)); });
+    // Filters are off while the list above is empty.
+    if (preset.length) {
+      chips.appendChild(chip('All', ''));
+      categories().forEach(function (c) { chips.appendChild(chip(c, c)); });
+    }
     var q = new URLSearchParams(location.search);
     var want = q.get('category');
     if (want) { var hit = categories().filter(function (c) { return key(c) === key(want); })[0]; if (hit) state.cat = hit; }
     var pg = parseInt(q.get('page') || '1', 10); if (pg > 0) state.page = pg;
-    headBlock.parentNode.insertBefore(chips, headBlock);
+    if (preset.length) headBlock.parentNode.insertBefore(chips, headBlock);
     (headBlock.querySelector('.bz-container') || headBlock).appendChild(count);
     widgetBlock.parentNode.insertBefore(grid, widgetBlock);
     widgetBlock.parentNode.insertBefore(empty, widgetBlock);

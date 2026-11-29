@@ -176,13 +176,12 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 /* ==========================================================================
    Blog listing: category filters, "Latest posts" heading with a live count, and the card grid
    (built by script.js from the posts in the Posts section). The platform's own post list stays
-   in the page as the fallback and is hidden once the cards below are ready. The filters
-   are the names typed in the "bl-cats" text on this page, matched to each post's own tags.
+   in the page as the fallback and is hidden once the cards below are ready. The filter
+   row is off for now (see script.js); its styles stay here.
    ========================================================================== */
 :root{--bl-red:#ee2d24;--bl-red-d:#d3241c;--bl-line:#d8d8d4;--bl-ink:#1a1a18}
 .bz-section[data-bz-node="bl-latest"]>.bz-container{max-width:1280px;padding-inline:var(--space-4)}
 .bz-section[data-bz-node="bl-latest"]{padding-block:var(--space-5) clamp(56px,6vw,88px)}
-[data-bz-node="bl-cats"]{display:none}
 [data-bl-ready] .bz-widget--post-feed{display:none!important}
 .bl-chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 var(--space-7,48px);padding-top:var(--space-5);border-top:1px solid #e3e3e0}
 .bl-chip{appearance:none;cursor:pointer;margin:0;height:38px;padding:0 16px;border:1px solid var(--bl-line);border-radius:0;background:#fff;color:var(--bl-ink);font:700 .8125rem/1 var(--font-body);letter-spacing:0;text-transform:none;white-space:nowrap;transition:border-color .16s ease,background-color .16s ease}
@@ -191,6 +190,7 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 .bl-chip.is-active{background:var(--bl-red);border-color:var(--bl-red);color:#fff}
 [data-bz-node="bl-latest-h"]>.bz-container{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;max-width:none;padding:0}
 [data-bz-node="bl-latest-h"]{padding-block:0 var(--space-5)}
+.bz-section[data-bz-node="bl-latest"]>.bz-container>[data-bz-node="bl-latest-h"]:first-of-type{padding-top:0}
 [data-bz-node="bl-latest-h"] h2{margin:0;font-size:clamp(1.75rem,2.9vw,2.375rem);line-height:1.05;letter-spacing:.005em;text-transform:uppercase;color:var(--bl-ink)}
 .bl-count{margin-left:auto;font:700 .6875rem/1.4 var(--font-body);letter-spacing:.14em;color:#6b6a66}
 .bl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch;margin:0;padding:0;list-style:none}
