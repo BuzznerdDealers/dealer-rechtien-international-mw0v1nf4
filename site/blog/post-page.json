@@ -29,7 +29,11 @@
                   "id": "pp-article-widget",
                   "type": "widget",
                   "props": {
-                    "widget": "post-article"
+                    "widget": "post-article",
+                    "config": {
+                      "showImage": true,
+                      "showAuthor": true
+                    }
                   }
                 }
               ]
