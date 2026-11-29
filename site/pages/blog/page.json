@@ -91,6 +91,15 @@
       },
       "children": [
         {
+          "id": "bl-latest-h",
+          "type": "heading",
+          "props": {
+            "text": "Latest posts",
+            "headingLevel": 2,
+            "align": "left"
+          }
+        },
+        {
           "id": "widget",
           "type": "widget",
           "props": {
