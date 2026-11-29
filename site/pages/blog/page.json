@@ -295,7 +295,7 @@
                   "id": "bl-ft-a-links",
                   "type": "text",
                   "props": {
-                    "text": "<a href=\"/blog/posts/as-is-advantage-customizing-pre-auction-trucks\">The “As-Is” Advantage: Customizing Pre-Auction Trucks for Your Specific Trade</a>\n\n<a href=\"/blog/posts/pre-auction-pricing-scale-your-fleet-under-20000\">Pre-Auction Pricing: How to Scale Your Fleet for Under $20,000</a>\n\n<a href=\"/store/inventory?condition=used\">Browse pre-owned and pre-auction inventory</a>",
+                    "text": "<a href=\"/blog/as-is-advantage-customizing-pre-auction-trucks\">The “As-Is” Advantage: Customizing Pre-Auction Trucks for Your Specific Trade</a>\n\n<a href=\"/blog/pre-auction-pricing-scale-your-fleet-under-20000\">Pre-Auction Pricing: How to Scale Your Fleet for Under $20,000</a>\n\n<a href=\"/store/inventory?condition=used\">Browse pre-owned and pre-auction inventory</a>",
                     "width": "full"
                   }
                 }

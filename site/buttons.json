@@ -525,7 +525,7 @@
   {
     "id": "all-articles",
     "label": "All articles",
-    "url": "/blog/posts",
+    "url": "/blog",
     "style": "link",
     "intent": "read-blog",
     "newTab": false,
