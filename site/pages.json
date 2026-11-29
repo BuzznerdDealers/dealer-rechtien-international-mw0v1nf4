@@ -847,5 +847,24 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "blog-tag",
+    "title": "Blog tag page",
+    "description": "Posts for one tag. Every tag uses this page.",
+    "path": "/blog/tag",
+    "out": "blog/tag/index.html",
+    "dir": "blog-tag",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": true
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Blog"
   }
 ]
