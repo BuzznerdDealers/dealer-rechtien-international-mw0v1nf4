@@ -52,7 +52,12 @@
                       "placeholder": "Search trucks, trailers and yard trucks…"
                     },
                     "snapshot": {
-                      "types": []
+                      "types": [
+                        {
+                          "slug": "truck",
+                          "label": "Truck"
+                        }
+                      ]
                     }
                   }
                 },
