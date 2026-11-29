@@ -4,7 +4,11 @@
   "status": "live",
   "system": true,
   "pdpContext": true,
-  "surfaces": ["pdp", "partsPdp", "page"],
+  "surfaces": [
+    "pdp",
+    "partsPdp",
+    "page"
+  ],
   "intent": "check-availability",
   "submitLabel": "Check availability",
   "successMessage": "Thanks — we will confirm availability shortly.",
@@ -14,22 +18,54 @@
     "text": "I agree to be contacted about this enquiry by phone, text or email."
   },
   "fields": [
-    { "id": "ca-name", "type": "full_name", "label": "Full name", "required": true },
-    { "id": "ca-email", "type": "email", "label": "Email", "required": true },
-    { "id": "ca-phone", "type": "phone", "label": "Phone", "required": false },
+    {
+      "id": "ca-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "ca-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "ca-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
     {
       "id": "ca-when",
       "type": "dropdown",
       "label": "When do you need it?",
       "required": false,
       "options": [
-        { "value": "asap", "label": "As soon as possible" },
-        { "value": "30", "label": "Within 30 days" },
-        { "value": "90", "label": "Within 90 days" },
-        { "value": "browsing", "label": "Just browsing" }
+        {
+          "value": "asap",
+          "label": "As soon as possible"
+        },
+        {
+          "value": "30",
+          "label": "Within 30 days"
+        },
+        {
+          "value": "90",
+          "label": "Within 90 days"
+        },
+        {
+          "value": "browsing",
+          "label": "Just browsing"
+        }
       ]
     },
-    { "id": "ca-message", "type": "paragraph", "label": "Anything we should know?", "required": false }
+    {
+      "id": "ca-message",
+      "type": "paragraph",
+      "label": "Anything we should know?",
+      "required": false
+    }
   ],
   "notifications": [
     {
@@ -37,9 +73,12 @@
       "name": "Default",
       "logic": "AND",
       "rules": [],
-      "targetType": "role",
+      "targetType": "email",
       "roleId": "salesperson",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "contactName": "av",
+      "email": "av@buzznerd.com"
     }
-  ]
+  ],
+  "updatedAt": "2026-11-29T17:18:02.406Z"
 }
