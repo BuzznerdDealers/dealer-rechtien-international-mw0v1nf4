@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "basePath": "/blog/posts",
+  "basePath": "/blog",
   "title": "All articles",
   "description": "Every post from Rechtien International Trucks."
 }
