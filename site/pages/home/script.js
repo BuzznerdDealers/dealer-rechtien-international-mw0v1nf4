@@ -1,9 +1,14 @@
 /* Home hero: an autoplaying, muted, looping YouTube video behind the hero content.
  *
- * Why a script: the hero's native `backgroundVideo` only takes an uploaded mp4/webm file, and a
- * YouTube link can't be one. This builds the player on the page instead, and it is written so
- * the page is already correct without it: the hero photo (the section's own background image)
- * is what shows first, in the Design canvas, with JS off, and whenever the video cannot play.
+ * The link is the hero's own Background video > SRC field in the dashboard (Section settings),
+ * and its Poster field is the fallback photo. Change either there; nothing here needs editing.
+ *
+ * Why a script: the renderer's native background video only plays an uploaded mp4/webm file, so
+ * for a YouTube link it emits a <video> the browser cannot play. This reads that link, discards
+ * the dead <video>, and builds the real player instead. If the field holds an uploaded file
+ * instead, this does nothing and the native background video plays it. The page is correct
+ * without the script: the poster photo is what shows first, in the Design canvas, with JS off,
+ * and whenever the video cannot play.
  *
  * Loading, in the order it protects the page:
  *   1. Nothing is requested until the page has finished loading and the browser is idle, so the
@@ -16,11 +21,23 @@
  *   4. It pauses when the hero scrolls out of view and resumes when it returns.
  */
 (function () {
-  var VIDEO_ID = 'PtBG7HDH8iA';
   var ORIGIN = 'https://www.youtube-nocookie.com';
 
   var hero = document.querySelector('[data-bz-node="hero"]');
   if (!hero) return;
+
+  var dead = hero.querySelector('video.bz-section__bgvideo');
+  var link = (dead && dead.getAttribute('src')) || '';
+  var match = link.match(
+    /^https?:\/\/(?:www\.|m\.)?(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/i
+  );
+  if (!match) return; // empty, or an uploaded file the native background video plays itself
+  var VIDEO_ID = match[1];
+
+  // A web page is not a video: stop the browser fetching the watch page as one.
+  dead.removeAttribute('src');
+  dead.load();
+  dead.parentNode.removeChild(dead);
 
   var conn = navigator.connection || {};
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;

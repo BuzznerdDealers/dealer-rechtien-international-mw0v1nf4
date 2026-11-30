@@ -9,7 +9,11 @@
         "paddingY": 0,
         "align": "center",
         "background": "ink",
-        "minHeight": "full"
+        "minHeight": "full",
+        "backgroundVideo": {
+          "src": "https://www.youtube.com/watch?v=PtBG7HDH8iA",
+          "poster": "/images/hero-truck.jpg"
+        }
       },
       "children": [
         {
