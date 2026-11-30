@@ -8,10 +8,6 @@
         "width": "wide",
         "paddingY": 0,
         "align": "center",
-        "backgroundVideo": {
-          "src": "https://www.youtube.com/watch?v=PtBG7HDH8iA",
-          "title": "4c2d3ed0-bc74-4e8a-90e6-c77b7d8b5737_6741-1-1.mov"
-        },
         "background": "ink",
         "minHeight": "full"
       },
@@ -72,6 +68,77 @@
                     "layout": "horizontal",
                     "depth": 1,
                     "align": "center"
+                  }
+                },
+                {
+                  "id": "hero-watch",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "watch-video"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/hero-truck.jpg",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center",
+          "background": "#151515"
+        }
+      }
+    },
+    {
+      "id": "watch",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "ink",
+        "paddingY": 8,
+        "anchor": "watch-video"
+      },
+      "children": [
+        {
+          "id": "watch-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "watch-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "watch-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "See Rechtien International in action",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "watch-video",
+                  "type": "video",
+                  "props": {
+                    "video": {
+                      "src": "https://www.youtube.com/watch?v=PtBG7HDH8iA",
+                      "title": "Rechtien International Trucks"
+                    },
+                    "width": "full"
                   }
                 }
               ]
