@@ -80,7 +80,6 @@ main .bz-section--bg-ink .bz-text p{color:rgba(255,255,255,.9)}
 [data-bz-node="story-photo-cap"] p{font-size:.75rem!important;color:var(--muted)!important;margin:10px 0 0!important}
 /* ---- Owner message: dark feature band ------------------------------------------------------ */
 .bz-section[data-bz-node="owner"]{background:#151515;padding-block:clamp(72px,8vw,120px)}
-[data-bz-node="owner"] .bz-container{max-width:640px}
 [data-bz-node="owner-h"] h2{font-size:clamp(1.5rem,2.6vw,2.25rem)}
 [data-bz-node="owner"] .bz-text p{font-size:.875rem;line-height:1.9}
 /* ---- Glance: grey band, dark card + narrative ----------------------------------------------- */

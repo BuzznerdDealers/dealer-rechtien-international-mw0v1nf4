@@ -326,7 +326,7 @@
                   "props": {
                     "text": "A MESSAGE FROM THE MANAGING DIRECTOR",
                     "headingLevel": 2,
-                    "align": "left",
+                    "align": "center",
                     "eyebrow": "Rechtien International Trucks and Carolina International Trucks"
                   }
                 },
@@ -335,7 +335,7 @@
                   "type": "text",
                   "props": {
                     "text": "Today's transportation industry demands more than just providing tough, dependable, medium and heavy-duty trucks. It demands comprehensive service and a parts inventory that keeps downtime to a minimum and keeps you on the road.",
-                    "align": "left",
+                    "align": "center",
                     "width": "full"
                   }
                 },
@@ -344,7 +344,7 @@
                   "type": "text",
                   "props": {
                     "text": "Since Rechtien International Trucks and Carolina International Trucks's inception in 1981, our business philosophy has been one of complete service for all your business needs. You can expect a professional, knowledgeable staff that is capable of meeting your business needs. We are not only dedicated to exceeding customers' expectations — we are here to deliver transportation solutions for all your business needs.",
-                    "align": "left",
+                    "align": "center",
                     "width": "full"
                   }
                 },
@@ -353,7 +353,7 @@
                   "type": "heading",
                   "props": {
                     "headingLevel": 5,
-                    "align": "left",
+                    "align": "center",
                     "text": "CARLOS CURRLIN"
                   }
                 }
