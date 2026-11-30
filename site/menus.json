@@ -190,12 +190,12 @@
               "ref": null,
               "url": "https://ottawatruckscenter.com/inventory/",
               "newTab": false,
+              "showIcon": true,
               "icon": {
                 "src": "https://vendure.ai4dealerships.com/assets/source/fb/export-header.png",
                 "tint": true
               },
-              "children": [],
-              "showIcon": true
+              "children": []
             },
             {
               "id": "nb-east",
@@ -579,7 +579,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "showIcon": false
         },
         {
           "id": "item-9",
