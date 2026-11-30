@@ -105,7 +105,7 @@
               "id": "intro-col",
               "type": "column",
               "props": {
-                "span": 8
+                "span": 12
               },
               "children": [
                 {
@@ -113,7 +113,7 @@
                   "type": "text",
                   "props": {
                     "text": "International® Financial is your trusted partner for simple, transparent, and flexible financing solutions tailored for the transportation market. Backed by decades of industry experience, we make it easy to secure the right loans or leases — whether you are purchasing new, used, on-highway, vocational, or bus products.",
-                    "align": "left",
+                    "align": "center",
                     "width": "full"
                   }
                 },
@@ -122,7 +122,7 @@
                   "type": "text",
                   "props": {
                     "text": "We deliver a customer-first experience with fast credit decisions, competitive options, and a dedicated team that understands the transportation industry. From seasonal and skip-payment structures to specialized commercial financing, International Financial helps ensure your business has the support it needs to keep moving forward.",
-                    "align": "left",
+                    "align": "center",
                     "width": "full"
                   }
                 },
@@ -131,7 +131,7 @@
                   "type": "text",
                   "props": {
                     "text": "Rechtien International Trucks and Carolina International Trucks provides financing for its customers through a large variety of options, with competitive loans and leases at terms from 12–72 months, and an online credit application that makes the process simple and quick. Once your application is submitted, you will be contacted to discuss your options.",
-                    "align": "left",
+                    "align": "center",
                     "width": "full"
                   }
                 },
@@ -140,7 +140,7 @@
                   "type": "text",
                   "props": {
                     "text": "Rechtien International Trucks and Carolina International Trucks has you covered whether you are looking for financing or prefer to explore leasing. As your business grows and your fleet expands, flexible financing solutions become essential — and for businesses seeking driving power without ownership commitments, our semi-truck leasing options offer flexibility and scalability.",
-                    "align": "left",
+                    "align": "center",
                     "width": "full"
                   }
                 }

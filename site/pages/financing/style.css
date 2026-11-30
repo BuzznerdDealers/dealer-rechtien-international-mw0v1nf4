@@ -55,7 +55,7 @@ main .bz-section--bg-ink .bz-text p{color:rgba(255,255,255,.9)}
 [data-bz-node="hero-lede"] p{color:#fff!important;font-size:1rem!important;line-height:1.75;max-width:40rem;margin:0 auto!important}
 /* ---- Intro: narrow copy column -------------------------------------------------------- */
 main .bz-section.bz-section[data-bz-node="intro"][data-bz-type]{padding-block:clamp(56px,6vw,88px) clamp(32px,4vw,48px)}
-[data-bz-node="intro"] .bz-text p{font-size:.9375rem;line-height:1.85;max-width:46rem}
+[data-bz-node="intro"] .bz-text p{font-size:.9375rem;line-height:1.85;max-width:none}
 /* ---- Stat cards: three dark cards -------------------------------------------------------- */
 main .bz-section.bz-section[data-bz-node="stats"][data-bz-type]{padding-block:0 clamp(56px,6vw,88px)}
 [data-bz-node="stats-band"]{background:transparent!important;padding:0!important}
