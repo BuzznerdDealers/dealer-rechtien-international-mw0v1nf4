@@ -69,7 +69,7 @@
                     "items": [
                       {
                         "ctaId": "schedule-mobile-service",
-                        "url": "#schedule"
+                        "url": "#schedulemobile"
                       },
                       {
                         "ctaId": "rental-lease-inquiry"
@@ -338,7 +338,7 @@
                     "items": [
                       {
                         "ctaId": "schedule-mobile-service",
-                        "url": "#schedule"
+                        "url": "#schedulemobile"
                       },
                       {
                         "ctaId": "lease-rental-page",
@@ -460,7 +460,7 @@
       "props": {
         "width": "boxed",
         "paddingY": 8,
-        "anchor": "schedule"
+        "anchor": "schedulemobile"
       },
       "children": [
         {
