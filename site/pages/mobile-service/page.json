@@ -364,7 +364,8 @@
       "props": {
         "width": "full",
         "paddingY": 0,
-        "background": "paper"
+        "background": "paper",
+        "anchor": "schedulemobile"
       },
       "children": [
         {
@@ -459,8 +460,7 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 8,
-        "anchor": "schedulemobile"
+        "paddingY": 8
       },
       "children": [
         {
