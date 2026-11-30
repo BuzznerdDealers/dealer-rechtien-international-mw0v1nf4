@@ -730,7 +730,8 @@
                     "align": "left",
                     "items": [
                       {
-                        "ctaId": "book-service"
+                        "ctaId": "book-service",
+                        "url": "/service#appointment"
                       },
                       {
                         "ctaId": "shop-parts",
