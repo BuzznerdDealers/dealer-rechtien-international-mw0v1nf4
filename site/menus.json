@@ -482,6 +482,7 @@
                   "ref": null,
                   "url": "https://ottawatruckscenter.com/inventory/",
                   "newTab": true,
+                  "showIcon": false,
                   "icon": null,
                   "children": []
                 }
@@ -893,6 +894,7 @@
                   "ref": null,
                   "url": "https://www.ebay.com/str/rechtienintl",
                   "newTab": true,
+                  "showIcon": false,
                   "icon": null,
                   "children": []
                 }
@@ -1173,6 +1175,7 @@
                   "ref": null,
                   "url": "https://www.idealease.com/safety-compliance/safety-bulletins",
                   "newTab": true,
+                  "showIcon": false,
                   "icon": null,
                   "children": []
                 }
