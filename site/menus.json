@@ -1245,9 +1245,9 @@
         {
           "id": "hl-parts",
           "label": "Parts Store",
-          "type": "inventory",
-          "ref": "parts",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/parts",
           "newTab": false,
           "icon": null,
           "children": []
