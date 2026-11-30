@@ -857,9 +857,9 @@
                 {
                   "id": "hn-prt-order",
                   "label": "Order Parts Online",
-                  "type": "inventory",
-                  "ref": "parts",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/parts/#onlineparts",
                   "newTab": false,
                   "icon": null,
                   "children": []
