@@ -373,74 +373,117 @@
       },
       "children": [
         {
-          "id": "row",
+          "id": "glance-head-row",
           "type": "row",
           "props": {
-            "gap": 6
+            "gap": 0,
+            "stackOn": "never"
           },
           "children": [
             {
-              "id": "column",
+              "id": "glance-head-col",
               "type": "column",
               "props": {
                 "span": 12
               },
               "children": [
                 {
-                  "id": "row-2",
-                  "type": "row",
+                  "id": "glance-h",
+                  "type": "heading",
                   "props": {
-                    "gap": 6
-                  },
-                  "children": [
-                    {
-                      "id": "column-2",
-                      "type": "column",
-                      "props": {
-                        "span": 12
+                    "text": "Why choose us?",
+                    "headingLevel": 2,
+                    "align": "center",
+                    "eyebrow": "At a glance"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glance-stats-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "glance-stats-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "glance-stats-band",
+                  "type": "statBand",
+                  "props": {
+                    "stats": [
+                      {
+                        "value": "11",
+                        "label": "Dealership locations across South Florida and South Carolina"
                       },
-                      "children": [
-                        {
-                          "id": "glance-row",
-                          "type": "row",
-                          "props": {
-                            "stackOn": "tablet",
-                            "align": "start",
-                            "gap": 7
-                          },
-                          "children": [
-                            {
-                              "id": "glance-card",
-                              "type": "column",
-                              "props": {
-                                "span": 10
-                              },
-                              "children": [
-                                {
-                                  "id": "glance-h",
-                                  "type": "heading",
-                                  "props": {
-                                    "text": "Why choose us?",
-                                    "headingLevel": 2,
-                                    "align": "left"
-                                  }
-                                },
-                                {
-                                  "id": "glance-t",
-                                  "type": "text",
-                                  "props": {
-                                    "text": "11 dealership locations across South Florida and South Carolina.\n\nMore than four decades of experience in South Florida, since 1981.\n\nA history since 1992 as the largest commercial truck dealer in South Carolina.\n\nComprehensive truck sales and service for medium, heavy and severe service trucks.\n\nMultiple commercial vehicle brands: International, IC Bus, Kalmar Ottawa and Hino Trucks, plus East, Summit and Dorsey Trailers.\n\nParts and maintenance support, including more than 130 service bays and mobile maintenance services at Rechtien International Trucks and Carolina International Trucks.\n\nLeasing and rental options, including Idealease at Rechtien International Trucks and Carolina International Trucks.\n\nExperienced dealership teams — our South Carolina dealerships alone have more than 270 employees.\n\n",
-                                    "align": "left",
-                                    "width": "full"
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
+                      {
+                        "value": "40+",
+                        "label": "Years of experience in South Florida, since 1981"
+                      },
+                      {
+                        "value": "130+",
+                        "label": "Service bays, with parts and mobile maintenance support"
+                      },
+                      {
+                        "value": "270+",
+                        "label": "Employees at our South Carolina dealerships alone"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glance-grid-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "glance-grid-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "glance-list",
+                  "type": "list",
+                  "props": {
+                    "headingLevel": 3,
+                    "columns": 4,
+                    "items": [
+                      {
+                        "label": "Largest in South Carolina",
+                        "desc": "A history since 1992 as the largest commercial truck dealer in South Carolina."
+                      },
+                      {
+                        "label": "Sales and service",
+                        "desc": "Comprehensive truck sales and service for medium, heavy and severe service trucks."
+                      },
+                      {
+                        "label": "Multiple brands",
+                        "desc": "Multiple commercial vehicle brands: International, IC Bus, Kalmar Ottawa and Hino Trucks, plus East, Summit and Dorsey Trailers."
+                      },
+                      {
+                        "label": "Leasing and rental",
+                        "desc": "Leasing and rental options, including Idealease at Rechtien International Trucks and Carolina International Trucks."
+                      }
+                    ]
+                  }
                 }
               ]
             }
