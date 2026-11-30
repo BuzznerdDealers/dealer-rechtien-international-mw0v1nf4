@@ -458,6 +458,7 @@
                   "label": "New Truck",
                   "type": "inventory",
                   "ref": "inventory/truck?fvid=785",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -467,6 +468,7 @@
                   "label": "Used Truck",
                   "type": "inventory",
                   "ref": "inventory/truck?fvid=704",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1189,7 +1191,7 @@
           "label": "Privacy",
           "type": "url",
           "ref": null,
-          "url": "/privacy",
+          "url": "/#",
           "newTab": false,
           "icon": null,
           "children": []
@@ -1199,17 +1201,7 @@
           "label": "Terms & Conditions",
           "type": "url",
           "ref": null,
-          "url": "/terms",
-          "newTab": false,
-          "icon": null,
-          "children": []
-        },
-        {
-          "id": "nl-policies",
-          "label": "Policies",
-          "type": "url",
-          "ref": null,
-          "url": "/policies",
+          "url": "/#",
           "newTab": false,
           "icon": null,
           "children": []
