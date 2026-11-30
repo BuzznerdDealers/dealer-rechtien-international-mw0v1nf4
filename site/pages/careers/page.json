@@ -194,7 +194,7 @@
                   "id": "op-a-co",
                   "type": "text",
                   "props": {
-                    "text": "Rechtien International Trucks and Carolina International Trucks - Florida",
+                    "text": "Rechtien International Trucks - Florida",
                     "align": "left",
                     "width": "full"
                   }
@@ -263,7 +263,7 @@
                   "id": "text",
                   "type": "text",
                   "props": {
-                    "text": "Rechtien International Trucks and Carolina International Trucks - Carolina",
+                    "text": "Carolina International Trucks - Carolina",
                     "align": "left",
                     "width": "full"
                   }
