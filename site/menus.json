@@ -189,12 +189,9 @@
               "type": "url",
               "ref": null,
               "url": "https://ottawatruckscenter.com/inventory/",
-              "newTab": false,
+              "newTab": true,
               "showIcon": true,
-              "icon": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/fb/export-header.png",
-                "tint": true
-              },
+              "icon": null,
               "children": []
             },
             {
