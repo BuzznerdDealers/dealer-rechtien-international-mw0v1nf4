@@ -304,7 +304,7 @@ ${custom.css ? `<style data-bz-custom>${custom.css}</style>\n` : ''}<style>${pag
   analyticsPage,
 )}${extraHead}${custom.headEnd ? `\n${custom.headEnd}` : ''}
 </head>
-<body data-bz-prefix="${esc(storefrontPrefix)}">${custom.bodyStart ? `\n${custom.bodyStart}` : ''}
+<body data-bz-prefix="${esc(storefrontPrefix)}"${config.seo.titleTemplate ? ` data-bz-title-template="${esc(config.seo.titleTemplate)}"` : ''}>${custom.bodyStart ? `\n${custom.bodyStart}` : ''}
 ${linkifyContacts(chrome.header || '')}
 <main>
 ${linkifyContacts(bodyHtml)}

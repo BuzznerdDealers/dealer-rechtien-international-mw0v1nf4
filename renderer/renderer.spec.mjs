@@ -443,6 +443,35 @@ test('button fields style the button, not the block that places it', () => {
   );
 });
 
+test('type set on a Text or Heading block reaches its words, past blocks.css', () => {
+  const css = compileNodeStyles([
+    { id: 't1', type: 'text', props: {}, styles: { base: { fontSize: 22, lineHeight: 1.8 }, mobile: { fontSize: 18 } } },
+    { id: 'h1', type: 'heading', props: {}, styles: { base: { fontSize: 56, fontWeight: '400', letterSpacing: -1 } } },
+  ]);
+  // blocks.css sizes `.bz-block p` and `.bz-block h2` directly, so the wrapper's own
+  // font-size never showed: the words need a rule of their own.
+  assert.match(
+    css,
+    /\[data-bz-node="t1"\]\[data-bz-node\] :is\(h1, h2, h3, h4, h5, h6, p\):not\(\.bz-eyebrow\)\{font-size:22px;line-height:1\.8\}/,
+  );
+  assert.match(
+    css,
+    /@media \(max-width: 640px\)\{.*\[data-bz-node="t1"\]\[data-bz-node\] :is\([^)]*\):not\(\.bz-eyebrow\)\{font-size:18px\}/,
+  );
+  assert.match(css, /\[data-bz-node="h1"\]\[data-bz-node\] :is\([^)]*\):not\(\.bz-eyebrow\)\{font-size:56px;font-weight:400;letter-spacing:-1px\}/);
+});
+
+test('type set on a section or hero stays on the node, keeping its heading hierarchy', () => {
+  const css = compileNodeStyles([
+    { id: 'sec', type: 'section', props: {}, styles: { base: { fontSize: 20 } } },
+    { id: 'hero', type: 'hero', props: {}, styles: { base: { fontSize: 20 } } },
+  ]);
+  assert.equal(
+    css,
+    '[data-bz-node="sec"][data-bz-node]{font-size:20px}\n[data-bz-node="hero"][data-bz-node]{font-size:20px}',
+  );
+});
+
 test('a document that targets nothing compiles to one rule per node, as before', () => {
   const css = compileNodeStyles([
     { id: 'plain', type: 'section', props: {}, styles: { base: { paddingTop: 32, radius: 8 } } },

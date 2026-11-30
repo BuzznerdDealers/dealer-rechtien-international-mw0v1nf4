@@ -471,6 +471,62 @@
     document.dispatchEvent(new CustomEvent('bz:post-ready', { detail: { found: false } }));
   }
 
+  /**
+   * The post's own head. One shell serves every post, so it was built with the blog's title,
+   * description and canonical (`/blog`); each is replaced here with the post's, so a search
+   * engine sees this post rather than a copy of the blog index. The post's Search & sharing
+   * settings win (the same fields a page has); empty ones fall back to the post's title,
+   * excerpt and featured image. Absolute addresses use the site's own origin, read from the
+   * shell's canonical, so a preview domain never becomes the canonical.
+   */
+  function postHead(data) {
+    var seo = data.seo && typeof data.seo === 'object' ? data.seo : {};
+    var title = seo.title || data.title;
+    var template = document.body.getAttribute('data-bz-title-template');
+    var fullTitle = template ? template.replace('%s', title) : title;
+    var desc = seo.description || data.excerpt;
+    var canonicalTag = document.head.querySelector('link[rel="canonical"]');
+    var origin = location.origin;
+    try {
+      if (canonicalTag) origin = new URL(canonicalTag.getAttribute('href')).origin;
+    } catch (e) {
+      /* a relative or missing canonical: this page's own origin */
+    }
+    var url = origin + location.pathname;
+    var abs = function (src) {
+      try {
+        return new URL(src, origin + '/').href;
+      } catch (e) {
+        return src;
+      }
+    };
+    var image = seo.ogImage || (data.image && data.image.src);
+
+    document.title = fullTitle;
+    if (!canonicalTag) {
+      canonicalTag = document.createElement('link');
+      canonicalTag.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalTag);
+    }
+    canonicalTag.setAttribute('href', url);
+    setMeta('name', 'description', desc);
+    setMeta('property', 'og:title', fullTitle);
+    setMeta('property', 'og:description', desc);
+    setMeta('property', 'og:url', url);
+    setMeta('property', 'og:type', 'article');
+    setMeta('name', 'twitter:title', fullTitle);
+    setMeta('name', 'twitter:description', desc);
+    if (image) {
+      setMeta('property', 'og:image', abs(image));
+      setMeta('name', 'twitter:image', abs(image));
+    }
+    var keywords = (Array.isArray(seo.keywords) ? seo.keywords : [])
+      .map(function (k) { return String(k).trim(); })
+      .filter(Boolean);
+    if (keywords.length) setMeta('name', 'keywords', keywords.join(', '));
+    if (seo.noindex) setMeta('name', 'robots', 'noindex,nofollow');
+  }
+
   function renderArticle(node, data, config) {
     if (!data || !data.found) {
       notFound(node);
@@ -505,13 +561,7 @@
     var body = el('div', 'bz-postbody');
     node.appendChild(body);
 
-    document.title = data.title;
-    var desc = (data.seo && data.seo.description) || data.excerpt;
-    setMeta('name', 'description', desc);
-    setMeta('property', 'og:title', (data.seo && data.seo.title) || data.title);
-    setMeta('property', 'og:description', desc);
-    if (data.image && data.image.src) setMeta('property', 'og:image', data.image.src);
-    if (data.seo && data.seo.noindex) setMeta('name', 'robots', 'noindex');
+    postHead(data);
 
     var root = document.documentElement;
     root.setAttribute('data-bz-post-slug', data.slug);
