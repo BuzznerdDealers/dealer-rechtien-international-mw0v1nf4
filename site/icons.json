@@ -5,8 +5,53 @@
     "search": {
       "src": "https://vendure.ai4dealerships.com/assets/source/98/international_icon_search_black.svg"
     },
+    "save": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/e9/international_icon_favorite_black.svg"
+    },
+    "saved": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/40/international_icon_favorite-filled_black.svg"
+    },
+    "compare": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/c0/international_icon_check_black.svg"
+    },
+    "close": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/f3/international_icon_cross_black.svg"
+    },
+    "expand": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/2f/international_icon_caret-right_black.svg"
+    },
+    "collapse": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/e5/international_icon_caret-up_black.svg"
+    },
+    "prev": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/24/international_icon_arrow-left_black.svg"
+    },
+    "next": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/40/international_icon_arrow-right_black.svg"
+    },
+    "arrow-left": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/24/international_icon_arrow-left_black.svg"
+    },
+    "arrow-right": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/40/international_icon_arrow-right_black.svg"
+    },
     "external": {
       "src": "https://vendure.ai4dealerships.com/assets/source/35/1167424-200__02.png"
+    },
+    "location": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/e0/international_icon_current-location_black.svg"
+    },
+    "print": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/97/international_icon_print_black.svg"
+    },
+    "chevron-down": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/c4/international_icon_arrow-down_black.svg"
+    },
+    "photo-prev": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/24/international_icon_arrow-left_black.svg"
+    },
+    "photo-next": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/40/international_icon_arrow-right_black.svg"
     }
   }
 }
