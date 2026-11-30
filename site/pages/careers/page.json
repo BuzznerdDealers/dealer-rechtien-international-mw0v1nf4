@@ -76,7 +76,8 @@
                       },
                       {
                         "ctaId": "careers-talent",
-                        "style": "secondary"
+                        "style": "secondary",
+                        "url": "/team"
                       }
                     ]
                   }
@@ -243,7 +244,8 @@
                     "items": [
                       {
                         "ctaId": "careers-apply",
-                        "style": "primary"
+                        "style": "primary",
+                        "url": "/contact"
                       }
                     ]
                   }
@@ -316,7 +318,8 @@
                     "items": [
                       {
                         "ctaId": "careers-apply",
-                        "style": "primary"
+                        "style": "primary",
+                        "url": "/contact"
                       }
                     ]
                   }
@@ -633,11 +636,13 @@
                     "items": [
                       {
                         "ctaId": "careers-apply",
-                        "style": "primary"
+                        "style": "primary",
+                        "url": "/contact"
                       },
                       {
                         "ctaId": "careers-talent",
-                        "style": "secondary"
+                        "style": "secondary",
+                        "url": "/team"
                       }
                     ]
                   }
