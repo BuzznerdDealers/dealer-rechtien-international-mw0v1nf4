@@ -31,7 +31,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -253,7 +253,7 @@
                     "widget": "hours",
                     "config": {},
                     "snapshot": {
-                      "location": "Maimi",
+                      "location": "Miami",
                       "department": "Sales",
                       "hours": [
                         {
@@ -928,7 +928,7 @@
     }
   ],
   "locationSnapshots": {
-    "maimi": {
+    "miami": {
       "head": {
         "snapshots": {
           "ls-map": {
@@ -937,7 +937,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -1121,9 +1121,9 @@
           "rooftop": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
               "href": null,
               "streetAddress": "7227 NW 74th Ave",
@@ -1366,7 +1366,7 @@
       },
       "hours-list": {
         "snapshot": {
-          "location": "Maimi",
+          "location": "Miami",
           "department": "Sales",
           "hours": [
             {
@@ -1656,9 +1656,9 @@
           "rooftop": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
               "href": null,
               "streetAddress": "7227 NW 74th Ave",
@@ -1905,9 +1905,9 @@
           "rooftop": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
               "href": null,
               "streetAddress": "7227 NW 74th Ave",
@@ -4462,7 +4462,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -5440,11 +5440,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -7812,7 +7812,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -9029,11 +9029,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -11337,7 +11337,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -12554,11 +12554,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -14862,7 +14862,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -16079,11 +16079,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -18387,7 +18387,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -19365,11 +19365,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -21737,7 +21737,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -22715,11 +22715,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -25087,7 +25087,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -26543,11 +26543,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -28787,7 +28787,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -30004,11 +30004,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -32312,7 +32312,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -33768,11 +33768,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -36012,7 +36012,7 @@
                 "id": "18",
                 "name": "Miami",
                 "subtitle": "",
-                "slug": "maimi",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
@@ -36990,11 +36990,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": ",FL",
@@ -39356,8 +39356,8 @@
   },
   "locations": [
     {
-      "slug": "maimi",
-      "name": "Maimi",
+      "slug": "miami",
+      "name": "Miami",
       "city": "Miami",
       "region": ",FL",
       "streetAddress": "7227 NW 74th Ave",
