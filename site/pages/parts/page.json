@@ -68,7 +68,8 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "order-parts"
+                        "ctaId": "order-parts",
+                        "url": "#onlineparts"
                       },
                       {
                         "ctaId": "request-parts"
@@ -487,9 +488,6 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "explore-parts-catalog"
-                      },
-                      {
                         "ctaId": "request-parts"
                       }
                     ],
@@ -555,7 +553,8 @@
                       },
                       {
                         "ctaId": "order-parts",
-                        "style": "link"
+                        "style": "link",
+                        "url": "#onlineparts"
                       }
                     ],
                     "align": "left"
@@ -1261,7 +1260,8 @@
                       },
                       {
                         "ctaId": "request-parts",
-                        "style": "link"
+                        "style": "link",
+                        "url": "#onlineparts"
                       }
                     ],
                     "align": "left"
@@ -1444,7 +1444,8 @@
       "type": "section",
       "props": {
         "width": "full",
-        "paddingY": 0
+        "paddingY": 0,
+        "anchor": "onlineparts"
       },
       "children": [
         {
@@ -2126,7 +2127,8 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "order-parts"
+                        "ctaId": "order-parts",
+                        "url": "#onlineparts"
                       },
                       {
                         "ctaId": "request-parts"
