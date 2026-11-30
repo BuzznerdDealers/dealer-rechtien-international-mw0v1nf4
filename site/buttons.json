@@ -954,14 +954,5 @@
     "intent": "contact",
     "newTab": false,
     "active": true
-  },
-  {
-    "id": "watch-video",
-    "label": "Watch video",
-    "url": "#watch-video",
-    "style": "secondary",
-    "intent": "watch-video",
-    "newTab": false,
-    "active": true
   }
 ]

@@ -31,6 +31,18 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 .bz-section[data-bz-node="hero"]{min-height:clamp(600px,54vw,830px);display:flex;flex-direction:column;justify-content:center;padding:96px 0 72px;color:#fff;isolation:isolate}
 .bz-section[data-bz-node="hero"]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,14,.62) 0%,rgba(8,10,14,.38) 55%,rgba(8,10,14,.5) 100%)}
 [data-bz-node="hero"] .bz-container{max-width:920px}
+/* Background video (script.js). Sits under the gradient above (z -1) and over the hero photo, which
+   is the fallback. Hidden until the player reports it is playing, so a blocked autoplay shows the
+   photo, never a play button. Cover-fit without distortion: the 16:9 player is sized to be at
+   least as wide AND as tall as the hero, centred, and the wrapper crops the rest. It is scaled up
+   15% so YouTube's own title and logo strips fall outside the visible band. */
+.bz-herobg{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .9s ease;container-type:size}
+.bz-herobg.is-playing{opacity:1}
+.bz-herobg iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:0;pointer-events:none;
+  width:calc(max(100vw,177.78vh) * 1.15);height:calc(max(100vh,56.25vw) * 1.15)}
+@supports (width:1cqw){.bz-herobg iframe{width:calc(max(100cqw,177.78cqh) * 1.15);height:calc(max(100cqh,56.25cqw) * 1.15)}}
+@media (prefers-reduced-motion:reduce){.bz-herobg{display:none}}
+
 [data-bz-node="hero-h"] .bz-eyebrow{color:#fff;letter-spacing:.2em;margin-bottom:var(--space-4)}
 [data-bz-node="hero-h"] h1{color:#fff;margin:0 auto;max-width:18em;text-wrap:wrap}
 [data-bz-node="hero-search"]{padding-block:var(--space-5) var(--space-4)}

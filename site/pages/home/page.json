@@ -69,18 +69,6 @@
                     "depth": 1,
                     "align": "center"
                   }
-                },
-                {
-                  "id": "hero-watch",
-                  "type": "buttons",
-                  "props": {
-                    "items": [
-                      {
-                        "ctaId": "watch-video"
-                      }
-                    ],
-                    "align": "center"
-                  }
                 }
               ]
             }
@@ -95,57 +83,6 @@
           "background": "#151515"
         }
       }
-    },
-    {
-      "id": "watch",
-      "type": "section",
-      "props": {
-        "width": "boxed",
-        "background": "ink",
-        "paddingY": 8,
-        "anchor": "watch-video"
-      },
-      "children": [
-        {
-          "id": "watch-row",
-          "type": "row",
-          "props": {
-            "gap": 6,
-            "stackOn": "tablet"
-          },
-          "children": [
-            {
-              "id": "watch-col",
-              "type": "column",
-              "props": {
-                "span": 12
-              },
-              "children": [
-                {
-                  "id": "watch-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "See Rechtien International in action",
-                    "headingLevel": 2,
-                    "align": "center"
-                  }
-                },
-                {
-                  "id": "watch-video",
-                  "type": "video",
-                  "props": {
-                    "video": {
-                      "src": "https://www.youtube.com/watch?v=PtBG7HDH8iA",
-                      "title": "Rechtien International Trucks"
-                    },
-                    "width": "full"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
     },
     {
       "id": "intro",
