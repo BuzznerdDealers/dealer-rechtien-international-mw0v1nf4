@@ -434,6 +434,7 @@
           "ref": "inventory",
           "url": null,
           "newTab": false,
+          "showIcon": false,
           "icon": null,
           "children": [
             {
@@ -482,7 +483,7 @@
                   "ref": null,
                   "url": "https://ottawatruckscenter.com/inventory/",
                   "newTab": true,
-                  "showIcon": false,
+                  "showIcon": true,
                   "icon": null,
                   "children": []
                 }
@@ -580,8 +581,7 @@
                 }
               ]
             }
-          ],
-          "showIcon": false
+          ]
         },
         {
           "id": "item-9",
@@ -894,7 +894,7 @@
                   "ref": null,
                   "url": "https://www.ebay.com/str/rechtienintl",
                   "newTab": true,
-                  "showIcon": false,
+                  "showIcon": true,
                   "icon": null,
                   "children": []
                 }
