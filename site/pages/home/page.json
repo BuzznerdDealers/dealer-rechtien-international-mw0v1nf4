@@ -9,7 +9,7 @@
         "paddingY": 0,
         "align": "center",
         "backgroundVideo": {
-          "src": "https://youtu.be/q6qjQWJETVY",
+          "src": "https://www.youtube.com/watch?v=PtBG7HDH8iA",
           "title": "4c2d3ed0-bc74-4e8a-90e6-c77b7d8b5737_6741-1-1.mov",
           "poster": "https://vendure.ai4dealerships.com/assets/source/44/hero-truck.jpg"
         },
@@ -352,7 +352,7 @@
               "title": "Yard Trucks & Forklifts",
               "body": "Kalmar Ottawa yard trucks and Navigator forklifts deliver the reliability and power your business needs to run smoothly day after day.",
               "ctaLabel": "Explore models",
-              "url": "/store/inventory"
+              "url": "/store/showrooms?fvid=1146"
             },
             {
               "num": "05",
@@ -366,7 +366,7 @@
               "title": "Parts",
               "body": "Order genuine parts online or in-store at our parts departments across South Florida and South Carolina.",
               "ctaLabel": "Order parts",
-              "url": "/store/parts"
+              "url": "#parts/onlineparts"
             },
             {
               "num": "07",
