@@ -1261,9 +1261,9 @@
         {
           "id": "pl-order",
           "label": "Order parts online",
-          "type": "inventory",
-          "ref": "parts",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/parts/#onlineparts",
           "newTab": false,
           "icon": null,
           "children": []
