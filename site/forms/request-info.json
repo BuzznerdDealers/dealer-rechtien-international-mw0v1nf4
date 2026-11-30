@@ -106,7 +106,7 @@
         {
           "fieldId": "spec:location",
           "operator": "is",
-          "value": "maimi"
+          "value": "miami"
         },
         {
           "fieldId": "spec:category",
