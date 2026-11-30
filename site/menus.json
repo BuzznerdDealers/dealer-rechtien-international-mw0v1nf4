@@ -456,9 +456,9 @@
                 {
                   "id": "hn-inv-new",
                   "label": "New Truck",
-                  "type": "inventory",
-                  "ref": "inventory?condition=new",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/store/inventory/truck?fvid=785",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -466,9 +466,9 @@
                 {
                   "id": "hn-inv-used",
                   "label": "Used Truck",
-                  "type": "inventory",
-                  "ref": "inventory?condition=used",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/store/inventory/truck?fvid=704",
                   "newTab": false,
                   "icon": null,
                   "children": []
