@@ -825,7 +825,7 @@
                   "city": "Miami, FL 33166",
                   "tollFree": "",
                   "tollFreeUrl": "",
-                  "phone": "305-888-0111",
+                  "phone": "(305) 888-0111",
                   "phoneUrl": "tel:+13058880111",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2033166"
                 },
@@ -835,7 +835,7 @@
                   "city": "Ft. Lauderdale, FL 33312",
                   "tollFree": "",
                   "tollFreeUrl": "",
-                  "phone": "954-957-8390",
+                  "phone": "(954) 957-8390",
                   "phoneUrl": "tel:+19549578390",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft.%20Lauderdale%2C%20FL%2033312"
                 },
@@ -845,7 +845,7 @@
                   "city": "Riviera Beach, FL 33404",
                   "tollFree": "",
                   "tollFreeUrl": "",
-                  "phone": "561-882-9050",
+                  "phone": "(561) 882-9050",
                   "phoneUrl": "tel:+15618829050",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20W.%2C%20Riviera%20Beach%2C%20FL%2033404"
                 },
@@ -855,7 +855,7 @@
                   "city": "Fort Pierce, FL 34950",
                   "tollFree": "",
                   "tollFreeUrl": "",
-                  "phone": "772-466-1842",
+                  "phone": "(772) 466-1842",
                   "phoneUrl": "tel:+17724661842",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2034950"
                 },
@@ -865,7 +865,7 @@
                   "city": "Ft. Myers, FL 33916",
                   "tollFree": "",
                   "tollFreeUrl": "",
-                  "phone": "239-334-1000",
+                  "phone": "(239) 334-1000",
                   "phoneUrl": "tel:+12393341000",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Ft.%20Myers%2C%20FL%2033916"
                 }

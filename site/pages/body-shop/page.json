@@ -448,7 +448,7 @@
                     "items": [
                       {
                         "ctaId": "call-us",
-                        "label": "Call 561-882-9050",
+                        "label": "Call (561) 882-9050",
                         "url": "tel:+15618829050",
                         "style": "primary"
                       },
