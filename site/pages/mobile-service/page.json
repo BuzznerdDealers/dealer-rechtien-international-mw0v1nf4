@@ -68,7 +68,8 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "schedule-mobile-service"
+                        "ctaId": "schedule-mobile-service",
+                        "url": "#schedule"
                       },
                       {
                         "ctaId": "rental-lease-inquiry"
@@ -336,7 +337,8 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "schedule-mobile-service"
+                        "ctaId": "schedule-mobile-service",
+                        "url": "#schedule"
                       },
                       {
                         "ctaId": "lease-rental-page",
