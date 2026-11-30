@@ -1,8 +1,8 @@
 [
   {
     "slug": "home",
-    "title": "Rechtien International Trucks and Carolina International Trucks",
-    "description": "New and pre-owned International trucks, IC Bus, Hino and trailers from 11 locations serving South Florida and South Carolina. Parts, service, financing and lease & rental.",
+    "title": "Rechtien International Trucks |Carolina International Trucks",
+    "description": "New and pre-owned International trucks, IC Bus, Hino and trailers from 11 locations serving South Florida and South Carolina. Parts, service, and financing!",
     "path": "/",
     "out": "index.html",
     "dir": "home",
@@ -11,7 +11,7 @@
       "ogImage": null,
       "noindex": false,
       "keywords": [
-        "Rechtien International Trucks and Carolina International Trucks"
+        "International Trucks"
       ]
     },
     "templates": {
