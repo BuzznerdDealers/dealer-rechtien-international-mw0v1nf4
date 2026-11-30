@@ -69,7 +69,7 @@
                     "items": [
                       {
                         "ctaId": "schedule-mobile-service",
-                        "url": "#schedulemobile"
+                        "url": "#mobileservice"
                       },
                       {
                         "ctaId": "rental-lease-inquiry"
@@ -346,7 +346,8 @@
                       },
                       {
                         "ctaId": "service-page",
-                        "style": "link"
+                        "style": "link",
+                        "url": "#mobileservice"
                       }
                     ],
                     "align": "left"
@@ -365,7 +366,7 @@
         "width": "full",
         "paddingY": 0,
         "background": "paper",
-        "anchor": "schedulemobile"
+        "anchor": "mobileservice"
       },
       "children": [
         {
