@@ -2,6 +2,9 @@
   "version": 1,
   "stylesheets": [],
   "slots": {
+    "search": {
+      "src": "https://vendure.ai4dealerships.com/assets/source/98/international_icon_search_black.svg"
+    },
     "external": {
       "src": "https://vendure.ai4dealerships.com/assets/source/35/1167424-200__02.png"
     }
