@@ -712,7 +712,7 @@
                   "id": "ftr-builtby",
                   "type": "text",
                   "props": {
-                    "text": "Built by <strong>Buzznerd</strong>",
+                    "text": "Built by <a href=\"https://www.buzznerd.com/\" target=\"_blank\" rel=\"noopener\" aria-label=\"Buzznerd (opens in a new tab)\"><strong>Buzznerd</strong></a>",
                     "align": "center",
                     "width": "full"
                   }
