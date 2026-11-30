@@ -164,9 +164,13 @@ main .bz-section--bg-ink .bz-text p{color:rgba(255,255,255,.88)}
 [data-bz-node="voices-list"] .bz-grid{gap:20px}
 [data-bz-node="voices-list"] .bz-quote{background:#fff;border:1px solid var(--line);border-radius:0;box-shadow:none;margin:0;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:248px;transition:box-shadow .2s ease,transform .2s ease}
 [data-bz-node="voices-list"] .bz-quote:hover{box-shadow:0 10px 28px rgba(0,0,0,.08);transform:translateY(-2px)}
-[data-bz-node="voices-list"] .bz-stars{display:none}
 [data-bz-node="voices-list"] blockquote{margin:0;font:400 .9375rem/1.55 var(--font-body);color:var(--ink)}
 [data-bz-node="voices-list"] .bz-quote__n{font:700 .8125rem/1.3 var(--font-body);color:var(--ink)}
-/* One review only on this page: a single card at a readable width instead of a full-width one. */
-[data-bz-node="voices-list"] .bz-grid{grid-template-columns:minmax(0,34rem)}
-[data-bz-node="voices-list"] .bz-quote{min-height:0}
+/* Twelve reviews of very different lengths: cards flow down three columns (two on tablet, one on
+   phones) so a long review does not stretch the row around it. */
+[data-bz-node="voices-list"] .bz-grid{display:block;column-count:3;column-gap:20px}
+[data-bz-node="voices-list"] .bz-quote{min-height:0;margin:0 0 20px;break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid}
+[data-bz-node="voices-list"] .bz-stars{display:block;margin:0;color:var(--accent-dark,#ff7144);letter-spacing:.12em;font-size:.875rem}
+[data-bz-node="voices-list"] .bz-quote__r{font:400 .8125rem/1.3 var(--font-body);color:#6b6a66}
+@media (max-width:1000px){[data-bz-node="voices-list"] .bz-grid{column-count:2}}
+@media (max-width:640px){[data-bz-node="voices-list"] .bz-grid{column-count:1}}
