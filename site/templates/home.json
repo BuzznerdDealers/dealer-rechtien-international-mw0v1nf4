@@ -497,10 +497,10 @@
                           "type": "image",
                           "props": {
                             "image": {
-                              "src": "https://vendure.ai4dealerships.com/assets/source/5e/international_icon_facebook_white.svg",
-                              "alt": "Facebook– Florida channel",
-                              "width": 160,
-                              "height": 160
+                              "src": "/icons/social/facebook.svg",
+                              "alt": "Facebook – Florida channel",
+                              "width": 24,
+                              "height": 24
                             },
                             "url": "https://www.facebook.com/rechtientrucks/",
                             "width": "full"
@@ -520,10 +520,10 @@
                           "type": "image",
                           "props": {
                             "image": {
-                              "src": "https://vendure.ai4dealerships.com/assets/source/06/international_icon_instagram_white.svg",
+                              "src": "/icons/social/instagram.svg",
                               "alt": "Instagram – Florida channel",
-                              "width": 160,
-                              "height": 160
+                              "width": 24,
+                              "height": 24
                             },
                             "url": "https://www.instagram.com/rechtientrucks/",
                             "width": "full"
@@ -543,10 +543,10 @@
                           "type": "image",
                           "props": {
                             "image": {
-                              "src": "https://vendure.ai4dealerships.com/assets/source/d7/international_icon_linkedin_white.svg",
-                              "alt": "Link – Florida channel",
-                              "width": 160,
-                              "height": 160
+                              "src": "/icons/social/linkedin.svg",
+                              "alt": "LinkedIn – Florida channel",
+                              "width": 24,
+                              "height": 24
                             },
                             "url": "https://www.linkedin.com/company/rechtientrucks/",
                             "width": "full"
@@ -586,10 +586,10 @@
                           "type": "image",
                           "props": {
                             "image": {
-                              "src": "https://vendure.ai4dealerships.com/assets/source/5e/international_icon_facebook_white.svg",
-                              "alt": "LinkedIn – Carolina channel",
-                              "width": 32,
-                              "height": 32
+                              "src": "/icons/social/facebook.svg",
+                              "alt": "Facebook – Carolina channel",
+                              "width": 24,
+                              "height": 24
                             },
                             "url": "https://www.facebook.com/carolinaintltrucks",
                             "width": "full"
@@ -609,10 +609,10 @@
                           "type": "image",
                           "props": {
                             "image": {
-                              "src": "https://vendure.ai4dealerships.com/assets/source/06/international_icon_instagram_white.svg",
+                              "src": "/icons/social/instagram.svg",
                               "alt": "Instagram – Carolina channel",
-                              "width": 32,
-                              "height": 32
+                              "width": 24,
+                              "height": 24
                             },
                             "url": "https://www.instagram.com/carolinainternationaltrucks/",
                             "width": "full"
@@ -632,10 +632,10 @@
                           "type": "image",
                           "props": {
                             "image": {
-                              "src": "https://vendure.ai4dealerships.com/assets/source/d7/international_icon_linkedin_white.svg",
-                              "alt": "linkedin– Carolina channel",
-                              "width": 32,
-                              "height": 32
+                              "src": "/icons/social/linkedin.svg",
+                              "alt": "LinkedIn – Carolina channel",
+                              "width": 24,
+                              "height": 24
                             },
                             "url": "https://www.linkedin.com/company/carolina-international-trucks-inc/",
                             "width": "full"
