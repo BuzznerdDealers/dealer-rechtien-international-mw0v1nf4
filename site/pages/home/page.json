@@ -190,7 +190,7 @@
                 "height": 200,
                 "alt": "Dorsey Trailers"
               },
-              "url": "/#brands",
+              "url": "/store/showrooms?fvid=1088",
               "regions": "florida carolina"
             },
             {
@@ -201,7 +201,7 @@
                 "height": 56,
                 "alt": "East"
               },
-              "url": "/#brands",
+              "url": "/store/showrooms?fvid=1087",
               "regions": "florida"
             },
             {
@@ -212,7 +212,7 @@
                 "height": 140,
                 "alt": "Summit"
               },
-              "url": "/#brands",
+              "url": "/store/showrooms?fvid=1106",
               "regions": "carolina"
             },
             {
@@ -223,7 +223,7 @@
                 "height": 160,
                 "alt": "Hino Trucks"
               },
-              "url": "/#brands",
+              "url": "/store/showrooms?fvid=578",
               "regions": "florida carolina"
             },
             {
@@ -234,7 +234,7 @@
                 "height": 393,
                 "alt": "International"
               },
-              "url": "/store/inventory",
+              "url": "/store/showrooms?fvid=667",
               "regions": "florida carolina"
             },
             {
@@ -245,7 +245,7 @@
                 "height": 150,
                 "alt": "IC Bus"
               },
-              "url": "/why-ic-bus",
+              "url": "https://www.icbus.com/",
               "regions": "carolina"
             },
             {
@@ -256,7 +256,7 @@
                 "height": 57,
                 "alt": "Idealease"
               },
-              "url": "/#brands",
+              "url": "https://www.idealease.com/",
               "regions": "florida carolina"
             },
             {
@@ -267,7 +267,7 @@
                 "height": 183,
                 "alt": "Kalmar Ottawa"
               },
-              "url": "/#brands",
+              "url": "https://ottawatruckscenter.com/inventory/",
               "regions": "florida"
             },
             {
@@ -278,7 +278,7 @@
                 "height": 200,
                 "alt": "Navigator Forklifts"
               },
-              "url": "/#brands",
+              "url": "/store/showrooms?fvid=1146",
               "regions": "florida carolina"
             }
           ]
