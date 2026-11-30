@@ -98,7 +98,7 @@
     }
     var h = el('h3', 'bl-card__title'); var a = el('a', '', p.title); a.href = p.href; h.appendChild(a); body.appendChild(h);
     if (p.excerpt) body.appendChild(el('p', 'bl-card__ex', p.excerpt));
-    var more = el('a', 'bl-card__more', 'Read more →'); more.href = p.href; more.setAttribute('aria-label', 'Read more: ' + p.title); body.appendChild(more);
+    var more = el('a', 'bl-card__more', 'Read more'); more.appendChild(el('span', 'bl-card__arrow', '→')); more.href = p.href; more.setAttribute('aria-label', 'Read more: ' + p.title); body.appendChild(more);
     art.appendChild(body); li.appendChild(art); return li;
   }
 
