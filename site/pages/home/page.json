@@ -324,11 +324,11 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
-              "slug": "maimi",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/maimi",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": "FL",
