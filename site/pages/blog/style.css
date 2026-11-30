@@ -180,7 +180,6 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
    row is off for now (see script.js); its styles stay here.
    ========================================================================== */
 :root{--bl-red:#ee2d24;--bl-red-d:#d3241c;--bl-line:#d8d8d4;--bl-ink:#1a1a18}
-.bz-section[data-bz-node="bl-latest"]>.bz-container{max-width:1520px;padding-inline:var(--space-4)}
 .bz-section[data-bz-node="bl-latest"]{padding-block:var(--space-5) clamp(56px,6vw,88px)}
 [data-bl-ready] .bz-widget--post-feed{display:none!important}
 .bl-chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 var(--space-7,48px);padding-top:var(--space-5);border-top:1px solid #e3e3e0}
