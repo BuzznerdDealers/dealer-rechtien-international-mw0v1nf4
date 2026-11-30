@@ -1511,14 +1511,11 @@
                     "items": [
                       {
                         "ctaId": "order-parts",
-                        "style": "link"
+                        "style": "link",
+                        "url": "https://www.ebay.com/str/rechtienintl"
                       },
                       {
                         "ctaId": "request-parts",
-                        "style": "link"
-                      },
-                      {
-                        "ctaId": "explore-parts-catalog",
                         "style": "link"
                       }
                     ],
