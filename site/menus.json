@@ -189,13 +189,10 @@
               "type": "url",
               "ref": null,
               "url": "https://ottawatruckscenter.com/inventory/",
-              "newTab": false,
-              "icon": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/fb/export-header.png",
-                "tint": true
-              },
-              "children": [],
-              "showIcon": true
+              "newTab": true,
+              "showIcon": true,
+              "icon": null,
+              "children": []
             },
             {
               "id": "nb-east",
@@ -434,6 +431,7 @@
           "ref": "inventory",
           "url": null,
           "newTab": false,
+          "showIcon": false,
           "icon": null,
           "children": [
             {
@@ -482,7 +480,7 @@
                   "ref": null,
                   "url": "https://ottawatruckscenter.com/inventory/",
                   "newTab": true,
-                  "showIcon": false,
+                  "showIcon": true,
                   "icon": null,
                   "children": []
                 }
@@ -893,7 +891,7 @@
                   "ref": null,
                   "url": "https://www.ebay.com/str/rechtienintl",
                   "newTab": true,
-                  "showIcon": false,
+                  "showIcon": true,
                   "icon": null,
                   "children": []
                 }
@@ -1174,7 +1172,7 @@
                   "ref": null,
                   "url": "https://www.idealease.com/safety-compliance/safety-bulletins",
                   "newTab": true,
-                  "showIcon": false,
+                  "showIcon": true,
                   "icon": null,
                   "children": []
                 }
