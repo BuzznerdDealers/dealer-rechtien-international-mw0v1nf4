@@ -253,7 +253,7 @@
                     "widget": "hours",
                     "config": {},
                     "snapshot": {
-                      "location": "Maimi",
+                      "location": "Miami",
                       "department": "Sales",
                       "hours": [
                         {
@@ -1121,7 +1121,7 @@
           "rooftop": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -1366,7 +1366,7 @@
       },
       "hours-list": {
         "snapshot": {
-          "location": "Maimi",
+          "location": "Miami",
           "department": "Sales",
           "hours": [
             {
@@ -1656,7 +1656,7 @@
           "rooftop": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -1905,7 +1905,7 @@
           "rooftop": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -5440,7 +5440,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -9029,7 +9029,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -12554,7 +12554,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -16079,7 +16079,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -19365,7 +19365,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -22715,7 +22715,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -26543,7 +26543,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -30004,7 +30004,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -33768,7 +33768,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -36990,7 +36990,7 @@
           "locations": [
             {
               "id": "18",
-              "name": "Maimi",
+              "name": "Miami",
               "subtitle": "",
               "slug": "maimi",
               "num": "01",
@@ -39357,7 +39357,7 @@
   "locations": [
     {
       "slug": "maimi",
-      "name": "Maimi",
+      "name": "Miami",
       "city": "Miami",
       "region": ",FL",
       "streetAddress": "7227 NW 74th Ave",
