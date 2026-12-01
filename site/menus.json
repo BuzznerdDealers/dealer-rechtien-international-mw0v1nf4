@@ -583,9 +583,9 @@
                 {
                   "id": "item-59",
                   "label": "All Trailers",
-                  "type": "inventory",
-                  "ref": "inventory",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/store/inventory/trailer",
                   "newTab": false,
                   "icon": null,
                   "children": []
