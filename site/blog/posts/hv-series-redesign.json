@@ -253,7 +253,7 @@
                   "id": "p-5-t1",
                   "type": "text",
                   "props": {
-                    "text": "We can’t wait to show you what the International HV Series redesign can do for your company. <a href=\"/contact\">Contact us</a>, call 305-888-0111, or stop by one of <a href=\"/locations\">our locations</a> near you. We’re happy to help in any way we can.",
+                    "text": "We can’t wait to show you what the International HV Series redesign can do for your company. <a href=\"/contact\">Contact us</a>, call (305) 888-0111, or stop by one of <a href=\"/locations\">our locations</a> near you. We’re happy to help in any way we can.",
                     "width": "full"
                   }
                 },

@@ -220,7 +220,7 @@
                   "id": "p-4-t1",
                   "type": "text",
                   "props": {
-                    "text": "We can answer. <a href=\"/contact\">Contact us</a> or call 305-888-0111 to talk to us. In the meantime, look over our inventory of <a href=\"/store/inventory?condition=new\">new vehicles</a> to see what we can do for your logistics, construction, or transportation needs. We’re happy to help in any way we can.",
+                    "text": "We can answer. <a href=\"/contact\">Contact us</a> or call (305) 888-0111 to talk to us. In the meantime, look over our inventory of <a href=\"/store/inventory?condition=new\">new vehicles</a> to see what we can do for your logistics, construction, or transportation needs. We’re happy to help in any way we can.",
                     "width": "full"
                   }
                 },
