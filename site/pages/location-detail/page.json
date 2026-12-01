@@ -930,6 +930,1287 @@
     }
   ],
   "locationSnapshots": {
+    "miami": {
+      "head": {
+        "snapshots": {
+          "ls-map": {
+            "locations": [
+              {
+                "id": "18",
+                "name": "Miami",
+                "subtitle": "",
+                "slug": "miami",
+                "num": "01",
+                "href": null,
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
+                "country": null,
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
+                "email": null,
+                "brands": "",
+                "services": "",
+                "perks": "",
+                "brandKeys": "",
+                "perkKeys": "",
+                "perk1": null,
+                "perk2": null,
+                "perk3": null,
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                "phone2": null,
+                "phone2Url": null,
+                "phone3": null,
+                "phone3Url": null,
+                "group": "Florida",
+                "groupKey": "new-group",
+                "photo": {
+                  "src": "",
+                  "alt": ""
+                },
+                "banner": {
+                  "src": "",
+                  "alt": ""
+                },
+                "brandRows": [],
+                "serviceRows": [],
+                "perkRows": [],
+                "departmentRows": [
+                  {
+                    "name": "Sales",
+                    "key": "sales",
+                    "phone": null,
+                    "phoneUrl": null,
+                    "email": null,
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                  },
+                  {
+                    "name": "Parts",
+                    "key": "parts",
+                    "phone": null,
+                    "phoneUrl": null,
+                    "email": null,
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                  }
+                ],
+                "hoursRows": [
+                  {
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                    "days": [
+                      {
+                        "day": "Sunday",
+                        "hours": "Closed",
+                        "opensAt": null,
+                        "closesAt": null,
+                        "closed": true
+                      },
+                      {
+                        "day": "Monday",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Tuesday",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Wednesday",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Thursday",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Friday",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Saturday",
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
+                      }
+                    ]
+                  },
+                  {
+                    "department": "Parts",
+                    "key": "parts",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                    "days": [
+                      {
+                        "day": "Sunday",
+                        "hours": "Closed",
+                        "opensAt": null,
+                        "closesAt": null,
+                        "closed": true
+                      },
+                      {
+                        "day": "Monday",
+                        "hours": "07:00 AM - 06:00 PM",
+                        "opensAt": "07:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Tuesday",
+                        "hours": "07:00 AM - 06:00 PM",
+                        "opensAt": "07:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Wednesday",
+                        "hours": "07:00 AM - 06:00 PM",
+                        "opensAt": "07:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Thursday",
+                        "hours": "07:00 AM - 06:00 PM",
+                        "opensAt": "07:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Friday",
+                        "hours": "07:00 AM - 06:00 PM",
+                        "opensAt": "07:00",
+                        "closesAt": "18:00",
+                        "closed": false
+                      },
+                      {
+                        "day": "Saturday",
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "brandFacets": [],
+            "perkFacets": []
+          }
+        },
+        "data": {
+          "gm": [],
+          "rooftop": [
+            {
+              "id": "45",
+              "name": "Miami",
+              "subtitle": "",
+              "slug": "miami",
+              "num": "01",
+              "href": null,
+              "streetAddress": "7227 NW 74th Ave",
+              "city": "Miami",
+              "region": "FL",
+              "postalCode": "33166",
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": "305-888-0111",
+              "phoneUrl": "tel:3058880111",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "Sales · Service · Parts",
+              "hours": "Sales: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": "Florida",
+              "groupKey": "new-group",
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "https://vendure.buzznerdrv.com/assets/source/85/xnn8iexojeeyyvwx3d5n.webp",
+                "alt": "xnn8iexojeeyyvwx3d5n.webp"
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Service",
+                  "key": "service",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Parts",
+                  "key": "parts",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Service",
+                  "key": "service",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Parts",
+                  "key": "parts",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "hours-list": {
+        "snapshot": {
+          "location": "Miami",
+          "department": "Sales",
+          "hours": [
+            {
+              "day": "Sunday",
+              "hours": "Closed",
+              "opensAt": null,
+              "closesAt": null
+            },
+            {
+              "day": "Monday",
+              "hours": "07:00 AM - 06:00 PM",
+              "opensAt": "07:00",
+              "closesAt": "18:00"
+            },
+            {
+              "day": "Tuesday",
+              "hours": "07:00 AM - 06:00 PM",
+              "opensAt": "07:00",
+              "closesAt": "18:00"
+            },
+            {
+              "day": "Wednesday",
+              "hours": "07:00 AM - 06:00 PM",
+              "opensAt": "07:00",
+              "closesAt": "18:00"
+            },
+            {
+              "day": "Thursday",
+              "hours": "07:00 AM - 06:00 PM",
+              "opensAt": "07:00",
+              "closesAt": "18:00"
+            },
+            {
+              "day": "Friday",
+              "hours": "07:00 AM - 06:00 PM",
+              "opensAt": "07:00",
+              "closesAt": "18:00"
+            },
+            {
+              "day": "Saturday",
+              "hours": "08:00 AM - 12:00 PM",
+              "opensAt": "08:00",
+              "closesAt": "12:00"
+            }
+          ],
+          "schedules": [
+            {
+              "heading": "Sales",
+              "hours": [
+                {
+                  "day": "Sunday",
+                  "hours": "Closed",
+                  "opensAt": null,
+                  "closesAt": null
+                },
+                {
+                  "day": "Monday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Tuesday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Wednesday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Thursday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Friday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Saturday",
+                  "hours": "08:00 AM - 12:00 PM",
+                  "opensAt": "08:00",
+                  "closesAt": "12:00"
+                }
+              ]
+            },
+            {
+              "heading": "Service",
+              "hours": [
+                {
+                  "day": "Sunday",
+                  "hours": "Closed",
+                  "opensAt": null,
+                  "closesAt": null
+                },
+                {
+                  "day": "Monday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Tuesday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Wednesday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Thursday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Friday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Saturday",
+                  "hours": "08:00 AM - 12:00 PM",
+                  "opensAt": "08:00",
+                  "closesAt": "12:00"
+                }
+              ]
+            },
+            {
+              "heading": "Parts",
+              "hours": [
+                {
+                  "day": "Sunday",
+                  "hours": "Closed",
+                  "opensAt": null,
+                  "closesAt": null
+                },
+                {
+                  "day": "Monday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Tuesday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Wednesday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Thursday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Friday",
+                  "hours": "07:00 AM - 06:00 PM",
+                  "opensAt": "07:00",
+                  "closesAt": "18:00"
+                },
+                {
+                  "day": "Saturday",
+                  "hours": "08:00 AM - 12:00 PM",
+                  "opensAt": "08:00",
+                  "closesAt": "12:00"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "stock": {
+        "snapshots": {
+          "li-stock": {
+            "listings": [
+              {
+                "slug": "9-2027-hino-trucks-l-series-l6-extended-cab",
+                "href": "products/9-2027-hino-trucks-l-series-l6-extended-cab",
+                "title": "2027 Hino Trucks L Series L6 Extended Cab",
+                "price": "$0",
+                "facts": [
+                  {
+                    "label": "Model",
+                    "value": "L6 Extended Cab"
+                  },
+                  {
+                    "label": "Make",
+                    "value": "Hino Trucks"
+                  }
+                ],
+                "image": {
+                  "src": "preview/fb/10001__09__preview.jpg",
+                  "alt": "2027 Hino Trucks L Series L6 Extended Cab",
+                  "width": 600,
+                  "height": 400
+                }
+              },
+              {
+                "slug": "9-2027-hino-trucks-l-series-l7-day-cab",
+                "href": "products/9-2027-hino-trucks-l-series-l7-day-cab",
+                "title": "2027 Hino Trucks L Series L7 Day Cab",
+                "price": "$0",
+                "facts": [
+                  {
+                    "label": "Make",
+                    "value": "Hino Trucks"
+                  },
+                  {
+                    "label": "Model",
+                    "value": "L7 Day Cab"
+                  }
+                ],
+                "image": {
+                  "src": "preview/3d/10002__08__preview.jpg",
+                  "alt": "2027 Hino Trucks L Series L7 Day Cab",
+                  "width": 600,
+                  "height": 400
+                }
+              },
+              {
+                "slug": "9-2027-hino-trucks-l-series-l6-day-cab",
+                "href": "products/9-2027-hino-trucks-l-series-l6-day-cab",
+                "title": "2027 Hino Trucks L Series L6 Day Cab",
+                "price": "$0",
+                "facts": [
+                  {
+                    "label": "Make",
+                    "value": "Hino Trucks"
+                  },
+                  {
+                    "label": "Model",
+                    "value": " L6 Day Cab"
+                  }
+                ],
+                "image": {
+                  "src": "preview/12/10001__10__preview.jpg",
+                  "alt": "2027 Hino Trucks L Series L6 Day Cab",
+                  "width": 600,
+                  "height": 400
+                }
+              },
+              {
+                "slug": "9-2027-hino-trucks-l-series-l7-extended-cab",
+                "href": "products/9-2027-hino-trucks-l-series-l7-extended-cab",
+                "title": "2027 Hino Trucks L Series L7 Extended Cab",
+                "price": "$0",
+                "facts": [
+                  {
+                    "label": "Make",
+                    "value": "Hino Trucks"
+                  },
+                  {
+                    "label": "Model",
+                    "value": "L7 Extended Cab"
+                  }
+                ],
+                "image": {
+                  "src": "preview/96/10001__11__preview.jpg",
+                  "alt": "2027 Hino Trucks L Series L7 Extended Cab",
+                  "width": 600,
+                  "height": 400
+                }
+              }
+            ]
+          }
+        },
+        "data": {
+          "rooftop": [
+            {
+              "id": "45",
+              "name": "Miami",
+              "subtitle": "",
+              "slug": "miami",
+              "num": "01",
+              "href": null,
+              "streetAddress": "7227 NW 74th Ave",
+              "city": "Miami",
+              "region": "FL",
+              "postalCode": "33166",
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": "305-888-0111",
+              "phoneUrl": "tel:3058880111",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "Sales · Service · Parts",
+              "hours": "Sales: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": "Florida",
+              "groupKey": "new-group",
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "https://vendure.buzznerdrv.com/assets/source/85/xnn8iexojeeyyvwx3d5n.webp",
+                "alt": "xnn8iexojeeyyvwx3d5n.webp"
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Service",
+                  "key": "service",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Parts",
+                  "key": "parts",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Service",
+                  "key": "service",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Parts",
+                  "key": "parts",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "offer": {
+        "snapshots": {},
+        "data": {
+          "rooftop": [
+            {
+              "id": "45",
+              "name": "Miami",
+              "subtitle": "",
+              "slug": "miami",
+              "num": "01",
+              "href": null,
+              "streetAddress": "7227 NW 74th Ave",
+              "city": "Miami",
+              "region": "FL",
+              "postalCode": "33166",
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": "305-888-0111",
+              "phoneUrl": "tel:3058880111",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "Sales · Service · Parts",
+              "hours": "Sales: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": "Florida",
+              "groupKey": "new-group",
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "https://vendure.buzznerdrv.com/assets/source/85/xnn8iexojeeyyvwx3d5n.webp",
+                "alt": "xnn8iexojeeyyvwx3d5n.webp"
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Service",
+                  "key": "service",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Parts",
+                  "key": "parts",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Service",
+                  "key": "service",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Parts",
+                  "key": "parts",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "others": {
+        "snapshots": {},
+        "data": {
+          "locations": [
+            {
+              "id": "44",
+              "name": "Florida",
+              "subtitle": "",
+              "slug": "main",
+              "num": "01",
+              "href": "/locations/main",
+              "streetAddress": "7227 NW 74th Ave",
+              "city": null,
+              "region": null,
+              "postalCode": null,
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": null,
+              "phoneUrl": null,
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "",
+              "hours": "",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [],
+              "hoursRows": []
+            }
+          ]
+        }
+      },
+      "faq-list": {
+        "snapshot": {
+          "items": []
+        }
+      }
+    },
     "main": {
       "head": {
         "snapshots": {
@@ -1386,7 +2667,250 @@
       "others": {
         "snapshots": {},
         "data": {
-          "locations": []
+          "locations": [
+            {
+              "id": "45",
+              "name": "Miami",
+              "subtitle": "",
+              "slug": "miami",
+              "num": "01",
+              "href": "/locations/miami",
+              "streetAddress": "7227 NW 74th Ave",
+              "city": "Miami",
+              "region": "FL",
+              "postalCode": "33166",
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": "305-888-0111",
+              "phoneUrl": "tel:3058880111",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "Sales · Service · Parts",
+              "hours": "Sales: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": "Florida",
+              "groupKey": "new-group",
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "https://vendure.buzznerdrv.com/assets/source/85/xnn8iexojeeyyvwx3d5n.webp",
+                "alt": "xnn8iexojeeyyvwx3d5n.webp"
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [
+                {
+                  "name": "Sales",
+                  "key": "sales",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Service",
+                  "key": "service",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                },
+                {
+                  "name": "Parts",
+                  "key": "parts",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                }
+              ],
+              "hoursRows": [
+                {
+                  "department": "Sales",
+                  "key": "sales",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Service",
+                  "key": "service",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                },
+                {
+                  "department": "Parts",
+                  "key": "parts",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
+                      "closesAt": "18:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       },
       "faq-list": {
@@ -1397,6 +2921,15 @@
     }
   },
   "locations": [
+    {
+      "slug": "miami",
+      "name": "Miami",
+      "city": "Miami",
+      "region": "FL",
+      "streetAddress": "7227 NW 74th Ave",
+      "postalCode": "33166",
+      "phone": "305-888-0111"
+    },
     {
       "slug": "main",
       "name": "Florida",
