@@ -176,8 +176,7 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 /* ==========================================================================
    Blog listing: category filters, "Latest posts" heading with a live count, and the card grid
    (built by script.js from the posts in the Posts section). The platform's own post list stays
-   in the page as the fallback and is hidden once the cards below are ready. The filter
-   row is off for now (see script.js); its styles stay here.
+   in the page as the fallback and is hidden once the cards below are ready.
    ========================================================================== */
 :root{--bl-red:#ee2d24;--bl-red-d:#d3241c;--bl-line:#d8d8d4;--bl-ink:#1a1a18}
 .bz-section[data-bz-node="bl-latest"]>.bz-container{max-width:1280px;padding-inline:var(--space-4)}
@@ -233,3 +232,11 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
   .bl-pager{flex-wrap:wrap;justify-content:center}
   .bl-pager__info{order:-1;flex:1 1 100%;text-align:center}
 }
+
+/* Filter chips and pager, matched to the reference: small square chips, the active one solid ink,
+   a centred page counter between the older / next links. */
+.bl-chips{gap:8px;margin-bottom:clamp(32px,3.5vw,48px)}
+.bl-chip{height:30px;padding:0 14px;font:700 .625rem/1 var(--font-body);border-color:#cfcfca}
+.bl-chip.is-active{background:var(--bl-ink);border-color:var(--bl-ink);color:#fff}
+.bl-pager{border-top:1px solid #e3e3e0;margin-top:clamp(40px,4vw,56px);padding-top:var(--space-4)}
+.bl-pager__info{flex:1;text-align:center;letter-spacing:.06em;text-transform:none;font-weight:400;font-size:.6875rem}

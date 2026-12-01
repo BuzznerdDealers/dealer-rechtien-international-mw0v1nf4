@@ -5,9 +5,8 @@
    This asks that same widget API for every page of posts (page 1, then 2 ... up to its page count),
    so the filters and the count cover every published post rather than the first page. Each card is
    that post's own title, featured image, category, date and excerpt, linked to its own address.
-   Categories are the tags assigned to the posts in the Posts section. The filters offered are the names
-   listed in `preset` below, matched to each post's own tags. The filters are off for now (the list is
-   empty); the code that builds and runs them is kept. Nothing about a post is written in here.
+   Categories are the tags assigned to the posts in the Posts section. The filters offered are every tag the
+   posts carry, or the names listed in `preset` below when it is filled in. Nothing about a post is written in here.
    If the posts cannot be loaded, the platform's own list is left on screen. */
 (function () {
   var section = document.querySelector('[data-bz-node="bl-latest"]');
@@ -22,8 +21,8 @@
   var PLACEHOLDER = '/images/post-placeholder.svg';
   var config = {};
   try { config = JSON.parse(widget.getAttribute('data-bz-config') || '{}') || {}; } catch (e) { config = {}; }
-  // Category filters are switched off for now. To turn them on, list the category names here, for example
-  // ['Service', 'Diagnostics', 'Fleet', 'Parts', 'Maintenance']; each must match a tag assigned to posts in Posts.
+  // Category filters. Left empty, the row offers every tag assigned to posts in Posts (most-used first).
+  // To pin a fixed set and order instead, list the names here, e.g. ['Service', 'Parts', 'Fleet'].
   var preset = [];
 
   var posts = [];
@@ -58,9 +57,18 @@
   }
 
   function categories() {
-    var found = {};
-    posts.forEach(function (p) { labels(p).forEach(function (l) { if (!found[key(l)]) found[key(l)] = l; }); });
+    var found = {}, tally = {}, order = [];
+    posts.forEach(function (p) { labels(p).forEach(function (l) {
+      var k = key(l);
+      if (!found[k]) { found[k] = l; tally[k] = 0; order.push(k); }
+      tally[k]++;
+    }); });
     var out = [], used = {};
+    if (!preset.length) {
+      // No list given: offer every tag the posts carry, most-used first.
+      return order.slice().sort(function (a, b) { return tally[b] - tally[a] || order.indexOf(a) - order.indexOf(b); })
+        .map(function (k) { return found[k]; });
+    }
     preset.forEach(function (l) { if (!used[key(l)]) { used[key(l)] = 1; out.push(found[key(l)] || l); } });
     return out;
   }
@@ -131,16 +139,16 @@
   loadAll().then(function (list) {
     if (!list.length) return;
     posts = list;
-    // Filters are off while the list above is empty.
-    if (preset.length) {
+    var cats = categories();
+    if (cats.length) {
       chips.appendChild(chip('All', ''));
-      categories().forEach(function (c) { chips.appendChild(chip(c, c)); });
+      cats.forEach(function (c) { chips.appendChild(chip(c, c)); });
     }
     var q = new URLSearchParams(location.search);
     var want = q.get('category');
     if (want) { var hit = categories().filter(function (c) { return key(c) === key(want); })[0]; if (hit) state.cat = hit; }
     var pg = parseInt(q.get('page') || '1', 10); if (pg > 0) state.page = pg;
-    if (preset.length) headBlock.parentNode.insertBefore(chips, headBlock);
+    if (cats.length) headBlock.parentNode.insertBefore(chips, headBlock);
     (headBlock.querySelector('.bz-container') || headBlock).appendChild(count);
     widgetBlock.parentNode.insertBefore(grid, widgetBlock);
     widgetBlock.parentNode.insertBefore(empty, widgetBlock);
