@@ -438,6 +438,9 @@
   /* ----------------------------------------------------------- post article */
 
   var RENDERER_URL = '/partials/renderer/index.mjs';
+  // What the build hands the renderer for a page, written beside the post shell. Absent on a
+  // site built before 4.27.0, which draws a post as it always did.
+  var POST_CONTEXT_URL = '/partials/post-context.json';
 
   function setMeta(attr, key, value) {
     if (!value) return;
@@ -549,8 +552,9 @@
     if (data.author && config.showAuthor !== false) byline.push('By ' + data.author);
     if (byline.length) head.appendChild(el('p', 'bz-eyebrow', byline.join(' · ')));
     node.appendChild(head);
+    var fig = null;
     if (data.image && data.image.src && config.showImage !== false) {
-      var fig = el('div', 'bz-container');
+      fig = el('div', 'bz-container');
       var img = document.createElement('img');
       img.src = data.image.src;
       img.alt = data.image.alt || data.title;
@@ -566,10 +570,11 @@
     var root = document.documentElement;
     root.setAttribute('data-bz-post-slug', data.slug);
     root.setAttribute('data-bz-post-tags', (data.tags || []).map(function (t) { return t.label; }).join('|'));
+    var postStyle = null;
     if (data.css) {
-      var style = document.createElement('style');
-      style.textContent = data.css;
-      document.head.appendChild(style);
+      postStyle = document.createElement('style');
+      postStyle.textContent = data.css;
+      document.head.appendChild(postStyle);
     }
     document.dispatchEvent(new CustomEvent('bz:post-ready', { detail: { found: true } }));
 
@@ -577,17 +582,151 @@
     // editor use. It is loaded only here, so no other page pays for it.
     var hasNodes = data.nodes && data.nodes.length;
     if (hasNodes || (data.blocks && data.blocks.length)) {
-      import(RENDERER_URL)
-        .then(function (r) {
+      // A post whose own content opens with its title (an <h1> — a designed hero) has its
+      // own header; this one would be a second title and a second image above it. Held back
+      // until the content is drawn, then kept or dropped.
+      var own = [head, fig].filter(Boolean);
+      own.forEach(function (n) { n.hidden = true; });
+      var settle = function (drawnOwnHeader) {
+        own.forEach(function (n) {
+          if (drawnOwnHeader && n.parentNode) n.parentNode.removeChild(n);
+          else n.hidden = false;
+        });
+      };
+      var site = fetch(POST_CONTEXT_URL, { credentials: 'same-origin' })
+        .then(json)
+        .catch(function () {
+          return null;
+        });
+      Promise.all([import(RENDERER_URL), site])
+        .then(function (loaded) {
+          var r = loaded[0];
+          var context = loaded[1] && loaded[1].version ? loaded[1] : null;
+          // The site's own widgets are registered before the tree is read, as the build
+          // registers them before it renders anything.
+          var ctx = context ? postContext(r, context) : { storefrontPrefix: PREFIX, blogBasePath: '/blog', posts: [] };
           // A post moved in from an older site may still be authored as v1 blocks; the
           // renderer's own reader migrates them, as the build does.
           var doc = r.parseDocument(hasNodes ? { nodes: data.nodes } : { blocks: data.blocks });
-          body.innerHTML = r.renderDocument({ nodes: doc.nodes }, { storefrontPrefix: PREFIX, blogBasePath: '/blog', posts: [] });
-          hydrateWithin(body);
+          var feed = context && places(doc.nodes, 'postsList') ? livePosts() : Promise.resolve([]);
+          return feed.then(function (posts) {
+            ctx.posts = posts;
+            drawPost(r, body, doc.nodes, ctx, postStyle, data.js);
+            settle(!!body.querySelector('h1'));
+            // The site's own scripts ran at load, before this content existed. A script that
+            // adjusts content once (open the first FAQ, mark a link) can listen for this to
+            // do the same to the post.
+            document.dispatchEvent(new CustomEvent('bz:post-content', { detail: { scope: body, slug: data.slug } }));
+          });
         })
         .catch(function () {
+          settle(false);
           body.appendChild(el('p', 'bz-widget__empty', 'The post content could not be loaded.'));
         });
+    }
+  }
+
+  /** The render context for a live post: the build's, from post-context.json. */
+  function postContext(r, site) {
+    if (Array.isArray(site.widgets) && site.widgets.length && r.registerCustomWidgets) {
+      r.registerCustomWidgets(site.widgets);
+    }
+    return {
+      storefrontPrefix: PREFIX,
+      businessName: site.businessName || '',
+      blogBasePath: '/blog',
+      forms: site.forms || {},
+      buttons: site.buttons || {},
+      menus: site.menus || {},
+      icons: site.icons || null,
+      sections: site.sections || {},
+      pages: site.pages || [],
+      locationPagePath: site.locationPagePath || null,
+      staffPagePath: site.staffPagePath || null,
+      posts: [],
+      warn: function () {},
+    };
+  }
+
+  /** Does a tree place a node of this type anywhere? */
+  function places(nodes, type) {
+    for (var i = 0; i < (nodes || []).length; i++) {
+      var n = nodes[i];
+      if (!n) continue;
+      if (n.type === type || places(n.children, type)) return true;
+    }
+    return false;
+  }
+
+  /**
+   * The newest live posts in the shape the build's `ctx.posts` has, for a Latest posts block
+   * inside a post. The build reads post files, which a live post's site no longer has.
+   */
+  function livePosts() {
+    return fetch(API + '/widgets/post-feed', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      credentials: 'same-origin',
+      body: JSON.stringify({
+        config: { heading: '', tagSource: 'chosen', tags: [], excludeTags: [], sort: 'newest', limit: 6, layout: 'cards' },
+      }),
+    })
+      .then(json)
+      .then(function (data) {
+        return ((data && data.posts) || []).map(function (p) {
+          return {
+            slug: p.slug,
+            title: p.title,
+            description: p.excerpt || '',
+            date: p.date || '',
+            coverImage: (p.image && p.image.src) || null,
+            status: 'published',
+          };
+        });
+      })
+      .catch(function () {
+        return [];
+      });
+  }
+
+  /**
+   * Draw a live post's tree with everything a page gets from the build: its components'
+   * CSS and scripts, its instance styles, linked phone numbers and emails, and its own
+   * script last. The cascade is the build's — components, then the post's CSS, then the
+   * Styles panel's per-node overrides.
+   */
+  function drawPost(r, body, nodes, ctx, postStyle, js) {
+    var html = r.renderDocument({ nodes: nodes }, ctx);
+    body.innerHTML = r.linkifyContacts ? r.linkifyContacts(html) : html;
+
+    var code = r.componentCode ? r.componentCode([nodes], ctx) : { css: '', scripts: [] };
+    if (code.css) {
+      var componentStyle = document.createElement('style');
+      componentStyle.textContent = code.css;
+      if (postStyle && postStyle.parentNode) postStyle.parentNode.insertBefore(componentStyle, postStyle);
+      else document.head.appendChild(componentStyle);
+    }
+    var nodeCss = r.documentStyles ? r.documentStyles([nodes], ctx) : '';
+    if (nodeCss) {
+      var nodeStyle = document.createElement('style');
+      nodeStyle.textContent = nodeCss;
+      document.head.appendChild(nodeStyle);
+    }
+
+    hydrateWithin(body);
+
+    (code.scripts || []).forEach(function (script) {
+      // The address the build writes it to (`build.mjs`, componentAssets).
+      var src = '/scripts/components/' + script.id + '.js';
+      if (document.querySelector('script[src="' + src + '"]')) return;
+      var tag = document.createElement('script');
+      tag.src = src;
+      document.body.appendChild(tag);
+    });
+    if (js && String(js).trim()) {
+      var own = document.createElement('script');
+      own.textContent = js;
+      document.body.appendChild(own);
     }
   }
 
@@ -875,9 +1014,15 @@
     });
   }
 
-  /** A library CTA whose destination is a form scrolls to and focuses that form. */
-  function bindFormCtas() {
-    Array.prototype.forEach.call(document.querySelectorAll('a[data-bz-form]'), function (link) {
+  /**
+   * A library CTA whose destination is a form scrolls to and focuses that form.
+   *
+   * Scoped, and marked once bound, because content drawn after load — a live post — has
+   * its own buttons and binding the whole page again would bind the rest twice.
+   */
+  function bindFormCtas(scope) {
+    Array.prototype.forEach.call((scope || document).querySelectorAll('a[data-bz-form]:not([data-bz-cta-bound])'), function (link) {
+      link.setAttribute('data-bz-cta-bound', '');
       link.addEventListener('click', function (event) {
         var id = link.getAttribute('data-bz-form');
         var form = document.getElementById('form-' + id);
@@ -1584,6 +1729,7 @@
   function hydrateWithin(scope) {
     Array.prototype.forEach.call(scope.querySelectorAll('[data-bz-hydrate]'), hydrate);
     Array.prototype.forEach.call(scope.querySelectorAll('form.bz-form'), bindForm);
+    bindFormCtas(scope);
     initBehaviours(scope);
   }
 

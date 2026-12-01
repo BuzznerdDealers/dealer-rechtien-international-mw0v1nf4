@@ -34,6 +34,7 @@ import {
   parseIcons,
   iconsManifest,
   parseTemplates,
+  publicForm,
   registerCustomWidgets,
   renderDocument,
   renderShell,
@@ -763,13 +764,59 @@ ${posts
    address under the blog — `vercel.json` rewrites `/blog/:slug` to it — and
    `client/widgets.js` fills it from the live post, drawing the post's blocks with the same
    renderer the build uses (copied to /partials/renderer, loaded only on these pages).
-   Posts authored as files (`site/blog/posts`) are real files and win over the rewrite. */
+   Posts authored as files (`site/blog/posts`) are real files and win over the rewrite.
+
+   The shell is always at /blog/_post, whatever `basePath` says. A live post's address is
+   /blog/<slug> on every site — the platform, the rewrite and the client all say so — and
+   `basePath` only ever placed *file* posts. Following it here put the shell where nothing
+   is rewritten to, and every live post 404'd.
+
+   Beside it, /partials/post-context.json: what the build hands the renderer for a page,
+   for the client to hand it for a post — components, the Buttons library, forms, menus,
+   icons, the page list and this site's own widgets. Without it a live post was drawn with
+   none of them, and every shared section, custom widget, library button and form in it
+   silently disappeared. Forms travel as `publicForm`: who gets told about a lead is not
+   the browser's business. */
+const LIVE_POST_SHELL = 'blog/_post/index.html';
+const POST_CONTEXT = 'partials/post-context.json';
+const CTA_KEYS = ['id', 'label', 'url', 'style', 'intent', 'newTab', 'showIcon', 'formId'];
 if (blogSettings.enabled) {
   const shellNodes = parseDocument(readJsonIf(join(BLOG, 'post-page.json'), { version: 2, nodes: [] })).nodes;
   if (shellNodes.length) {
     const shell = renderWithTemplate({ kind: 'post', slug: '_post' }, shellNodes);
+    // Every component's script as a file, not only the ones some page placed: a post may
+    // place any of them, and the client loads them by id.
+    for (const id of Object.keys(sections)) componentAssets([[{ id: `post-context-${id}`, type: 'sharedSection', props: { sectionId: id } }]]);
     write(
-      `${blogBase.slice(1)}/_post/index.html`,
+      POST_CONTEXT,
+      JSON.stringify({
+        version: 1,
+        storefrontPrefix: PREFIX,
+        businessName: config.name,
+        blogBasePath: '/blog',
+        forms: Object.fromEntries(
+          Object.values(forms)
+            .map((form) => publicForm(form))
+            .filter(Boolean)
+            .map((form) => [form.id, form]),
+        ),
+        buttons: Object.fromEntries(
+          Object.values(buttons).map((b) => [b.id, Object.fromEntries(CTA_KEYS.filter((k) => b[k] !== undefined).map((k) => [k, b[k]]))]),
+        ),
+        menus,
+        icons,
+        sections,
+        // A menu link needs only the page's address. This file is public, so no titles: an
+        // unpublished page's name is not the world's business. Every page stays, as in the
+        // build — a menu may point at an unpublished page whose address still answers.
+        pages: pages.map((p) => ({ slug: p.slug, path: p.path })),
+        locationPagePath: renderCtx.locationPagePath,
+        staffPagePath: renderCtx.staffPagePath,
+        widgets: customWidgetDefs,
+      }),
+    );
+    write(
+      LIVE_POST_SHELL,
       renderShell({
         custom: CUSTOM,
         config,

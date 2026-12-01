@@ -51,6 +51,7 @@ import {
   renderDocument,
   renderWidgetPreview,
   renderForm,
+  publicForm,
   renderMenu,
   resolveAssetUrl,
   rewriteAssetUrls,
@@ -1165,6 +1166,50 @@ test('a form with no product context carries no spec bag', () => {
     'spec:location': 'Chicago',
     'spec:type': 'Trucks',
   });
+});
+
+test('a public form draws exactly like the file and carries none of its private parts', () => {
+  const form = {
+    id: 'lead',
+    name: 'Lead',
+    status: 'live',
+    intent: 'contact',
+    system: true,
+    surfaces: { pdp: true },
+    submitLabel: 'Send',
+    successMessage: 'Thanks',
+    consent: { enabled: true, required: true, text: 'I agree', internalNote: 'x' },
+    analytics: { 'shift-digital': { formType: 'Contact' } },
+    fields: [
+      { id: 'n', type: 'full_name', label: 'Name', required: true, width: 'half', placeholder: 'You', help: 'Your name', notifyOn: 'x@y.z' },
+      { id: 'e', type: 'email', label: 'Email' },
+      { id: 'd', type: 'dropdown', label: 'Dept', options: [{ label: 'Sales', value: 'sales', email: 'sales@dealer.test' }, { label: 'Parts' }] },
+      { id: 'c', type: 'checkboxes', label: 'Interests', options: [{ label: 'A', value: 'a' }, { label: 'B', value: 'b' }] },
+      { id: 'r', type: 'radio', label: 'Pick', options: [{ label: 'Yes' }, { label: 'No' }] },
+      { id: 'h1', type: 'text', hidden: true, valueSource: 'static', defaultValue: 'web' },
+      { id: 'h2', type: 'text', hidden: true, valueSource: 'query', queryParam: 'utm_source' },
+      { id: 'm', type: 'message', label: 'Message', logic: { action: 'show', match: 'all', rules: [{ field: 'd', op: 'is', value: 'sales' }] } },
+      { id: 'f', type: 'file', label: 'Upload', accept: '.pdf', analytics: { 'shift-digital': { field: 'doc' } } },
+    ],
+    notifications: [{ id: 'n1', targetType: 'email', email: 'leads@dealer.test,owner@dealer.test', rules: [] }],
+    confirmations: [
+      { id: 'vip', rules: [{ field: 'd', op: 'is', value: 'sales' }], type: 'message', message: 'Sales will call' },
+      { id: 'default', rules: [], type: 'message', message: 'Thanks for asking' },
+    ],
+    updatedAt: '2026-10-14T18:52:26.455Z',
+  };
+  const pub = publicForm(form);
+  assert.equal(renderForm(pub, CTX), renderForm(form, CTX));
+  const text = JSON.stringify(pub);
+  for (const secret of ['dealer.test', 'notifications', 'notifyOn', 'Sales will call', 'internalNote', 'surfaces', 'updatedAt']) {
+    assert.equal(text.includes(secret), false, `public form leaks ${secret}`);
+  }
+  // A redirecting default survives, because the page bakes it in.
+  const redirecting = { ...form, confirmations: [{ id: 'd', rules: [], type: 'redirect', redirectUrl: '/thanks' }] };
+  assert.equal(renderForm(publicForm(redirecting), CTX), renderForm(redirecting, CTX));
+  // A draft is not drawn, so it is not handed out either.
+  assert.equal(publicForm({ ...form, status: 'draft' }), null);
+  assert.equal(publicForm(null), null);
 });
 
 /* --------------------------------------------------------- shared sections */

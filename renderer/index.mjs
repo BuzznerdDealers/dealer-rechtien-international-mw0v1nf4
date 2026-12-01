@@ -196,7 +196,14 @@
 // 4.26.4 — posts: the `post-feed` widget (post snippets, paged, hidden when there are none) and
 // `post-article` (one post, for the Post template's live post page), with the blog pages and
 // post template that use them.
-export const RENDERER_VERSION = '4.26.4';
+// 4.27.0 — a live post draws like a page. The build writes /partials/post-context.json beside
+// the post shell (components, the Buttons library, forms as `publicForm`, menus, icons, the page
+// list, the site's own widgets) and the client hands it to the renderer, so shared sections,
+// custom widgets, library buttons and forms in a post are no longer dropped; the post's
+// instance styles, component CSS/scripts and own script now apply; a Latest posts block in a
+// post reads the live posts. The shell is always /blog/_post. Also carries the Text and
+// Heading typography fix (`copy` style fields), which 4.26.4 sites never received.
+export const RENDERER_VERSION = '4.27.0';
 
 export {
   LOCATION_SOURCE,
@@ -354,6 +361,7 @@ export {
 
 export {
   renderForm,
+  publicForm,
   operatorsForFieldType,
   defaultConfirmation,
   FIELD_TYPES,
