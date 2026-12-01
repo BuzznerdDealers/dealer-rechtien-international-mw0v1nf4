@@ -199,9 +199,9 @@
             {
               "id": "nb-east",
               "label": "East",
-              "type": "url",
-              "ref": null,
-              "url": "showrooms?fvid=1078",
+              "type": "inventory",
+              "ref": "showrooms?fvid=1078",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -209,9 +209,9 @@
             {
               "id": "nb-dorsey",
               "label": "Dorsey Trailers",
-              "type": "url",
-              "ref": null,
-              "url": "showrooms?fvid=1060",
+              "type": "inventory",
+              "ref": "showrooms?fvid=1060",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -219,9 +219,9 @@
             {
               "id": "nb-navigator",
               "label": "Navigator Forklifts",
-              "type": "url",
-              "ref": null,
-              "url": "showrooms?fvid=1099",
+              "type": "inventory",
+              "ref": "showrooms?fvid=1099",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -381,9 +381,9 @@
             {
               "id": "nc-news",
               "label": "News & Press",
-              "type": "url",
-              "ref": null,
-              "url": "/blog",
+              "type": "page",
+              "ref": "blog",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -593,9 +593,9 @@
                 {
                   "id": "item-60",
                   "label": "East Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1078",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1078",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -603,9 +603,9 @@
                 {
                   "id": "item-61",
                   "label": "Dorsey Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1060",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1060",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -613,9 +613,9 @@
                 {
                   "id": "item-76",
                   "label": "Summit Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1030",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1030",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -644,9 +644,9 @@
                 {
                   "id": "item-62",
                   "label": "Forklifts",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1099",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1099",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1077,9 +1077,9 @@
                 {
                   "id": "item-53",
                   "label": "Blog",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/blog",
+                  "type": "page",
+                  "ref": "blog",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
