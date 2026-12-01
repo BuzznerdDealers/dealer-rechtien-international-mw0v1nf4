@@ -295,6 +295,15 @@
     "active": true
   },
   {
+    "id": "jump-to-schedule-mobile-service",
+    "label": "Schedule mobile service",
+    "url": "#schedule",
+    "style": "primary",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
     "id": "rental-lease-inquiry",
     "label": "Rental or lease inquiry",
     "url": "/lease-rental#requests",

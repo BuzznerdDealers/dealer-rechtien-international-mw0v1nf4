@@ -112,6 +112,7 @@ main .bz-section.bz-section[data-bz-node="split"][data-bz-type]{padding-block:0}
 [data-bz-node="included-cta"] .bz-btns{margin-top:var(--space-5)}
 /* ---- Request form ------------------------------------------------------------------------------- */
 .bz-section[data-bz-node="schedule"]{background:#fff}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 [data-bz-node="schedule-row"]{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 [data-bz-node="schedule-row"]>.bz-col{grid-column:auto}
 [data-bz-node="schedule-copy"] .bz-text p{max-width:34rem}

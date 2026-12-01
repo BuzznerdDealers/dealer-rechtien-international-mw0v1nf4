@@ -68,8 +68,7 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "schedule-mobile-service",
-                        "url": "#mobileservice"
+                        "ctaId": "jump-to-schedule-mobile-service"
                       },
                       {
                         "ctaId": "rental-lease-inquiry"
@@ -337,8 +336,7 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "schedule-mobile-service",
-                        "url": "#schedulemobile"
+                        "ctaId": "jump-to-schedule-mobile-service"
                       },
                       {
                         "ctaId": "lease-rental-page",
@@ -461,7 +459,8 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 8
+        "paddingY": 8,
+        "anchor": "schedule"
       },
       "children": [
         {
@@ -802,7 +801,7 @@
                   "props": {
                     "items": [
                       {
-                        "ctaId": "schedule-mobile-service"
+                        "ctaId": "jump-to-schedule-mobile-service"
                       },
                       {
                         "ctaId": "rental-lease-inquiry",
