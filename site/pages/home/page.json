@@ -197,7 +197,7 @@
                 "height": 200,
                 "alt": "Dorsey Trailers"
               },
-              "url": "/store/showrooms?fvid=1088",
+              "url": "/showrooms?fvid=1088",
               "regions": "florida carolina"
             },
             {
@@ -208,7 +208,7 @@
                 "height": 56,
                 "alt": "East"
               },
-              "url": "/store/showrooms?fvid=1087",
+              "url": "/showrooms?fvid=1078",
               "regions": "florida"
             },
             {
@@ -219,7 +219,7 @@
                 "height": 140,
                 "alt": "Summit"
               },
-              "url": "/store/showrooms?fvid=1106",
+              "url": "/showrooms?fvid=1030",
               "regions": "carolina"
             },
             {
@@ -230,7 +230,7 @@
                 "height": 160,
                 "alt": "Hino Trucks"
               },
-              "url": "/store/showrooms?fvid=578",
+              "url": "/showrooms?fvid=1021",
               "regions": "florida carolina"
             },
             {
@@ -241,7 +241,7 @@
                 "height": 393,
                 "alt": "International"
               },
-              "url": "/store/showrooms?fvid=667",
+              "url": "/showrooms?fvid=1013",
               "regions": "florida carolina"
             },
             {
@@ -288,7 +288,7 @@
                 "height": 200,
                 "alt": "Navigator Forklifts"
               },
-              "url": "/store/showrooms?fvid=1146",
+              "url": "/showrooms?fvid=1099",
               "regions": "florida carolina"
             }
           ]
