@@ -100,19 +100,20 @@
           }
         },
         {
+          "id": "postsList",
+          "type": "postsList",
+          "props": {
+            "headingLevel": 2,
+            "count": 3,
+            "showDates": true
+          }
+        },
+        {
           "id": "widget",
           "type": "widget",
           "props": {
             "widget": "post-feed",
-            "snapshot": {
-              "heading": "",
-              "tagLabels": [],
-              "total": 0,
-              "page": 1,
-              "pageCount": 1,
-              "viewAllHref": null,
-              "posts": []
-            }
+            "snapshot": null
           }
         }
       ]
