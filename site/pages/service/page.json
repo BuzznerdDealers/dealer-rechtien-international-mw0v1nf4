@@ -297,12 +297,12 @@
         "data": {
           "locations": [
             {
-              "id": "18",
+              "id": "45",
               "name": "Miami",
               "subtitle": "",
-              "slug": "miami-2",
+              "slug": "miami",
               "num": "01",
-              "href": "/locations/miami-2",
+              "href": "/locations/miami",
               "streetAddress": "7227 NW 74th Ave",
               "city": "Miami",
               "region": "FL",
@@ -323,7 +323,7 @@
               "perk2": null,
               "perk3": null,
               "departments": "Sales · Service · Parts",
-              "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+              "hours": "Sales: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
               "phone2": null,
               "phone2Url": null,
               "phone3": null,
@@ -335,8 +335,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/80/miami-1.png",
-                "alt": "miami-1.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/85/xnn8iexojeeyyvwx3d5n.webp",
+                "alt": "xnn8iexojeeyyvwx3d5n.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -348,7 +348,7 @@
                   "phone": null,
                   "phoneUrl": null,
                   "email": null,
-                  "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                 },
                 {
                   "name": "Service",
@@ -356,7 +356,7 @@
                   "phone": null,
                   "phoneUrl": null,
                   "email": null,
-                  "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                 },
                 {
                   "name": "Parts",
@@ -371,7 +371,7 @@
                 {
                   "department": "Sales",
                   "key": "sales",
-                  "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                   "days": [
                     {
                       "day": "Sunday",
@@ -382,36 +382,36 @@
                     },
                     {
                       "day": "Monday",
-                      "hours": "08:00 AM - 06:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Tuesday",
-                      "hours": "08:00 AM - 06:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Wednesday",
-                      "hours": "08:00 AM - 06:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Thursday",
-                      "hours": "08:00 AM - 06:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Friday",
-                      "hours": "08:00 AM - 06:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 06:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "18:00",
                       "closed": false
                     },
@@ -427,7 +427,7 @@
                 {
                   "department": "Service",
                   "key": "service",
-                  "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                   "days": [
                     {
                       "day": "Sunday",
@@ -473,10 +473,10 @@
                     },
                     {
                       "day": "Saturday",
-                      "hours": "Closed",
-                      "opensAt": null,
-                      "closesAt": null,
-                      "closed": true
+                      "hours": "08:00 AM - 12:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "12:00",
+                      "closed": false
                     }
                   ]
                 },
@@ -539,7 +539,7 @@
               ]
             },
             {
-              "id": "22",
+              "id": "46",
               "name": "Ft. Lauderdale",
               "subtitle": "",
               "slug": "ft-lauderdale",
@@ -577,8 +577,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/e4/location-headers.png",
-                "alt": "location-headers.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/f0/lft-lau-location-headers.webp",
+                "alt": "lft-lau-location-headers.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -717,7 +717,7 @@
               ]
             },
             {
-              "id": "23",
+              "id": "47",
               "name": "Riviera Beach",
               "subtitle": "",
               "slug": "riviera-beach",
@@ -743,7 +743,7 @@
               "perk2": null,
               "perk3": null,
               "departments": "Sales · Service · Parts",
-              "hours": "Sales: 08:00 AM - 05:00 PM Mon–Fri\n\nService: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+              "hours": "Sales: 07:00 AM - 05:00 PM Mon–Fri\n\nService: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
               "phone2": null,
               "phone2Url": null,
               "phone3": null,
@@ -755,8 +755,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/ab/location-headers-1-1.png",
-                "alt": "location-headers-1-1.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/31/rivera-location-headers-1-1.webp",
+                "alt": "rivera-location-headers-1-1.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -768,7 +768,7 @@
                   "phone": null,
                   "phoneUrl": null,
                   "email": null,
-                  "hours": "08:00 AM - 05:00 PM Mon–Fri"
+                  "hours": "07:00 AM - 05:00 PM Mon–Fri"
                 },
                 {
                   "name": "Service",
@@ -791,7 +791,7 @@
                 {
                   "department": "Sales",
                   "key": "sales",
-                  "summary": "08:00 AM - 05:00 PM Mon–Fri",
+                  "summary": "07:00 AM - 05:00 PM Mon–Fri",
                   "days": [
                     {
                       "day": "Sunday",
@@ -802,36 +802,36 @@
                     },
                     {
                       "day": "Monday",
-                      "hours": "08:00 AM - 05:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 05:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Tuesday",
-                      "hours": "08:00 AM - 05:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 05:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Wednesday",
-                      "hours": "08:00 AM - 05:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 05:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Thursday",
-                      "hours": "08:00 AM - 05:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 05:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Friday",
-                      "hours": "08:00 AM - 05:00 PM",
-                      "opensAt": "08:00",
+                      "hours": "07:00 AM - 05:00 PM",
+                      "opensAt": "07:00",
                       "closesAt": "17:00",
                       "closed": false
                     },
@@ -959,7 +959,7 @@
               ]
             },
             {
-              "id": "24",
+              "id": "48",
               "name": "Ft. Pierce",
               "subtitle": "",
               "slug": "ft-pierce",
@@ -997,8 +997,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/66/location-headers-3.png",
-                "alt": "location-headers-3.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/20/pierce-location-headers-3.webp",
+                "alt": "pierce-location-headers-3.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1201,7 +1201,7 @@
               ]
             },
             {
-              "id": "25",
+              "id": "49",
               "name": "Ft. Myers",
               "subtitle": "",
               "slug": "ft-myers",
@@ -1239,8 +1239,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/cf/location-headers-2.png",
-                "alt": "location-headers-2.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/86/myer-location-headers-2.webp",
+                "alt": "myer-location-headers-2.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1443,14 +1443,14 @@
               ]
             },
             {
-              "id": "19",
+              "id": "50",
               "name": "Columbia",
               "subtitle": "",
-              "slug": "columbia-2",
+              "slug": "columbia",
               "num": "06",
-              "href": "/locations/columbia-2",
+              "href": "/locations/columbia",
               "streetAddress": "1619 Bluff Road",
-              "city": "Columbia,",
+              "city": "Columbia",
               "region": "SC",
               "postalCode": "29201",
               "country": null,
@@ -1458,7 +1458,7 @@
               "longitude": null,
               "phone": "(803) 799-4923",
               "phoneUrl": "tel:8037994923",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1619%20Bluff%20Road%2C%20Columbia%2C%2C%20SC%2C%2029201",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1619%20Bluff%20Road%2C%20Columbia%2C%20SC%2C%2029201",
               "email": null,
               "brands": "",
               "services": "",
@@ -1481,8 +1481,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/a4/location-headers-5.png",
-                "alt": "location-headers-5.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/93/columbia-location-headers-5.webp",
+                "alt": "columbia-location-headers-5.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1621,7 +1621,7 @@
               ]
             },
             {
-              "id": "20",
+              "id": "51",
               "name": "Greenville",
               "subtitle": "",
               "slug": "greenville",
@@ -1634,8 +1634,8 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "",
-              "phoneUrl": null,
+              "phone": "(864) 335-0440",
+              "phoneUrl": "tel:8643350440",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=1501%20Whitehorse%20Rd%2C%20Greenville%2C%20SC%2C%2029605",
               "email": null,
               "brands": "",
@@ -1646,8 +1646,8 @@
               "perk1": null,
               "perk2": null,
               "perk3": null,
-              "departments": "Service · Parts",
-              "hours": "Service: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri",
+              "departments": "Service · Parts · Leasing · Leasing Repairs",
+              "hours": "Service: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri\n\nLeasing: 08:00 AM - 05:00 PM Mon–Fri\n\nLeasing Repairs: 08:00 AM - 05:00 PM Mon–Fri",
               "phone2": null,
               "phone2Url": null,
               "phone3": null,
@@ -1659,8 +1659,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/0f/location-headers-9.png",
-                "alt": "location-headers-9.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/a2/greenville-location-headers-9.webp",
+                "alt": "greenville-location-headers-9.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1681,6 +1681,22 @@
                   "phoneUrl": null,
                   "email": null,
                   "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                },
+                {
+                  "name": "Leasing",
+                  "key": "leasing",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "08:00 AM - 05:00 PM Mon–Fri"
+                },
+                {
+                  "name": "Leasing Repairs",
+                  "key": "leasing_repairs",
+                  "phone": null,
+                  "phoneUrl": null,
+                  "email": null,
+                  "hours": "08:00 AM - 05:00 PM Mon–Fri"
                 }
               ],
               "hoursRows": [
@@ -1795,11 +1811,123 @@
                       "closed": true
                     }
                   ]
+                },
+                {
+                  "department": "Leasing",
+                  "key": "leasing",
+                  "summary": "08:00 AM - 05:00 PM Mon–Fri",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    }
+                  ]
+                },
+                {
+                  "department": "Leasing Repairs",
+                  "key": "leasing_repairs",
+                  "summary": "08:00 AM - 05:00 PM Mon–Fri",
+                  "days": [
+                    {
+                      "day": "Sunday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    },
+                    {
+                      "day": "Monday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Tuesday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Wednesday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Thursday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Friday",
+                      "hours": "08:00 AM - 05:00 PM",
+                      "opensAt": "08:00",
+                      "closesAt": "17:00",
+                      "closed": false
+                    },
+                    {
+                      "day": "Saturday",
+                      "hours": "Closed",
+                      "opensAt": null,
+                      "closesAt": null,
+                      "closed": true
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "26",
+              "id": "52",
               "name": "Charleston",
               "subtitle": "",
               "slug": "charleston",
@@ -1825,7 +1953,7 @@
               "perk2": null,
               "perk3": null,
               "departments": "Service · Parts · Leasing · Leasing Repairs",
-              "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri\n\nLeasing: 09:00 AM - 05:00 PM Mon–Fri\n\nLeasing Repairs: 07:00 AM - 04:00 PM Mon–Fri",
+              "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri\n\nLeasing: 09:00 AM - 05:00 PM Mon–Fri\n\nLeasing Repairs: 07:00 AM - 04:00 PM Mon–Fri",
               "phone2": null,
               "phone2Url": null,
               "phone3": null,
@@ -1837,8 +1965,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/8c/location-headers-4.png",
-                "alt": "location-headers-4.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/0d/charleston-location-headers-4.webp",
+                "alt": "charleston-location-headers-4.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1858,7 +1986,7 @@
                   "phone": null,
                   "phoneUrl": null,
                   "email": null,
-                  "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                  "hours": "07:00 AM - 06:00 PM Mon–Fri"
                 },
                 {
                   "name": "Leasing",
@@ -1937,7 +2065,7 @@
                 {
                   "department": "Parts",
                   "key": "parts",
-                  "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                  "summary": "07:00 AM - 06:00 PM Mon–Fri",
                   "days": [
                     {
                       "day": "Sunday",
@@ -1948,37 +2076,37 @@
                     },
                     {
                       "day": "Monday",
-                      "hours": "07:00 AM - 05:00 PM",
+                      "hours": "07:00 AM - 06:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "17:00",
+                      "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Tuesday",
-                      "hours": "07:00 AM - 05:00 PM",
+                      "hours": "07:00 AM - 06:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "17:00",
+                      "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Wednesday",
-                      "hours": "07:00 AM - 05:00 PM",
+                      "hours": "07:00 AM - 06:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "17:00",
+                      "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Thursday",
-                      "hours": "07:00 AM - 05:00 PM",
+                      "hours": "07:00 AM - 06:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "17:00",
+                      "closesAt": "18:00",
                       "closed": false
                     },
                     {
                       "day": "Friday",
-                      "hours": "07:00 AM - 05:00 PM",
+                      "hours": "07:00 AM - 06:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "17:00",
+                      "closesAt": "18:00",
                       "closed": false
                     },
                     {
@@ -2105,7 +2233,7 @@
               ]
             },
             {
-              "id": "27",
+              "id": "53",
               "name": "Florence",
               "subtitle": "",
               "slug": "florence",
@@ -2143,8 +2271,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/59/location-headers-7.png",
-                "alt": "location-headers-7.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/7e/florence-location-headers-7.webp",
+                "alt": "florence-location-headers-7.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -2347,7 +2475,7 @@
               ]
             },
             {
-              "id": "28",
+              "id": "54",
               "name": "Greer",
               "subtitle": "",
               "slug": "greer",
@@ -2385,8 +2513,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/f8/location-headers-8.png",
-                "alt": "location-headers-8.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/67/greer-location-headers-8.webp",
+                "alt": "greer-location-headers-8.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -2653,7 +2781,7 @@
               ]
             },
             {
-              "id": "31",
+              "id": "55",
               "name": "Conway",
               "subtitle": "",
               "slug": "conway",
@@ -2679,7 +2807,7 @@
               "perk2": null,
               "perk3": null,
               "departments": "Service · Parts",
-              "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri",
+              "hours": "Service: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri",
               "phone2": null,
               "phone2Url": null,
               "phone3": null,
@@ -2691,8 +2819,8 @@
                 "alt": ""
               },
               "banner": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/7a/location-headers-6.png",
-                "alt": "location-headers-6.png"
+                "src": "https://vendure.buzznerdrv.com/assets/source/40/conway-location-headers-6.webp",
+                "alt": "conway-location-headers-6.webp"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -2704,7 +2832,7 @@
                   "phone": null,
                   "phoneUrl": null,
                   "email": null,
-                  "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                  "hours": "07:00 AM - 05:00 PM Mon–Fri"
                 },
                 {
                   "name": "Parts",
@@ -2712,14 +2840,14 @@
                   "phone": null,
                   "phoneUrl": null,
                   "email": null,
-                  "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                  "hours": "07:00 AM - 05:00 PM Mon–Fri"
                 }
               ],
               "hoursRows": [
                 {
                   "department": "Service",
                   "key": "service",
-                  "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                  "summary": "07:00 AM - 05:00 PM Mon–Fri",
                   "days": [
                     {
                       "day": "Sunday",
@@ -2730,37 +2858,37 @@
                     },
                     {
                       "day": "Monday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Tuesday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Wednesday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Thursday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Friday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
@@ -2775,7 +2903,7 @@
                 {
                   "department": "Parts",
                   "key": "parts",
-                  "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                  "summary": "07:00 AM - 05:00 PM Mon–Fri",
                   "days": [
                     {
                       "day": "Sunday",
@@ -2786,37 +2914,37 @@
                     },
                     {
                       "day": "Monday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Tuesday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Wednesday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Thursday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
                       "day": "Friday",
-                      "hours": "07:00 AM - 06:00 PM",
+                      "hours": "07:00 AM - 05:00 PM",
                       "opensAt": "07:00",
-                      "closesAt": "18:00",
+                      "closesAt": "17:00",
                       "closed": false
                     },
                     {
@@ -3139,7 +3267,8 @@
                     "align": "left",
                     "items": [
                       {
-                        "ctaId": "contact-body-shop"
+                        "ctaId": "contact-body-shop",
+                        "url": "/body-shop"
                       }
                     ]
                   }
