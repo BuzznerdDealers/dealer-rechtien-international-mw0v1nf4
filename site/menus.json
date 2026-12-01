@@ -168,20 +168,22 @@
               "label": "IC Bus",
               "type": "url",
               "ref": null,
-              "url": "/#brands",
-              "newTab": false,
+              "url": "https://www.icbus.com/",
+              "newTab": true,
               "icon": null,
-              "children": []
+              "children": [],
+              "showIcon": true
             },
             {
               "id": "nb-idealease",
               "label": "Idealease",
               "type": "url",
               "ref": null,
-              "url": "/#brands",
-              "newTab": false,
+              "url": "https://www.idealease.com/",
+              "newTab": true,
               "icon": null,
-              "children": []
+              "children": [],
+              "showIcon": true
             },
             {
               "id": "nb-kalmar",
