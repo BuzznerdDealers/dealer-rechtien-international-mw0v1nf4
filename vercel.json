@@ -6,19 +6,19 @@
   "rewrites": [
     {
       "source": "/store",
-      "destination": "https://rechtien-international.ai4dealerships.com/store"
+      "destination": "https://rechtien-truck-group.buzznerdrv.com/store"
     },
     {
       "source": "/store/",
-      "destination": "https://rechtien-international.ai4dealerships.com/store/"
+      "destination": "https://rechtien-truck-group.buzznerdrv.com/store/"
     },
     {
       "source": "/store/:path*/",
-      "destination": "https://rechtien-international.ai4dealerships.com/store/:path*/"
+      "destination": "https://rechtien-truck-group.buzznerdrv.com/store/:path*/"
     },
     {
       "source": "/store/:path*",
-      "destination": "https://rechtien-international.ai4dealerships.com/store/:path*"
+      "destination": "https://rechtien-truck-group.buzznerdrv.com/store/:path*"
     },
     {
       "source": "/blog",
