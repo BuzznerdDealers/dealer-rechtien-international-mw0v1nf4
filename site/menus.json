@@ -240,9 +240,9 @@
             {
               "id": "ns-new-trucks",
               "label": "New Trucks",
-              "type": "inventory",
-              "ref": "inventory?condition=new",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/inventory/truck?fvid=770",
               "newTab": false,
               "icon": null,
               "children": []
@@ -250,9 +250,9 @@
             {
               "id": "ns-used-trucks",
               "label": "Used Trucks",
-              "type": "inventory",
-              "ref": "inventory?condition=used",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/inventory/truck?fvid=784",
               "newTab": false,
               "icon": null,
               "children": []
