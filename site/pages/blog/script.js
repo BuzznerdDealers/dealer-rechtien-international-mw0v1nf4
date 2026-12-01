@@ -22,11 +22,8 @@
   var PLACEHOLDER = '/images/post-placeholder.svg';
   var config = {};
   try { config = JSON.parse(widget.getAttribute('data-bz-config') || '{}') || {}; } catch (e) { config = {}; }
-  // Cards per page: 9 gives three full rows. Change the number here (Custom code on this page), or set
-  // `pageSize` in the post-feed widget's config if you want it beside the widget's other settings.
+  // Cards per page. Set `pageSize` in the post-feed widget's config to change it; 9 gives three full rows.
   var PAGE_SIZE = Math.max(1, parseInt(config.pageSize, 10) || 9);
-  // `pageSize` is this page's own setting, so it is not forwarded to the posts API.
-  var feedConfig = Object.assign({}, config); delete feedConfig.pageSize;
   // Category filters. Left empty, the row offers every tag assigned to posts in Posts (most-used first).
   // To pin a fixed set and order instead, list the names here, e.g. ['Service', 'Parts', 'Fleet'].
   var preset = [];
@@ -45,7 +42,7 @@
   function fetchPage(n) {
     return fetch(API + '?page=' + n, {
       method: 'POST', headers: { 'content-type': 'application/json' }, credentials: 'same-origin', cache: 'no-store',
-      body: JSON.stringify({ config: Object.assign({}, feedConfig, { page: n, urlTags: [] }) })
+      body: JSON.stringify({ config: Object.assign({}, config, { page: n, urlTags: [] }) })
     }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
   }
   function loadAll() {

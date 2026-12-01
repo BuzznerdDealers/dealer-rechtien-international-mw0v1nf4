@@ -240,9 +240,9 @@
             {
               "id": "ns-new-trucks",
               "label": "New Trucks",
-              "type": "url",
-              "ref": null,
-              "url": "/store/inventory/truck?fvid=770",
+              "type": "inventory",
+              "ref": "inventory/truck?fvid=770",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -250,9 +250,9 @@
             {
               "id": "ns-used-trucks",
               "label": "Used Trucks",
-              "type": "url",
-              "ref": null,
-              "url": "/store/inventory/truck?fvid=784",
+              "type": "inventory",
+              "ref": "inventory/truck?fvid=784",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -260,9 +260,9 @@
             {
               "id": "ns-new-trailers",
               "label": "Trailers",
-              "type": "url",
-              "ref": null,
-              "url": "/store/inventory/trailer",
+              "type": "inventory",
+              "ref": "inventory/trailer",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -565,9 +565,9 @@
         {
           "id": "item-9",
           "label": "Trailers",
-          "type": "url",
-          "ref": null,
-          "url": "/#",
+          "type": "inventory",
+          "ref": "inventory/trailer",
+          "url": null,
           "newTab": false,
           "icon": null,
           "children": [
@@ -583,9 +583,9 @@
                 {
                   "id": "item-59",
                   "label": "All Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/inventory/trailer",
+                  "type": "inventory",
+                  "ref": "inventory/trailer",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -613,20 +613,11 @@
                 {
                   "id": "item-76",
                   "label": "Summit Trailers",
-                  "type": "inventory",
-                  "ref": "showrooms?fvid=1030",
-                  "url": null,
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                },
-                {
-                  "id": "item-64",
-                  "label": "Used Trailers",
                   "type": "url",
                   "ref": null,
-                  "url": "/#",
-                  "newTab": false,
+                  "url": "https://www.summittrailer.com/",
+                  "newTab": true,
+                  "showIcon": true,
                   "icon": null,
                   "children": []
                 }
@@ -747,9 +738,9 @@
                 {
                   "id": "hn-loc-columbia",
                   "label": "Columbia",
-                  "type": "location",
-                  "ref": "columbia-2",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/locations/columbia",
                   "newTab": false,
                   "icon": null,
                   "children": []
