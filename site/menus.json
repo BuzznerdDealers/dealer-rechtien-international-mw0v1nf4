@@ -613,13 +613,13 @@
                 {
                   "id": "item-76",
                   "label": "Summit Trailers",
-                  "type": "inventory",
-                  "ref": "https://www.summittrailer.com/",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "https://www.summittrailer.com/",
                   "newTab": true,
+                  "showIcon": true,
                   "icon": null,
-                  "children": [],
-                  "showIcon": true
+                  "children": []
                 }
               ]
             },
