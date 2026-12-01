@@ -399,9 +399,9 @@
             {
               "id": "nc-news",
               "label": "News & Press",
-              "type": "url",
-              "ref": null,
-              "url": "/blog",
+              "type": "page",
+              "ref": "blog",
+              "url": null,
               "newTab": false,
               "icon": null,
               "children": []
@@ -611,9 +611,9 @@
                 {
                   "id": "item-60",
                   "label": "East Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1087",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1087",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -621,9 +621,9 @@
                 {
                   "id": "item-61",
                   "label": "Dorsey Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1088",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1088",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -631,9 +631,9 @@
                 {
                   "id": "item-76",
                   "label": "Summit Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1106",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1106",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -662,9 +662,9 @@
                 {
                   "id": "item-62",
                   "label": "Forklifts",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/store/showrooms?fvid=1146",
+                  "type": "inventory",
+                  "ref": "showrooms?fvid=1146",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1105,9 +1105,9 @@
                 {
                   "id": "item-53",
                   "label": "Blog",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/blog",
+                  "type": "page",
+                  "ref": "blog",
+                  "url": null,
                   "newTab": false,
                   "icon": null,
                   "children": []
