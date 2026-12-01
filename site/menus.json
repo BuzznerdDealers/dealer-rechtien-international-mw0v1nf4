@@ -737,9 +737,9 @@
                 {
                   "id": "hn-loc-columbia",
                   "label": "Columbia",
-                  "type": "location",
-                  "ref": "columbia-2",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/columbia",
                   "newTab": false,
                   "icon": null,
                   "children": []
