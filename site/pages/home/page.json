@@ -230,7 +230,7 @@
                 "height": 160,
                 "alt": "Hino Trucks"
               },
-              "url": "/showrooms?fvid=1021",
+              "url": "/store/showrooms?fvid=1021",
               "regions": "florida carolina"
             },
             {
@@ -241,7 +241,7 @@
                 "height": 393,
                 "alt": "International"
               },
-              "url": "/showrooms?fvid=1013",
+              "url": "/store/showrooms?fvid=1013",
               "regions": "florida carolina"
             },
             {
@@ -288,7 +288,7 @@
                 "height": 200,
                 "alt": "Navigator Forklifts"
               },
-              "url": "/showrooms?fvid=1099",
+              "url": "/store/showrooms?fvid=1099",
               "regions": "florida carolina"
             }
           ]
