@@ -205,15 +205,15 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 .bl-card:hover::after{opacity:1}
 .bl-card__img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;background:#f3f3f3}
 .bl-card__body{display:flex;flex-direction:column;flex:1;padding:33px 28px 36px}
-.bl-card__meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 14px;font:400 14px/1.4 var(--font-body);letter-spacing:0;color:#6b6a66}
-.bl-card__cat{font:800 .75rem/1.4 var(--font-body);letter-spacing:.14em;color:var(--bl-ink)}
-.bl-card__title{margin:0 0 16px;font:700 19px/1.35 var(--font-heading);letter-spacing:.005em;text-transform:uppercase;color:var(--bl-ink)}
+.bl-card__meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 14px;font:400 13px/1.4 var(--font-body);letter-spacing:0;color:#6b6a66}
+.bl-card__cat{font:800 .6875rem/1.4 var(--font-body);letter-spacing:.14em;color:var(--bl-ink)}
+.bl-card__title{margin:0 0 16px;font:700 19px/1.25 var(--font-heading);letter-spacing:.005em;text-transform:uppercase;color:var(--bl-ink)}
 .bl-card__title a{color:inherit;text-decoration:none}
 /* the title link stretches over the whole card, so a click anywhere on it opens the post */
 .bl-card__title a::after{content:"";position:absolute;inset:0;z-index:1}
 .bl-card__more{position:relative;z-index:3}
-.bl-card__ex{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 25px;font-size:16px;line-height:1.7;color:#4b4a46}
-.bl-card__more{margin-top:auto;font:700 15px/1.4 var(--font-body);letter-spacing:0;color:var(--bl-ink);text-decoration:none}
+.bl-card__ex{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 25px;font-size:14.5px;line-height:1.65;color:#4b4a46}
+.bl-card__more{margin-top:auto;font:700 14px/1.4 var(--font-body);letter-spacing:0;color:var(--bl-ink);text-decoration:none}
 .bl-card__arrow{font-weight:400;margin-left:.3em}
 .bl-card__more:hover{text-decoration:underline;text-underline-offset:3px}
 .bl-empty{margin:var(--space-5) 0;padding:48px 24px;text-align:center;border:1px dashed var(--bl-line);font-size:.9375rem;color:#6b6a66}
@@ -228,8 +228,8 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 
 /* Filter chips and pager, matched to the reference: small square chips, the active one solid ink,
    a centred page counter between the older / next links. */
-.bl-chips{gap:8px;margin-bottom:clamp(32px,3.5vw,48px)}
-.bl-chip{height:30px;padding:0 14px;font:700 .625rem/1 var(--font-body);border-color:#cfcfca}
+.bl-chips{gap:10px;margin-bottom:clamp(32px,3.5vw,48px)}
+.bl-chip{height:40px;padding:0 16px;font:600 .8125rem/1 var(--font-body);border-color:#dcdcd8}
 .bl-chip.is-active{background:var(--bl-ink);border-color:var(--bl-ink);color:#fff}
 /* Intro lines up with the filter row and the card grid below it. */
 .bz-section[data-bz-node="bl-intro"]>.bz-container{max-width:1280px;padding-inline:var(--space-4)}
