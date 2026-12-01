@@ -113,6 +113,9 @@
           "type": "widget",
           "props": {
             "widget": "post-feed",
+            "config": {
+              "limit": 9
+            },
             "snapshot": null
           }
         }
