@@ -650,16 +650,6 @@
                   "newTab": false,
                   "icon": null,
                   "children": []
-                },
-                {
-                  "id": "item-63",
-                  "label": "Used Forklifts",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/#",
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
                 }
               ]
             }
