@@ -253,7 +253,8 @@
                 "alt": "IC Bus"
               },
               "url": "https://www.icbus.com/",
-              "regions": "carolina"
+              "regions": "carolina",
+              "newTab": true
             },
             {
               "name": "Idealease",
@@ -264,7 +265,8 @@
                 "alt": "Idealease"
               },
               "url": "https://www.idealease.com/",
-              "regions": "florida carolina"
+              "regions": "florida carolina",
+              "newTab": true
             },
             {
               "name": "Kalmar Ottawa",
@@ -275,7 +277,8 @@
                 "alt": "Kalmar Ottawa"
               },
               "url": "https://ottawatruckscenter.com/inventory/",
-              "regions": "florida"
+              "regions": "florida",
+              "newTab": true
             },
             {
               "name": "Navigator Forklifts",

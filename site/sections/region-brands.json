@@ -49,6 +49,11 @@
           "label": "View now links to"
         },
         {
+          "key": "newTab",
+          "type": "boolean",
+          "label": "Opens in a new tab (for links to other websites)"
+        },
+        {
           "key": "regions",
           "type": "text",
           "label": "Regions it shows under (space-separated keys)"
@@ -169,7 +174,8 @@
                       {
                         "label": "View now",
                         "url": "{{url}}",
-                        "style": "secondary"
+                        "style": "secondary",
+                        "newTab": "{{newTab}}"
                       }
                     ],
                     "align": "left"
