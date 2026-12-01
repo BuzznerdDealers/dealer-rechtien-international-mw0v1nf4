@@ -104,7 +104,7 @@
           "type": "postsList",
           "props": {
             "headingLevel": 2,
-            "count": 6,
+            "count": 9,
             "showDates": true
           }
         },
