@@ -619,16 +619,6 @@
                   "newTab": false,
                   "icon": null,
                   "children": []
-                },
-                {
-                  "id": "item-64",
-                  "label": "Used Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/#",
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
                 }
               ]
             },
