@@ -170,9 +170,9 @@
               "ref": null,
               "url": "https://www.icbus.com/",
               "newTab": true,
+              "showIcon": true,
               "icon": null,
-              "children": [],
-              "showIcon": true
+              "children": []
             },
             {
               "id": "nb-idealease",
@@ -181,9 +181,9 @@
               "ref": null,
               "url": "https://www.idealease.com/",
               "newTab": true,
+              "showIcon": true,
               "icon": null,
-              "children": [],
-              "showIcon": true
+              "children": []
             },
             {
               "id": "nb-kalmar",
@@ -242,7 +242,7 @@
               "label": "New Trucks",
               "type": "url",
               "ref": null,
-              "url": "/inventory/truck?fvid=770",
+              "url": "/store/inventory/truck?fvid=770",
               "newTab": false,
               "icon": null,
               "children": []
@@ -252,27 +252,17 @@
               "label": "Used Trucks",
               "type": "url",
               "ref": null,
-              "url": "/inventory/truck?fvid=784",
+              "url": "/store/inventory/truck?fvid=784",
               "newTab": false,
               "icon": null,
               "children": []
             },
             {
               "id": "ns-new-trailers",
-              "label": "New Trailers",
-              "type": "inventory",
-              "ref": "inventory",
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": []
-            },
-            {
-              "id": "ns-used-trailers",
-              "label": "Used Trailers",
-              "type": "inventory",
-              "ref": "inventory",
-              "url": null,
+              "label": "Trailers",
+              "type": "url",
+              "ref": null,
+              "url": "/store/inventory/trailer",
               "newTab": false,
               "icon": null,
               "children": []
