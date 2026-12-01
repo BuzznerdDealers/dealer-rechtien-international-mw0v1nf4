@@ -614,11 +614,12 @@
                   "id": "item-76",
                   "label": "Summit Trailers",
                   "type": "inventory",
-                  "ref": "showrooms?fvid=1030",
+                  "ref": "https://www.summittrailer.com/",
                   "url": null,
-                  "newTab": false,
+                  "newTab": true,
                   "icon": null,
-                  "children": []
+                  "children": [],
+                  "showIcon": true
                 }
               ]
             },
