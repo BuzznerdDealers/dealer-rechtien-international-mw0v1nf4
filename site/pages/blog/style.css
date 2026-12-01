@@ -181,7 +181,7 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 :root{--bl-red:#ee2d24;--bl-red-d:#d3241c;--bl-line:#d8d8d4;--bl-ink:#1a1a18}
 .bz-section[data-bz-node="bl-latest"]>.bz-container{max-width:1280px;padding-inline:var(--space-4)}
 .bz-section[data-bz-node="bl-latest"]{padding-block:var(--space-5) clamp(56px,6vw,88px)}
-[data-bl-ready] .bz-widget--post-feed{display:none!important}
+[data-bl-ready] .bz-widget--post-feed,[data-bl-ready] [data-bz-node="postsList"]{display:none!important}
 .bl-chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 var(--space-7,48px);padding-top:var(--space-5);border-top:1px solid #e3e3e0}
 .bl-chip{appearance:none;cursor:pointer;margin:0;height:38px;padding:0 16px;border:1px solid var(--bl-line);border-radius:0;background:#fff;color:var(--bl-ink);font:700 .8125rem/1 var(--font-body);letter-spacing:0;text-transform:none;white-space:nowrap;transition:border-color .16s ease,background-color .16s ease}
 .bl-chip:hover{border-color:var(--bl-ink)}
@@ -240,3 +240,6 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 .bl-chip.is-active{background:var(--bl-ink);border-color:var(--bl-ink);color:#fff}
 .bl-pager{border-top:1px solid #e3e3e0;margin-top:clamp(40px,4vw,56px);padding-top:var(--space-4)}
 .bl-pager__info{flex:1;text-align:center;letter-spacing:.06em;text-transform:none;font-weight:400;font-size:.6875rem}
+/* Intro lines up with the filter row and the card grid below it. */
+.bz-section[data-bz-node="bl-intro"]>.bz-container{max-width:1280px;padding-inline:var(--space-4)}
+[data-bz-node="bl-intro-t"] p{max-width:46rem!important}
