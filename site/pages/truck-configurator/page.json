@@ -286,7 +286,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "/images/red-international-truck.jpg",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/d5/red-international-truck.jpg",
                       "alt": "A red International truck",
                       "width": 1200,
                       "height": 800
