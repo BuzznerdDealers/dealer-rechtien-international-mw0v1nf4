@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/ae/2017-internationala-prostara-driving-on-the-road-for-the-night.jpg",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/ae/2017-internationala-prostara-driving-on-the-road-for-the-night.jpg",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -123,7 +123,7 @@
           "items": [
             {
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/b8/picture_2.png",
+                "src": "https://vendure.buzznerdrv.com/assets/source/b8/picture_2.png",
                 "alt": "A technician beside a computerized truck alignment machine",
                 "width": 190,
                 "height": 181
@@ -131,7 +131,7 @@
             },
             {
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/75/picture_1.png",
+                "src": "https://vendure.buzznerdrv.com/assets/source/75/picture_1.png",
                 "alt": "A technician fitting an alignment sensor to a truck wheel",
                 "width": 186,
                 "height": 201
@@ -139,7 +139,7 @@
             },
             {
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/1d/picture_3.png",
+                "src": "https://vendure.buzznerdrv.com/assets/source/1d/picture_3.png",
                 "alt": "A technician adjusting the alignment on a truck wheel",
                 "width": 183,
                 "height": 152

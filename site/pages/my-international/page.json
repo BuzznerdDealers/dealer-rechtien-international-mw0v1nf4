@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/2c/int25-myinternational-tablet-1.avif",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/2c/int25-myinternational-tablet-1.avif",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -224,7 +224,7 @@
                   "props": {
                     "video": {
                       "src": "https://youtu.be/ktt4TRvpFec",
-                      "poster": "https://vendure.ai4dealerships.com/assets/source/c2/s13-1.jpg",
+                      "poster": "https://vendure.buzznerdrv.com/assets/source/c2/s13-1.jpg",
                       "title": "My International video (placeholder)"
                     },
                     "controls": true,
@@ -318,7 +318,7 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/advanced-remote-diagnostics",
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/60/int25-myinternational-desktop-office-1.avif",
+                "src": "https://vendure.buzznerdrv.com/assets/source/60/int25-myinternational-desktop-office-1.avif",
                 "alt": "Advanced Remote Diagnostics photo placeholder"
               }
             },
@@ -328,7 +328,7 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/remote-lock-unlock",
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/11/mobile-service-2000-x-1500-px.png",
+                "src": "https://vendure.buzznerdrv.com/assets/source/11/mobile-service-2000-x-1500-px.png",
                 "alt": "Remote Lock/Unlock photo placeholder",
                 "width": 2000,
                 "height": 1500
@@ -340,7 +340,7 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/fuel-analytics",
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/d0/int25-myinternational-fuel-analytics-1.avif",
+                "src": "https://vendure.buzznerdrv.com/assets/source/d0/int25-myinternational-fuel-analytics-1.avif",
                 "alt": "Fuel Analytics photo placeholder"
               }
             },
@@ -350,7 +350,7 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/service-communications",
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/99/int25-myinternational-mobile-in-cab-map-1.avif",
+                "src": "https://vendure.buzznerdrv.com/assets/source/99/int25-myinternational-mobile-in-cab-map-1.avif",
                 "alt": "Service Communications photo placeholder"
               }
             },
@@ -360,7 +360,7 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/over-the-air-programming",
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/f3/international-person-computer-office-dealer-251017-13191.avif",
+                "src": "https://vendure.buzznerdrv.com/assets/source/f3/international-person-computer-office-dealer-251017-13191.avif",
                 "alt": "Over-the-Air Programming photo placeholder"
               }
             },
@@ -370,7 +370,7 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/integrations",
               "image": {
-                "src": "https://vendure.ai4dealerships.com/assets/source/27/int25-myinternational-desktop-garage-1.avif",
+                "src": "https://vendure.buzznerdrv.com/assets/source/27/int25-myinternational-desktop-garage-1.avif",
                 "alt": "Gateway Integrations photo placeholder"
               }
             }
@@ -613,7 +613,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/97/international-male-factory-worker-atc-build-shop-231205-7509.avif",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/97/international-male-factory-worker-atc-build-shop-231205-7509.avif",
                       "alt": "Parts photo placeholder"
                     },
                     "width": "full"
@@ -665,7 +665,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/ea/international-hx-series-driving-garage-lisle-exterior-231205-13713.avif",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/ea/international-hx-series-driving-garage-lisle-exterior-231205-13713.avif",
                       "alt": "Fleet Resources photo placeholder"
                     },
                     "width": "full"

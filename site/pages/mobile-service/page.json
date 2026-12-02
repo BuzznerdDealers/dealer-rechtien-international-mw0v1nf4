@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/11/mobile-service-2000-x-1500-px.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/11/mobile-service-2000-x-1500-px.png",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -440,7 +440,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/94/mob_serv_1-1.jpg",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/94/mob_serv_1-1.jpg",
                       "alt": "International truck serviced through Idealease Mobile Service",
                       "width": 1200,
                       "height": 600

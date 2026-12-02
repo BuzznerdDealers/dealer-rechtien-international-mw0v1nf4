@@ -8,8 +8,8 @@
   "url": "https://rechtien.com",
   "storefrontOrigin": "https://rechtien-truck-group.buzznerdrv.com",
   "storefrontPrefix": "store",
-  "logo": "https://vendure.ai4dealerships.com/assets/source/00/rechtien-international-lockup.png",
-  "favicon": "https://vendure.ai4dealerships.com/assets/source/27/rechtien_favicon_32x32.avif",
+  "logo": "https://vendure.buzznerdrv.com/assets/source/00/rechtien-international-lockup.png",
+  "favicon": "https://vendure.buzznerdrv.com/assets/source/27/rechtien_favicon_32x32.avif",
   "analytics": {
     "loaderUrl": null,
     "loaderVersion": null

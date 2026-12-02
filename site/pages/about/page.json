@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/6e/about-us-header.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6e/about-us-header.png",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -154,7 +154,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/98/brands-image-home-page.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/98/brands-image-home-page.png",
                       "alt": "White International commercial truck from our South Florida and South Carolina dealership network"
                     },
                     "width": "full"
@@ -275,7 +275,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/4d/carolina-dealership.jpg",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/4d/carolina-dealership.jpg",
                       "alt": "Rechtien International Trucks and Carolina International Trucks dealership building with International and Idealease signs"
                     },
                     "width": "full"
@@ -646,7 +646,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/f5/int_zh_day003_service-center_47511-4.jpg1024_-1xoxar.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/f5/int_zh_day003_service-center_47511-4.jpg1024_-1xoxar.png",
                       "alt": "Red International commercial truck delivered with the support of our sales, service and parts teams"
                     },
                     "width": "full"

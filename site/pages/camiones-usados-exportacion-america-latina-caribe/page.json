@@ -13,7 +13,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/fb/export-header.png"
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/fb/export-header.png"
         }
       },
       "children": [
@@ -157,7 +157,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/9d/international-mv-train-bridge-chicago-251014-0013.tif1024_-1xoxar.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/9d/international-mv-train-bridge-chicago-251014-0013.tif1024_-1xoxar.png",
                       "alt": "Imagen de marcador de posición: camión International usado, mantenido durante su arrendamiento (se reemplazará)",
                       "width": 1024,
                       "height": 682
@@ -480,7 +480,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/06/navistarshoot_102219_-679.jpeg1024_-1xoxar.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/06/navistarshoot_102219_-679.jpeg1024_-1xoxar.png",
                       "alt": "Imagen de marcador de posición: camión International usado, mantenido durante su arrendamiento (se reemplazará)",
                       "width": 1024,
                       "height": 683
