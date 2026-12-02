@@ -780,6 +780,24 @@
     }
   },
   {
+    "slug": "accessibility",
+    "title": "Accessibility Statement",
+    "description": "Our commitment to WCAG 2.2 AA accessibility at Rechtien and Carolina International Trucks, known limitations, and how to get help if any page is hard to use.",
+    "path": "/accessibility",
+    "out": "accessibility/index.html",
+    "dir": "accessibility",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
     "slug": "blog",
     "title": "Blog: Truck Guides, News & Tips",
     "description": "News, fleet advice and truck ownership tips from Rechtien International Trucks: pre-auction trucks, the S13 powertrain, replacement parts and financing.",

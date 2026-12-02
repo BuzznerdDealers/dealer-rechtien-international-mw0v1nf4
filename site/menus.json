@@ -109,21 +109,11 @@
       "name": "Legal",
       "items": [
         {
-          "id": "privacy",
-          "label": "Privacy",
-          "type": "url",
-          "ref": null,
-          "url": "/privacy",
-          "newTab": false,
-          "icon": null,
-          "children": []
-        },
-        {
-          "id": "terms",
-          "label": "Terms",
-          "type": "url",
-          "ref": null,
-          "url": "/terms",
+          "id": "accessibility",
+          "label": "Accessibility",
+          "type": "page",
+          "ref": "accessibility",
+          "url": null,
           "newTab": false,
           "icon": null,
           "children": []
@@ -1150,21 +1140,11 @@
       "name": "Home legal links",
       "items": [
         {
-          "id": "nl-privacy",
-          "label": "Privacy",
-          "type": "url",
-          "ref": null,
-          "url": "/#",
-          "newTab": false,
-          "icon": null,
-          "children": []
-        },
-        {
-          "id": "nl-terms",
-          "label": "Terms & Conditions",
-          "type": "url",
-          "ref": null,
-          "url": "/#",
+          "id": "nl-accessibility",
+          "label": "Accessibility",
+          "type": "page",
+          "ref": "accessibility",
+          "url": null,
           "newTab": false,
           "icon": null,
           "children": []
