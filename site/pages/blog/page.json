@@ -84,6 +84,16 @@
       ]
     },
     {
+      "id": "bl-posts",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-grid",
+        "values": {
+          "heading": "Latest posts"
+        }
+      }
+    },
+    {
       "id": "bl-feature",
       "type": "section",
       "props": {

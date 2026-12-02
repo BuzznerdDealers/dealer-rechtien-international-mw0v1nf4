@@ -718,7 +718,42 @@ if (blogSettings.enabled && posts.length) {
       );
     }
 
+    /* LOCAL PATCH (dealer-rechtien-international, 2 Dec 2026) — not yet in the platform.
+       1. The posts index: one small JSON file of every published post (address, title, excerpt, date,
+          featured image, category), so a page can draw a post grid without opening each post. The
+          category is the post record's own `category`, or the one its post header section shows.
+       2. A dealer page at the blog address (the Blog page, /blog) is the blog index again, as before
+          4.28.0; the generated list below is only the fallback for a site without one.
+       A platform sync overwrites this file: re-apply, or adopt upstream, before syncing. */
+    const postCategory = (post) => {
+      if (post.category) return String(post.category);
+      const found = [];
+      const walk = (nodes) => (nodes || []).forEach((n) => {
+        if (!n || found.length) return;
+        const v = n.props && n.props.values;
+        if (n.type === 'sharedSection' && v && typeof v.category === 'string' && v.category.trim()) found.push(v.category.trim());
+        walk(n.children);
+      });
+      walk(post.nodes || post.blocks);
+      return found[0] || '';
+    };
+    write(
+      `${base.slice(1)}/posts.json`,
+      JSON.stringify({
+        posts: posts.map((p) => ({
+          slug: p.slug,
+          href: `${base}/${p.slug}`,
+          title: p.title,
+          excerpt: p.description || '',
+          date: p.date || '',
+          image: p.coverImage || null,
+          category: postCategory(p),
+        })),
+      }),
+    );
+
     const indexChrome = chromeFor({ kind: 'blog' });
+    if (!emitted.some((p) => p.path === base))
     write(
       `${base.slice(1)}/index.html`,
       renderShell({
