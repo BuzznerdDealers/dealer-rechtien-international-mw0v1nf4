@@ -155,7 +155,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/98/brands-image-home-page.png",
-                      "alt": "White International commercial truck from our South Florida and South Carolina dealership network"
+                      "alt": "White International commercial truck from our South Florida and South Carolina dealership network",
+                      "width": 4500,
+                      "height": 1500
                     },
                     "width": "full"
                   }
@@ -275,8 +277,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/4d/carolina-dealership.jpg",
-                      "alt": "Rechtien International Trucks and Carolina International Trucks dealership building with International and Idealease signs"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/83/carolina-dealership-1.jpg",
+                      "alt": "Rechtien International Trucks and Carolina International Trucks dealership building with International and Idealease signs",
+                      "width": 986,
+                      "height": 280
                     },
                     "width": "full"
                   }
