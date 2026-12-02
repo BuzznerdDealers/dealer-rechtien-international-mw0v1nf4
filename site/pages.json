@@ -678,7 +678,7 @@
     "path": "/dpf-cleaning",
     "out": "dpf-cleaning/index.html",
     "dir": "dpf-cleaning",
-    "status": "published",
+    "status": "archived",
     "seo": {
       "ogImage": null,
       "noindex": false
