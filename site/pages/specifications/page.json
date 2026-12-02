@@ -316,7 +316,7 @@
                   "type": "video",
                   "props": {
                     "video": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/f4/2026_s13_ambient_v2.mp4",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/b5/2026_s13_ambient_v2-1.mp4",
                       "poster": "https://vendure.buzznerdrv.com/assets/source/c2/s13-1.jpg",
                       "title": "International S13 Integrated Powertrain video"
                     },
@@ -435,7 +435,11 @@
               ],
               "inventoryUrl": "/store/inventory",
               "videoSrc": "https://www.youtube.com/watch?v=6J4UuCLGYDU",
-              "videoPoster": "/images/specifications-banner-poster.jpg"
+              "videoPoster": "/images/specifications-banner-poster.jpg",
+              "image": {
+                "src": "https://vendure.buzznerdrv.com/assets/source/14/rh-1.png",
+                "alt": "rh-1.png"
+              }
             },
             {
               "title": "International eMV Series",
