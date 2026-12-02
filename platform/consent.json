@@ -1,6 +1,12 @@
 {
-  "mode": "opt-in",
+  "mode": "opt-out",
   "version": 1,
+  "gcmEnabled": true,
+  "layout": "banner",
+  "position": "bottom",
+  "primaryColor": "#ff7144",
+  "buttonTextColor": "#ffffff",
+  "fontSize": 16,
   "cookies": [
     {
       "id": "ck_bz_consent",
