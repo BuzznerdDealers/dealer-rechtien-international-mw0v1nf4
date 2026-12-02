@@ -102,61 +102,6 @@ export function defaultConfirmation(form) {
   return null;
 }
 
-const PUBLIC_FIELD_KEYS = [
-  'id',
-  'name',
-  'type',
-  'label',
-  'placeholder',
-  'help',
-  'required',
-  'hidden',
-  'width',
-  'accept',
-  'defaultValue',
-  'valueSource',
-  'queryParam',
-  'logic',
-  'analytics',
-];
-
-function pick(source, keys) {
-  const out = {};
-  for (const key of keys) if (source[key] !== undefined) out[key] = source[key];
-  return out;
-}
-
-/**
- * A form as a browser may hold it: exactly what `renderForm` reads, and nothing else.
- *
- * A form definition also carries who is told about a lead — notification rules with the
- * dealer's own addresses — and conditional confirmations. The published page never needed
- * those (the server routes and confirms), and anything handed to a browser is public. So
- * when a form has to be drawn in the browser rather than by the build — a live post —
- * it travels as this, never as the file. `renderForm(publicForm(f))` is the same markup as
- * `renderForm(f)`; the spec holds both to that. Null for a form that is not live, which
- * `renderForm` would not draw either.
- */
-export function publicForm(form) {
-  if (!form || typeof form !== 'object' || !form.id) return null;
-  if (form.status && form.status !== 'live') return null;
-  const out = pick(form, ['id', 'name', 'status', 'intent', 'submitLabel', 'successMessage', 'redirectUrl', 'analytics', 'vehicle']);
-  if (form.consent && typeof form.consent === 'object') out.consent = pick(form.consent, ['enabled', 'required', 'text']);
-  out.fields = (Array.isArray(form.fields) ? form.fields : [])
-    .filter((f) => f && typeof f === 'object')
-    .map((f) => {
-      const field = pick(f, PUBLIC_FIELD_KEYS);
-      if (Array.isArray(f.options)) {
-        field.options = f.options.map((o) => (o && typeof o === 'object' ? pick(o, ['label', 'value']) : o));
-      }
-      return field;
-    });
-  // Only the entry the page bakes in; which conditional one fires is the server's call.
-  const fallback = defaultConfirmation(form);
-  if (fallback) out.confirmations = [pick(fallback, ['type', 'message', 'redirectUrl'])];
-  return out;
-}
-
 function fieldName(field) {
   return field.name || field.id;
 }

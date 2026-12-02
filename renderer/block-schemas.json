@@ -1,5 +1,5 @@
 {
-  "rendererVersion": "4.27.0",
+  "rendererVersion": "4.28.0",
   "documentVersion": 2,
   "gridColumns": 12,
   "tokenGroups": {
@@ -312,8 +312,6 @@
     "hours",
     "inventory-carousel",
     "inventory-search",
-    "post-feed",
-    "post-article",
     "form"
   ],
   "customWidgetPropTypes": [

@@ -51,7 +51,6 @@ import {
   renderDocument,
   renderWidgetPreview,
   renderForm,
-  publicForm,
   renderMenu,
   resolveAssetUrl,
   rewriteAssetUrls,
@@ -1166,50 +1165,6 @@ test('a form with no product context carries no spec bag', () => {
     'spec:location': 'Chicago',
     'spec:type': 'Trucks',
   });
-});
-
-test('a public form draws exactly like the file and carries none of its private parts', () => {
-  const form = {
-    id: 'lead',
-    name: 'Lead',
-    status: 'live',
-    intent: 'contact',
-    system: true,
-    surfaces: { pdp: true },
-    submitLabel: 'Send',
-    successMessage: 'Thanks',
-    consent: { enabled: true, required: true, text: 'I agree', internalNote: 'x' },
-    analytics: { 'shift-digital': { formType: 'Contact' } },
-    fields: [
-      { id: 'n', type: 'full_name', label: 'Name', required: true, width: 'half', placeholder: 'You', help: 'Your name', notifyOn: 'x@y.z' },
-      { id: 'e', type: 'email', label: 'Email' },
-      { id: 'd', type: 'dropdown', label: 'Dept', options: [{ label: 'Sales', value: 'sales', email: 'sales@dealer.test' }, { label: 'Parts' }] },
-      { id: 'c', type: 'checkboxes', label: 'Interests', options: [{ label: 'A', value: 'a' }, { label: 'B', value: 'b' }] },
-      { id: 'r', type: 'radio', label: 'Pick', options: [{ label: 'Yes' }, { label: 'No' }] },
-      { id: 'h1', type: 'text', hidden: true, valueSource: 'static', defaultValue: 'web' },
-      { id: 'h2', type: 'text', hidden: true, valueSource: 'query', queryParam: 'utm_source' },
-      { id: 'm', type: 'message', label: 'Message', logic: { action: 'show', match: 'all', rules: [{ field: 'd', op: 'is', value: 'sales' }] } },
-      { id: 'f', type: 'file', label: 'Upload', accept: '.pdf', analytics: { 'shift-digital': { field: 'doc' } } },
-    ],
-    notifications: [{ id: 'n1', targetType: 'email', email: 'leads@dealer.test,owner@dealer.test', rules: [] }],
-    confirmations: [
-      { id: 'vip', rules: [{ field: 'd', op: 'is', value: 'sales' }], type: 'message', message: 'Sales will call' },
-      { id: 'default', rules: [], type: 'message', message: 'Thanks for asking' },
-    ],
-    updatedAt: '2026-10-14T18:52:26.455Z',
-  };
-  const pub = publicForm(form);
-  assert.equal(renderForm(pub, CTX), renderForm(form, CTX));
-  const text = JSON.stringify(pub);
-  for (const secret of ['dealer.test', 'notifications', 'notifyOn', 'Sales will call', 'internalNote', 'surfaces', 'updatedAt']) {
-    assert.equal(text.includes(secret), false, `public form leaks ${secret}`);
-  }
-  // A redirecting default survives, because the page bakes it in.
-  const redirecting = { ...form, confirmations: [{ id: 'd', rules: [], type: 'redirect', redirectUrl: '/thanks' }] };
-  assert.equal(renderForm(publicForm(redirecting), CTX), renderForm(redirecting, CTX));
-  // A draft is not drawn, so it is not handed out either.
-  assert.equal(publicForm({ ...form, status: 'draft' }), null);
-  assert.equal(publicForm(null), null);
 });
 
 /* --------------------------------------------------------- shared sections */
@@ -2345,72 +2300,13 @@ test('a staff member\'s phone carries their department code when the data has on
   assert.equal((html.match(/data-bz-department/g) || []).length, 1);
 });
 
-test('post-feed renders snippets, hides when empty, and pages', () => {
-  const feed = (config, snapshot, ctx = CTX) =>
-    renderDocument(
-      {
-        nodes: [
-          {
-            id: 's',
-            type: 'section',
-            props: {},
-            children: [
-              {
-                id: 'r',
-                type: 'row',
-                props: {},
-                children: [
-                  {
-                    id: 'c',
-                    type: 'column',
-                    props: { span: 12 },
-                    children: [{ id: 'w', type: 'widget', props: { widget: 'post-feed', config, snapshot } }],
-                  },
-                ],
-              },
-            ],
-          },
-        ],
-      },
-      ctx,
-    );
-
-  const post = {
-    slug: 'a',
-    href: '/blog/a',
-    title: 'A post',
-    excerpt: 'Short.',
-    date: '2026-10-28',
-    image: null,
-    tags: [
-      { label: 'Sleeper', href: '/blog/tag/sleeper' },
-      { label: 'Day Cab', href: '/blog/tag/day-cab' },
-    ],
-  };
-  const full = feed({ heading: 'Latest' }, { heading: 'Latest', posts: [post], page: 1, pageCount: 1, viewAllHref: '/blog' });
-  assert.match(full, /class="bz-card__t" href="\/blog\/a"/);
-  assert.match(full, /href="\/blog\/tag\/sleeper"/);
-  assert.match(full, /Oct 28, 2026/);
-  assert.match(full, /View all posts/);
-
-  const paged = feed({}, { posts: [post], page: 2, pageCount: 3, viewAllHref: null });
-  assert.match(paged, /\?page=1/);
-  assert.match(paged, /\?page=3/);
-  assert.doesNotMatch(paged, /View all posts/);
-
-  // The Carousel layout declares the behaviour and brings its own previous/next controls.
-  const car = feed({ layout: 'carousel' }, { posts: [post], page: 1, pageCount: 1, viewAllHref: null });
-  assert.match(car, /data-bz-behavior="carousel"/);
-  assert.match(car, /data-bz-part="prev"/);
-  assert.match(car, /data-bz-part="next"/);
-  assert.doesNotMatch(full, /data-bz-behavior/);
-
-  // Nothing live: the section is hidden, not drawn empty.
-  assert.match(feed({}, { posts: [] }), /data-bz-widget="post-feed"[^>]*hidden/);
-  // The Blog tag template keeps an explanation instead.
-  assert.match(feed({ emptyMessage: 'No posts tagged here' }, { posts: [] }), /No posts tagged here/);
-  // Before the browser has read the address there is nothing true to say, so it stays hidden.
-  assert.match(feed({ emptyMessage: 'No posts tagged {tag}' }, null), /data-bz-widget="post-feed"[^>]*hidden/);
+test('a retired post widget left on a page draws nothing', () => {
+  // Posts are files again; a /blog page made while the live-post widgets existed may still
+  // place one, and it must not print the widget's name on the live site.
+  for (const widget of ['post-feed', 'post-article']) {
+    const html = renderDocument({ nodes: [{ id: 'w', type: 'widget', props: { widget, config: { heading: 'Latest' } } }] }, CTX);
+    assert.doesNotMatch(html, /post-feed|post-article|Latest/);
+  }
 });
 
 test('hours renders one table per public department', () => {

@@ -203,7 +203,12 @@
 // instance styles, component CSS/scripts and own script now apply; a Latest posts block in a
 // post reads the live posts. The shell is always /blog/_post. Also carries the Text and
 // Heading typography fix (`copy` style fields), which 4.26.4 sites never received.
-export const RENDERER_VERSION = '4.27.0';
+// 4.28.0 — posts are files again (site/blog/posts, built like pages), as before 4.26.4's live
+// posts. The live post page (/blog/_post, /partials/post-context.json, the renderer copy under
+// /partials/renderer) and the /blog rewrites are gone; `post-feed` and `post-article` are
+// retired and draw nothing where a page still places one; the blog index is the build's list
+// of post files again, even where a dealer page sits at the blog address.
+export const RENDERER_VERSION = '4.28.0';
 
 export {
   LOCATION_SOURCE,
@@ -361,7 +366,6 @@ export {
 
 export {
   renderForm,
-  publicForm,
   operatorsForFieldType,
   defaultConfirmation,
   FIELD_TYPES,
