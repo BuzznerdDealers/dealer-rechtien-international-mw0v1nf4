@@ -1256,7 +1256,8 @@
                     "items": [
                       {
                         "ctaId": "order-parts",
-                        "style": "link"
+                        "style": "link",
+                        "url": "#onlineparts"
                       },
                       {
                         "ctaId": "request-parts",
