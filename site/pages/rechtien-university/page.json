@@ -220,10 +220,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/d1/logocit.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/2d/logocit-1.png",
                       "alt": "Rechtien University online training logo",
-                      "width": 600,
-                      "height": 600
+                      "width": 330,
+                      "height": 305
                     },
                     "width": "full"
                   }
