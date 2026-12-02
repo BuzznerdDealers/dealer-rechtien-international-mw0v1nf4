@@ -212,7 +212,7 @@
                   "id": "op-a-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 4,
+                    "headingLevel": 3,
                     "columns": 1,
                     "items": [
                       {
@@ -281,7 +281,7 @@
                   "id": "list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 4,
+                    "headingLevel": 3,
                     "columns": 1,
                     "items": [
                       {

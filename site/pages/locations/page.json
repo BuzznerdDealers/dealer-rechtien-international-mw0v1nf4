@@ -274,7 +274,7 @@
               "phone2": "(803) 799-4923",
               "phone2Url": "tel:+18037994923",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=1619%20Bluff%20Road%2C%20Columbia%2C%20SC%2029201",
-              "pageUrl": "/locations/columbia-2",
+              "pageUrl": "/locations/columbia",
               "lat": "33.96",
               "lon": "-81.03"
             },
@@ -487,7 +487,7 @@
                   "id": "depts-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "columns": 4,
                     "items": [
                       {

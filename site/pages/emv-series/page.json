@@ -286,7 +286,7 @@
                   "id": "unique-grid",
                   "type": "list",
                   "props": {
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "columns": 1,
                     "items": [
                       {

@@ -564,7 +564,7 @@
                   "id": "covered-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "columns": 3,
                     "items": [
                       {
@@ -1487,7 +1487,7 @@
                   "id": "order-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "columns": 1,
                     "items": [
                       {
@@ -1876,7 +1876,7 @@
                   "id": "why-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "columns": 4,
                     "items": [
                       {

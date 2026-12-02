@@ -485,7 +485,7 @@
                           "type": "heading",
                           "props": {
                             "text": "South Florida credit application",
-                            "headingLevel": 4,
+                            "headingLevel": 3,
                             "align": "left"
                           }
                         },
@@ -526,7 +526,7 @@
                           "type": "heading",
                           "props": {
                             "text": "South Carolina credit application",
-                            "headingLevel": 4,
+                            "headingLevel": 3,
                             "align": "left"
                           }
                         },

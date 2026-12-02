@@ -9,9 +9,9 @@
    closing CTA. Fonts come from site/tokens.json (INTL Headline / INTL Text).
    ========================================================================== */
 :root{
-  --accent:#ff6b3d; --accent-dark:#e0522a;
+  --accent:#ff6b3d; --accent-dark:#c4401b;
   --ink:#151515; --ink-dark:#0c0c0c;
-  --muted:#6b6a66; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
+  --muted:#5f5e5a; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
   --night:#2b2a27;
   --text-h1:clamp(1.75rem,3.05vw,2.875rem);
   --text-h2:clamp(1.5rem,2.45vw,2.25rem);
@@ -86,7 +86,7 @@ main .bz-section.bz-section[data-bz-node="stats"][data-bz-type]{padding-block:0 
 [data-bz-node="apply-docs"] .bz-block{padding:0;min-width:0}
 [data-bz-node="apply-docs"] .bz-container{padding:0;max-width:none}
 [data-bz-node^="apply-dname"]{grid-column:2;grid-row:1;align-self:end}
-[data-bz-node^="apply-dname"] h4{font:700 .8125rem/1.3 var(--font-heading);letter-spacing:0;margin:0;color:var(--ink)}
+[data-bz-node^="apply-dname"] :is(h3,h4){font:700 .8125rem/1.3 var(--font-heading);letter-spacing:0;margin:0;color:var(--ink)}
 [data-bz-node^="apply-dmeta"]{grid-column:2;grid-row:2;align-self:start}
 [data-bz-node^="apply-dmeta"] .bz-text p{margin:0!important;font:400 .75rem/1.4 var(--font-body)!important;color:var(--muted)!important}
 [data-bz-node^="apply-dact"]{grid-column:3;grid-row:1/span 2}
