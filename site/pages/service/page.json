@@ -247,7 +247,7 @@
                   "id": "warranty-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 2,
                     "items": [
                       {
@@ -3110,7 +3110,7 @@
                   "id": "fleet-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 3,
                     "items": [
                       {

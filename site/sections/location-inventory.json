@@ -101,6 +101,12 @@
                     "align": "left",
                     "items": [
                       {
+                        "ctaId": "see-available",
+                        "label": "All {{name}} inventory",
+                        "url": "#",
+                        "style": "secondary"
+                      },
+                      {
                         "ctaId": "browse-all-inventory",
                         "style": "secondary"
                       }

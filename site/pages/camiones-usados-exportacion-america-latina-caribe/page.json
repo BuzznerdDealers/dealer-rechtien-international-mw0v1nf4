@@ -9,7 +9,8 @@
         "paddingY": 0,
         "align": "center",
         "anchor": "top",
-        "background": "ink"
+        "background": "ink",
+        "backgroundImage": "/images/hero-truck.jpg"
       },
       "styles": {
         "base": {
@@ -227,7 +228,7 @@
                   "id": "why-items",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 4,
                     "items": [
                       {
@@ -341,7 +342,7 @@
                   "id": "steps-items",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 4,
                     "items": [
                       {
@@ -424,7 +425,7 @@
                   "id": "parts-items",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 1,
                     "items": [
                       {

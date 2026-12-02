@@ -7,9 +7,9 @@
    locations) carry their own CSS in site/sections/.
    ========================================================================== */
 :root{
-  --accent:#ff6b3d; --accent-dark:#c4401b;
+  --accent:#ff6b3d; --accent-dark:#e0522a;
   --ink:#151515; --ink-dark:#0c0c0c;
-  --muted:#5f5e5a; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
+  --muted:#6b6a66; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
   --night:#2b2a27;
   --text-h1:clamp(1.75rem,3.05vw,2.875rem);
   --text-h2:clamp(1.5rem,2.45vw,2.25rem);

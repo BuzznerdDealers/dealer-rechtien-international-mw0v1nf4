@@ -114,7 +114,7 @@
                   "id": "cse-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 1,
+                    "headingLevel": 3,
                     "columns": 2,
                     "items": [
                       {

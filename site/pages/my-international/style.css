@@ -7,8 +7,8 @@
    component), a footnote, app and renewal bands, and two "Explore more" cards.
    ========================================================================== */
 :root{
-  --accent:#ff6b3d; --accent-dark:#c4401b;
-  --ink:#151515; --muted:#5f5e5a; --line:#d8d8d4; --paper:#e6e6e4;
+  --accent:#ff6b3d; --accent-dark:#e0522a;
+  --ink:#151515; --muted:#6b6a66; --line:#d8d8d4; --paper:#e6e6e4;
   --text-h1:clamp(2rem,4.4vw,3.75rem);
   --text-eyebrow:.6875rem;
   --container:1266px;

@@ -350,11 +350,11 @@
                 },
                 {
                   "id": "heading",
-                  "type": "text",
+                  "type": "heading",
                   "props": {
-                    "text": "<strong>CARLOS CURRLIN</strong>",
+                    "headingLevel": 5,
                     "align": "center",
-                    "width": "full"
+                    "text": "CARLOS CURRLIN"
                   }
                 }
               ]
@@ -463,7 +463,7 @@
                   "id": "glance-list",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 4,
                     "items": [
                       {
@@ -576,7 +576,7 @@
                       {
                         "label": "IC Bus",
                         "meta": "School and commercial buses sold, serviced and supported by Rechtien International Trucks and Carolina International Trucks, South Carolina.",
-                        "url": "https://www.icbus.com/"
+                        "url": "/why-ic-bus"
                       },
                       {
                         "label": "Trailers",
