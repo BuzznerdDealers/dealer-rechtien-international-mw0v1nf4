@@ -17,7 +17,9 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6e/int25-myinternational-tablet-1-1.avif"
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/1a/s13_hx_230208_day_2_5870-1.jpg1024_-1xoxar.png",
+          "backgroundRepeat": "no-repeat",
+          "backgroundSize": "cover"
         }
       },
       "children": [
