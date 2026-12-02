@@ -129,6 +129,28 @@
       "pattern": "",
       "httpOnly": false,
       "enabled": true
+    },
+    {
+      "id": "ck_tbrqurnq",
+      "name": "__Secure-YEC",
+      "domain": ".youtube.com",
+      "duration": "past",
+      "description": "YouTube sets this cookie to stores the user's video player preferences using embedded YouTube video",
+      "category": "essential",
+      "pattern": "",
+      "httpOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "ck_8wywadje",
+      "name": "VISITOR_PRIVACY_METADATA",
+      "domain": ".youtube.com",
+      "duration": "6 months",
+      "description": "YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment.",
+      "category": "essential",
+      "pattern": "youtube.com",
+      "httpOnly": false,
+      "enabled": true
     }
   ]
 }
