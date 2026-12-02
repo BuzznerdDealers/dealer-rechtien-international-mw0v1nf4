@@ -13,7 +13,8 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/fb/export-header.png"
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/1a/s13_hx_230208_day_2_5870-1.jpg1024_-1xoxar.png",
+          "backgroundSize": "cover"
         }
       },
       "children": [
