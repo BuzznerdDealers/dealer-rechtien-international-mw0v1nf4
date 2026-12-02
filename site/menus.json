@@ -1198,9 +1198,9 @@
         {
           "id": "hl-used",
           "label": "Pre-Owned",
-          "type": "inventory",
-          "ref": "inventory?condition=used",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/store/inventory/truck?fvid=784",
           "newTab": false,
           "icon": null,
           "children": []
@@ -1210,7 +1210,7 @@
           "label": "Parts Store",
           "type": "url",
           "ref": null,
-          "url": "/parts",
+          "url": "/parts#onlineparts",
           "newTab": false,
           "icon": null,
           "children": []
