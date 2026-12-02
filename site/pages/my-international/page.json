@@ -318,8 +318,10 @@
               "ctaLabel": "Explore",
               "ctaUrl": "https://www.international.com/services/my-international/advanced-remote-diagnostics",
               "image": {
+                "alt": "Advanced Remote Diagnostics photo placeholder",
                 "src": "https://vendure.buzznerdrv.com/assets/source/60/int25-myinternational-desktop-office-1.avif",
-                "alt": "Advanced Remote Diagnostics photo placeholder"
+                "width": 900,
+                "height": 600
               }
             },
             {
@@ -341,7 +343,9 @@
               "ctaUrl": "https://www.international.com/services/my-international/fuel-analytics",
               "image": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/d0/int25-myinternational-fuel-analytics-1.avif",
-                "alt": "Fuel Analytics photo placeholder"
+                "alt": "Fuel Analytics photo placeholder",
+                "width": 900,
+                "height": 600
               }
             },
             {
@@ -351,7 +355,9 @@
               "ctaUrl": "https://www.international.com/services/my-international/service-communications",
               "image": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/99/int25-myinternational-mobile-in-cab-map-1.avif",
-                "alt": "Service Communications photo placeholder"
+                "alt": "Service Communications photo placeholder",
+                "width": 900,
+                "height": 600
               }
             },
             {
@@ -361,7 +367,9 @@
               "ctaUrl": "https://www.international.com/services/my-international/over-the-air-programming",
               "image": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/f3/international-person-computer-office-dealer-251017-13191.avif",
-                "alt": "Over-the-Air Programming photo placeholder"
+                "alt": "Over-the-Air Programming photo placeholder",
+                "width": 900,
+                "height": 600
               }
             },
             {
@@ -371,7 +379,9 @@
               "ctaUrl": "https://www.international.com/services/my-international/integrations",
               "image": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/27/int25-myinternational-desktop-garage-1.avif",
-                "alt": "Gateway Integrations photo placeholder"
+                "alt": "Gateway Integrations photo placeholder",
+                "width": 900,
+                "height": 600
               }
             }
           ]
