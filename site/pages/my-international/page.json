@@ -624,7 +624,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/97/international-male-factory-worker-atc-build-shop-231205-7509.avif",
-                      "alt": "Parts photo placeholder"
+                      "alt": "Parts photo placeholder",
+                      "width": 900,
+                      "height": 600
                     },
                     "width": "full"
                   }
@@ -676,7 +678,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/ea/international-hx-series-driving-garage-lisle-exterior-231205-13713.avif",
-                      "alt": "Fleet Resources photo placeholder"
+                      "alt": "Fleet Resources photo placeholder",
+                      "width": 900,
+                      "height": 600
                     },
                     "width": "full"
                   }
