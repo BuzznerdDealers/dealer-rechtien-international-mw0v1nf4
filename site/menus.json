@@ -28,9 +28,9 @@
         {
           "id": "about",
           "label": "About",
-          "type": "page",
-          "ref": "about",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/about",
           "newTab": false,
           "icon": null,
           "children": [
@@ -59,9 +59,9 @@
         {
           "id": "contact",
           "label": "Contact",
-          "type": "page",
-          "ref": "contact",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/contact",
           "newTab": false,
           "icon": null,
           "children": []
@@ -85,9 +85,9 @@
         {
           "id": "f-about",
           "label": "About",
-          "type": "page",
-          "ref": "about",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/about",
           "newTab": false,
           "icon": null,
           "children": []
@@ -95,9 +95,9 @@
         {
           "id": "f-contact",
           "label": "Contact",
-          "type": "page",
-          "ref": "contact",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/contact",
           "newTab": false,
           "icon": null,
           "children": []
@@ -270,9 +270,9 @@
             {
               "id": "ns-parts",
               "label": "Parts",
-              "type": "page",
-              "ref": "parts",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/parts",
               "newTab": false,
               "icon": null,
               "children": []
@@ -300,9 +300,9 @@
             {
               "id": "ns-mobile",
               "label": "Mobile Service",
-              "type": "page",
-              "ref": "mobile-service",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/mobile-service",
               "newTab": false,
               "icon": null,
               "children": []
@@ -320,9 +320,9 @@
             {
               "id": "ns-lease",
               "label": "Lease & Rental",
-              "type": "page",
-              "ref": "lease-rental",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/lease-rental",
               "newTab": false,
               "icon": null,
               "children": []
@@ -341,9 +341,9 @@
             {
               "id": "nc-about",
               "label": "About Us",
-              "type": "page",
-              "ref": "about",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/about",
               "newTab": false,
               "icon": null,
               "children": []
@@ -361,9 +361,9 @@
             {
               "id": "nc-careers",
               "label": "Careers",
-              "type": "page",
-              "ref": "careers",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/careers",
               "newTab": false,
               "icon": null,
               "children": []
@@ -371,9 +371,9 @@
             {
               "id": "nc-locations",
               "label": "Locations",
-              "type": "page",
-              "ref": "locations",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/locations",
               "newTab": false,
               "icon": null,
               "children": []
@@ -391,9 +391,9 @@
             {
               "id": "nc-contact",
               "label": "Contact",
-              "type": "page",
-              "ref": "contact",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/contact",
               "newTab": false,
               "icon": null,
               "children": []
@@ -511,9 +511,9 @@
                 {
                   "id": "item-48",
                   "label": "Financing",
-                  "type": "page",
-                  "ref": "financing",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/financing",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -521,9 +521,9 @@
                 {
                   "id": "item-49",
                   "label": "S13 Integrated Powertrain",
-                  "type": "page",
-                  "ref": "specifications",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/specifications",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -531,9 +531,9 @@
                 {
                   "id": "item-57",
                   "label": "International eMV Electric Truck Series",
-                  "type": "page",
-                  "ref": "emv-series",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/emv-series",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -541,9 +541,9 @@
                 {
                   "id": "item-73",
                   "label": "Truck Configurator",
-                  "type": "page",
-                  "ref": "truck-configurator",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/truck-configurator",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -551,9 +551,9 @@
                 {
                   "id": "item-74",
                   "label": "Zero Emissions Truck",
-                  "type": "page",
-                  "ref": "zero-emissions",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/zero-emissions",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -649,9 +649,9 @@
         {
           "id": "hn-locations",
           "label": "Locations",
-          "type": "page",
-          "ref": "locations",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/locations",
           "newTab": false,
           "icon": null,
           "children": [
@@ -738,9 +738,9 @@
                 {
                   "id": "hn-loc-columbia",
                   "label": "Columbia",
-                  "type": "location",
-                  "ref": "columbia",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/locations/columbia",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -822,7 +822,7 @@
                   "label": "Order Parts Online",
                   "type": "url",
                   "ref": null,
-                  "url": "/parts#onlineparts",
+                  "url": "/parts/#onlineparts",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -882,9 +882,9 @@
                 {
                   "id": "hn-export",
                   "label": "Export Sales (EN)",
-                  "type": "page",
-                  "ref": "used-trucks-for-export-latin-america-caribbean",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/used-trucks-for-export-latin-america-caribbean",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -892,9 +892,9 @@
                 {
                   "id": "item-71",
                   "label": "Export Sales (ES)",
-                  "type": "page",
-                  "ref": "camiones-usados-exportacion-america-latina-caribe",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/camiones-usados-exportacion-america-latina-caribe",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -944,9 +944,9 @@
                 {
                   "id": "hn-svc-mobile",
                   "label": "Mobile Service",
-                  "type": "page",
-                  "ref": "mobile-service",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/mobile-service",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -985,9 +985,9 @@
                 {
                   "id": "item-54",
                   "label": "Rechtien University",
-                  "type": "page",
-                  "ref": "rechtien-university",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/rechtien-university",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -999,9 +999,9 @@
         {
           "id": "item-11",
           "label": "About Us",
-          "type": "page",
-          "ref": "about",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/about",
           "newTab": false,
           "icon": null,
           "children": [
@@ -1027,9 +1027,9 @@
                 {
                   "id": "hn-about-contact",
                   "label": "Contact Us",
-                  "type": "page",
-                  "ref": "contact",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/contact",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1037,9 +1037,9 @@
                 {
                   "id": "hn-about-careers",
                   "label": "Careers",
-                  "type": "page",
-                  "ref": "careers",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/careers",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1110,9 +1110,9 @@
                 {
                   "id": "item-72",
                   "label": "Mobile Service",
-                  "type": "page",
-                  "ref": "mobile-service",
-                  "url": null,
+                  "type": "url",
+                  "ref": null,
+                  "url": "/mobile-service",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1198,9 +1198,9 @@
         {
           "id": "hl-used",
           "label": "Pre-Owned",
-          "type": "inventory",
-          "ref": "inventory/truck?fvid=784",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/store/inventory/truck?fvid=784",
           "newTab": false,
           "icon": null,
           "children": []
@@ -1226,7 +1226,7 @@
           "label": "Order parts online",
           "type": "url",
           "ref": null,
-          "url": "/parts#onlineparts",
+          "url": "/parts/#onlineparts",
           "newTab": false,
           "icon": null,
           "children": []

@@ -695,7 +695,7 @@
                   "id": "mobile-grid",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 2,
                     "items": [
                       {
@@ -793,7 +793,7 @@
                   "id": "rentals-grid",
                   "type": "list",
                   "props": {
-                    "headingLevel": 2,
+                    "headingLevel": 3,
                     "columns": 3,
                     "items": [
                       {

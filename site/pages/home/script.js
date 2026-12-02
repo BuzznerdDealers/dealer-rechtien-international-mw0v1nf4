@@ -19,9 +19,6 @@
  *      blocked autoplay (low-power mode, strict browser settings) never shows a play button or
  *      a black box: the photo simply stays. If it has not started in 8 seconds it is removed.
  *   4. It pauses when the hero scrolls out of view and resumes when it returns.
- *   5. A "Pause background video" button appears once it plays (WCAG 2.2.2: moving content that
- *      starts on its own and lasts over five seconds needs a way to stop it). A visitor's pause
- *      sticks: scrolling back does not restart it.
  */
 (function () {
   var ORIGIN = 'https://www.youtube-nocookie.com';
@@ -49,8 +46,6 @@
   var wrap = null;
   var frame = null;
   var started = false;
-  var toggle = null;
-  var userPaused = false;
 
   function consentOk() {
     var c = window.bzConsent;
@@ -86,20 +81,6 @@
     wrap.appendChild(frame);
     hero.insertBefore(wrap, hero.firstChild);
 
-    toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'bz-herobg-toggle';
-    toggle.hidden = true;
-    toggle.setAttribute('aria-pressed', 'false');
-    toggle.textContent = 'Pause background video';
-    toggle.addEventListener('click', function () {
-      userPaused = !userPaused;
-      command(userPaused ? 'pauseVideo' : 'playVideo');
-      toggle.setAttribute('aria-pressed', String(userPaused));
-      toggle.textContent = userPaused ? 'Play background video' : 'Pause background video';
-    });
-    hero.appendChild(toggle);
-
     // Ask the player to report its state; it answers with postMessage events.
     frame.addEventListener('load', function () {
       send({ event: 'listening', id: 'herobg', channel: 'widget' });
@@ -112,7 +93,7 @@
       if (!data) return;
       var state = data.event === 'onStateChange' ? data.info
         : data.event === 'infoDelivery' && data.info ? data.info.playerState : undefined;
-      if (state === 1) { wrap.classList.add('is-playing'); clearTimeout(giveUp); if (toggle) toggle.hidden = false; }
+      if (state === 1) { wrap.classList.add('is-playing'); clearTimeout(giveUp); }
       else if (state === 2 || state === 5) wrap.classList.remove('is-playing');
     });
 
@@ -120,14 +101,12 @@
     var giveUp = setTimeout(function () {
       if (wrap && !wrap.classList.contains('is-playing')) {
         wrap.parentNode && wrap.parentNode.removeChild(wrap);
-        if (toggle && toggle.parentNode) toggle.parentNode.removeChild(toggle);
-        wrap = frame = toggle = null;
+        wrap = frame = null;
       }
     }, 8000);
 
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (entries) {
-        if (userPaused) return;
         command(entries[entries.length - 1].isIntersecting ? 'playVideo' : 'pauseVideo');
       }, { threshold: 0.05 }).observe(hero);
     }

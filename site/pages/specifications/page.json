@@ -220,7 +220,7 @@
                           "type": "heading",
                           "props": {
                             "text": "S13 spec sheet — LT and RH Series",
-                            "headingLevel": 3,
+                            "headingLevel": 4,
                             "align": "left"
                           }
                         },
@@ -266,7 +266,7 @@
                           "type": "heading",
                           "props": {
                             "text": "S13 spec sheet — HX Series",
-                            "headingLevel": 3,
+                            "headingLevel": 4,
                             "align": "left"
                           }
                         },
