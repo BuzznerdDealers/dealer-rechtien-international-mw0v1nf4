@@ -84,20 +84,6 @@
       ]
     },
     {
-      "id": "bl-posts",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "post-grid",
-        "values": {
-          "heading": "Latest posts",
-          "perPage": 9,
-          "categoryFilters": "",
-          "allLabel": "All",
-          "emptyLabel": "No posts in this category yet."
-        }
-      }
-    },
-    {
       "id": "bl-feature",
       "type": "section",
       "props": {
