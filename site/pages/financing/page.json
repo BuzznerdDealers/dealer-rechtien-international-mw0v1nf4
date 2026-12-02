@@ -666,12 +666,12 @@
                     "items": [
                       {
                         "label": "Shop new trucks",
-                        "url": "/store/inventory?condition=new",
+                        "url": "/store/inventory/truck?fvid=770",
                         "style": "link"
                       },
                       {
                         "label": "Shop used trucks",
-                        "url": "/store/inventory?condition=used",
+                        "url": "/store/inventory/truck?fvid=784",
                         "style": "link"
                       },
                       {
