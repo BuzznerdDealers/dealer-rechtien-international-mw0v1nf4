@@ -93,7 +93,7 @@
       "duration": "3 months",
       "description": "Google Ads / DoubleClick conversion cookie.",
       "category": "marketing",
-      "pattern": "googleadservices.com|googlesyndication.com|doubleclick.net",
+      "pattern": "googleadservices.com|googlesyndication.com|doubleclick.net|google.com/ads",
       "httpOnly": false,
       "enabled": true
     },
