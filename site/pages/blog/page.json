@@ -84,39 +84,18 @@
       ]
     },
     {
-      "id": "bl-latest",
-      "type": "section",
+      "id": "bl-posts",
+      "type": "sharedSection",
       "props": {
-        "paddingY": 0
-      },
-      "children": [
-        {
-          "id": "bl-latest-h",
-          "type": "heading",
-          "props": {
-            "text": "Latest posts",
-            "headingLevel": 2,
-            "align": "left"
-          }
-        },
-        {
-          "id": "postsList",
-          "type": "postsList",
-          "props": {
-            "headingLevel": 2,
-            "count": 6,
-            "showDates": true
-          }
-        },
-        {
-          "id": "widget",
-          "type": "widget",
-          "props": {
-            "widget": "post-feed",
-            "snapshot": null
-          }
+        "sectionId": "post-grid",
+        "values": {
+          "heading": "Latest posts",
+          "perPage": 9,
+          "categoryFilters": "",
+          "allLabel": "All",
+          "emptyLabel": "No posts in this category yet."
         }
-      ]
+      }
     },
     {
       "id": "bl-feature",
