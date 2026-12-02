@@ -1,7 +1,7 @@
 [
   {
     "slug": "home",
-    "title": "Rechtien International Trucks |Carolina International Trucks",
+    "title": "Home",
     "description": "New and pre-owned International trucks, IC Bus, Hino and trailers from 11 locations serving South Florida and South Carolina. Parts, service, and financing!",
     "path": "/",
     "out": "index.html",
@@ -80,7 +80,7 @@
   {
     "slug": "service",
     "title": "Commercial Truck Service & Repair in Florida & South Carolina",
-    "description": "Truck service and repair for all makes at Rechtien International Trucks and Carolina International Trucks in South Carolina and South Florida: preventive maintenance, diagnostics, warranty work, alignment, A/C and mobile service.",
+    "description": "Commercial truck service and repair for all makes in South Florida and South Carolina: preventive maintenance, diagnostics, warranty, alignment, A/C and mobile.",
     "path": "/service",
     "out": "service/index.html",
     "dir": "service",
@@ -97,7 +97,7 @@
   },
   {
     "slug": "about",
-    "title": "About Rechtien International Trucks and Carolina International Trucks",
+    "title": "About Our International Truck Dealerships",
     "description": "Rechtien International Trucks and Carolina International Trucks: one commercial truck dealer network with 11 locations in South Florida and South Carolina.",
     "path": "/about",
     "out": "about/index.html",
@@ -116,7 +116,7 @@
   {
     "slug": "financing",
     "title": "Commercial Semi-Truck Financing & Leasing",
-    "description": "Commercial semi-truck financing and leasing through International Financial at Rechtien International Trucks and Carolina International Trucks in South Florida and South Carolina.",
+    "description": "Commercial semi-truck financing and leasing through International Financial at Rechtien and Carolina International Trucks in South Florida and South Carolina.",
     "path": "/financing",
     "out": "financing/index.html",
     "dir": "financing",
@@ -151,8 +151,8 @@
   },
   {
     "slug": "truck-configurator",
-    "title": "Semi Truck Configurator | Rechtien International Trucks and Carolina International Trucks",
-    "description": "Build your International semi truck by series, cab, powertrain and equipment, then send Rechtien International Trucks and Carolina International Trucks the spec for pricing, lead time and upfit.",
+    "title": "Semi Truck Configurator",
+    "description": "Build your International semi truck by series, cab, powertrain and equipment, then send us the spec for pricing, lead time and upfit options.",
     "path": "/truck-configurator",
     "out": "truck-configurator/index.html",
     "dir": "truck-configurator",
@@ -169,8 +169,8 @@
   },
   {
     "slug": "truck-alignments",
-    "title": "Truck Alignments | Rechtien International Trucks and Carolina International Trucks - South Carolina",
-    "description": "Computerized truck and trailer alignments at every Rechtien International Trucks and Carolina International Trucks location, with before and after print-outs from factory-trained technicians.",
+    "title": "Truck Alignments in South Carolina",
+    "description": "Computerized truck and trailer alignments with before-and-after print-outs from factory-trained technicians at Rechtien and Carolina International Trucks.",
     "path": "/truck-alignments",
     "out": "truck-alignments/index.html",
     "dir": "truck-alignments",
@@ -188,7 +188,7 @@
   {
     "slug": "mobile-service",
     "title": "Mobile Truck Service | Idealease Mobile Service",
-    "description": "Idealease Mobile Service brings truck maintenance to your location, at Rechtien International Trucks and Carolina International Trucks in South Florida and South Carolina.",
+    "description": "Idealease Mobile Service brings truck maintenance to your location, from Rechtien and Carolina International Trucks in South Florida and South Carolina.",
     "path": "/mobile-service",
     "out": "mobile-service/index.html",
     "dir": "mobile-service",
@@ -566,7 +566,7 @@
   {
     "slug": "emv-series",
     "title": "International eMV Electric Truck Series",
-    "description": "The International eMV Series electric truck: 210 kWh battery, 135-mile range and a complete eMobility solution from Rechtien International Trucks and Carolina International Trucks.",
+    "description": "The International eMV Series electric truck: 210 kWh battery, 135-mile range and a complete eMobility solution from Rechtien and Carolina International Trucks.",
     "path": "/emv-series",
     "out": "emv-series/index.html",
     "dir": "emv-series",
@@ -584,7 +584,7 @@
   {
     "slug": "zero-emissions",
     "title": "Zero-Emission Trucks & EV Roadmap",
-    "description": "Zero-emission International trucks and an EV roadmap from Rechtien International Trucks and Carolina International Trucks: consulting, charging and deployment for your fleet.",
+    "description": "Zero-emission International trucks and an EV roadmap for your fleet: consulting, charging and deployment from Rechtien and Carolina International Trucks.",
     "path": "/zero-emissions",
     "out": "zero-emissions/index.html",
     "dir": "zero-emissions",
@@ -602,7 +602,7 @@
   {
     "slug": "service-specials",
     "title": "Truck Service Specials & Coupons",
-    "description": "Truck service specials from Rechtien International Trucks and Carolina International Trucks in South Florida: DPF cleaning, oil and filter, quick lube and B service pricing.",
+    "description": "Truck service specials at Rechtien International Trucks in South Florida: DPF cleaning, oil and filter, quick lube and B service pricing.",
     "path": "/service-specials",
     "out": "service-specials/index.html",
     "dir": "service-specials",
@@ -620,7 +620,7 @@
   {
     "slug": "rechtien-university",
     "title": "Rechtien University: Truck Service Training",
-    "description": "Rechtien University offers International-approved semi truck service technician and fleet manager training — certifications, online access and enrollment, progress reports, completion certificates and a one-time fee per employee.",
+    "description": "International-approved training for semi truck service technicians and fleet managers: certifications, online access, progress reports and certificates.",
     "path": "/rechtien-university",
     "out": "rechtien-university/index.html",
     "dir": "rechtien-university",
@@ -656,7 +656,7 @@
   {
     "slug": "carolina-service-express",
     "title": "Carolina Service Express: Fast Truck Service in South Carolina",
-    "description": "Carolina Service Express (CSE) at Rechtien International Trucks and Carolina International Trucks: quick lube, express repairs, complete truck & trailer PM, menu pricing and factory-trained technicians across South Carolina.",
+    "description": "Carolina Service Express (CSE): quick lube, express repairs, truck and trailer PM, menu pricing and factory-trained technicians across South Carolina.",
     "path": "/carolina-service-express",
     "out": "carolina-service-express/index.html",
     "dir": "carolina-service-express",
@@ -727,8 +727,8 @@
   },
   {
     "slug": "locations",
-    "title": "Locations & Hours: South Florida & South Carolina Truck Dealer",
-    "description": "Addresses, hours and phone numbers for all 11 Rechtien International Trucks and Rechtien International Trucks and Carolina International Trucks - South Carolina locations across South Florida and South Carolina.",
+    "title": "Truck Dealer Locations & Hours in FL & SC",
+    "description": "Addresses, hours and phone numbers for all 11 Rechtien International Trucks and Carolina International Trucks locations in South Florida and South Carolina.",
     "path": "/locations",
     "out": "locations/index.html",
     "dir": "locations",
@@ -745,8 +745,8 @@
   },
   {
     "slug": "careers",
-    "title": "Careers: Rechtien International Trucks & Rechtien International Trucks and Carolina International Trucks - South Carolina",
-    "description": "Build a career with Rechtien International Trucks in South Florida or Rechtien International Trucks and Carolina International Trucks - South Carolina: open positions, benefits, employee stories and our talent community.",
+    "title": "Careers in South Florida & South Carolina",
+    "description": "Build a career with Rechtien International Trucks in South Florida or Carolina International Trucks in South Carolina: open positions, benefits and stories.",
     "path": "/careers",
     "out": "careers/index.html",
     "dir": "careers",
@@ -763,7 +763,7 @@
   },
   {
     "slug": "contact",
-    "title": "Contact Us — Rechtien International Trucks and Carolina International Trucks",
+    "title": "Contact Us",
     "description": "Contact Rechtien International Trucks and Carolina International Trucks: send us a message or call any of our 11 locations in South Florida and South Carolina.",
     "path": "/contact",
     "out": "contact/index.html",
@@ -780,9 +780,27 @@
     }
   },
   {
+    "slug": "accessibility",
+    "title": "Accessibility Statement",
+    "description": "Our commitment to WCAG 2.2 AA accessibility at Rechtien and Carolina International Trucks, known limitations, and how to get help if any page is hard to use.",
+    "path": "/accessibility",
+    "out": "accessibility/index.html",
+    "dir": "accessibility",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
     "slug": "blog",
-    "title": "Blog: Rechtien International Trucks",
-    "description": "News, fleet advice and truck ownership tips from Rechtien International Trucks: pre-auction trucks, the S13 Integrated Powertrain, replacement parts and financing.",
+    "title": "Blog: Truck Guides, News & Tips",
+    "description": "News, fleet advice and truck ownership tips from Rechtien International Trucks: pre-auction trucks, the S13 powertrain, replacement parts and financing.",
     "path": "/blog",
     "out": "blog/index.html",
     "dir": "blog",
@@ -799,8 +817,8 @@
   },
   {
     "slug": "body-shop",
-    "title": "Truck Body Shop in Columbia, SC | Rechtien International Trucks and Carolina International Trucks - South Carolina",
-    "description": "Collision repair, paint and truck body work in Columbia, South Carolina: frame straightening, paint and body repair, ASE-certified technicians, PPG paint and free quotes at the Rechtien International Trucks and Carolina International Trucks - South Carolina body shop.",
+    "title": "Truck Body Shop in Columbia, SC",
+    "description": "Collision repair, paint and truck body work in Columbia, SC: frame straightening, ASE-certified technicians, PPG paint and free quotes.",
     "path": "/body-shop",
     "out": "body-shop/index.html",
     "dir": "body-shop",
@@ -817,8 +835,8 @@
   },
   {
     "slug": "used-trucks-for-export-latin-america-caribbean",
-    "title": "Used International Trucks for Export | Rechtien International Trucks and Carolina International Trucks",
-    "description": "Explore lease-maintained, pre-owned International Trucks available for export from Miami and South Carolina. We bring over 40 years of export expertise for your business success.",
+    "title": "Used International Trucks for Export",
+    "description": "Lease-maintained, pre-owned International trucks for export from Miami and South Carolina, backed by over 40 years of export experience.",
     "path": "/used-trucks-for-export-latin-america-caribbean",
     "out": "used-trucks-for-export-latin-america-caribbean/index.html",
     "dir": "used-trucks-for-export-latin-america-caribbean",
@@ -835,8 +853,8 @@
   },
   {
     "slug": "camiones-usados-exportacion-america-latina-caribe",
-    "title": "Camiones International Usados para Exportación | Rechtien International Trucks and Carolina International Trucks",
-    "description": "Explore camiones International usados, mantenidos durante su arrendamiento y disponibles para exportación desde Miami y Carolina del Sur, EEUU. Más de 40 años de experiencia en exportación para el éxito de su negocio.",
+    "title": "Camiones International Usados para Exportación",
+    "description": "Camiones International usados, mantenidos en arrendamiento, para exportación desde Miami y Carolina del Sur, con más de 40 años de experiencia.",
     "path": "/camiones-usados-exportacion-america-latina-caribe",
     "out": "camiones-usados-exportacion-america-latina-caribe/index.html",
     "dir": "camiones-usados-exportacion-america-latina-caribe",

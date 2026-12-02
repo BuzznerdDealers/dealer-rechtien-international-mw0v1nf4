@@ -1,0 +1,204 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center",
+        "anchor": "top",
+        "background": "ink"
+      },
+      "children": [
+        {
+          "id": "hero-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "hero-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "hero-crumbs",
+                  "type": "text",
+                  "props": {
+                    "text": "<a href=\"/\">Home</a> / Accessibility",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "hero-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Accessibility statement",
+                    "headingLevel": 1,
+                    "align": "center",
+                    "eyebrow": "Rechtien International Trucks and Carolina International Trucks"
+                  }
+                },
+                {
+                  "id": "hero-lede",
+                  "type": "text",
+                  "props": {
+                    "text": "We want everyone to be able to find a truck, book service, order parts and reach our team, whatever device or assistive technology they use.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "body-row",
+          "type": "row",
+          "props": {
+            "gap": 0
+          },
+          "children": [
+            {
+              "id": "body-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "goal-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Our goal",
+                    "headingLevel": 2,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "goal-t",
+                  "type": "text",
+                  "props": {
+                    "text": "We aim for this website to meet the <strong>Web Content Accessibility Guidelines (WCAG) 2.2, Level AA</strong>. These guidelines explain how to make web content easier to use for people with disabilities, including people who are blind or have low vision, are deaf or hard of hearing, or use a keyboard instead of a mouse.",
+                    "align": "left",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "done-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "What we have done",
+                    "headingLevel": 2,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "done-list",
+                  "type": "list",
+                  "props": {
+                    "headingLevel": 2,
+                    "columns": 1,
+                    "items": [
+                      {
+                        "label": "Keyboard access",
+                        "desc": "Menus, filters and forms can be used with a keyboard, focus is clearly visible, and a “Skip to main content” link is the first stop on every page."
+                      },
+                      {
+                        "label": "Readable text",
+                        "desc": "Text and buttons meet the WCAG contrast minimums, and pages work when zoomed to 200% and on phone screens."
+                      },
+                      {
+                        "label": "Structure",
+                        "desc": "Pages use headings in order, landmark regions and descriptive link text, so screen readers can navigate them."
+                      },
+                      {
+                        "label": "Images and media",
+                        "desc": "Meaningful images have text alternatives, motion is reduced for visitors who ask for it, and the moving video on our home page has a pause button."
+                      },
+                      {
+                        "label": "Forms",
+                        "desc": "Every form field has a label, and required fields are marked."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "done-t",
+                  "type": "text",
+                  "props": {
+                    "text": "We checked the site with automated accessibility testing and manual keyboard testing in December 2026, and we review it again when pages change.",
+                    "align": "left",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "limits-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Known limitations",
+                    "headingLevel": 2,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "limits-t",
+                  "type": "text",
+                  "props": {
+                    "text": "Some parts of the site come from other companies and may not fully meet the standard yet: the live inventory and parts store, the International truck configurator, embedded maps and videos, and manufacturer brochures (PDF). If any of these get in your way, contact us and we will help you directly.",
+                    "align": "left",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "help-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Need help or found a problem?",
+                    "headingLevel": 2,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "help-t",
+                  "type": "text",
+                  "props": {
+                    "text": "If you have trouble using any part of this website, or need information in another format, call us at <a href=\"tel:+18006663040\">(800) 666-3040</a>, email <a href=\"mailto:sales@rechtien.com\">sales@rechtien.com</a>, or use our <a href=\"/contact\">contact form</a>. Please tell us the page address and what went wrong. We will work with you to provide the information, product or service you need.",
+                    "align": "left",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "date-t",
+                  "type": "text",
+                  "props": {
+                    "text": "This statement was last reviewed on December 2, 2026.",
+                    "align": "left",
+                    "width": "prose"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
