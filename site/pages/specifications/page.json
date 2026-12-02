@@ -436,10 +436,7 @@
               "inventoryUrl": "/store/inventory",
               "videoSrc": "https://www.youtube.com/watch?v=6J4UuCLGYDU",
               "videoPoster": "/images/specifications-banner-poster.jpg",
-              "image": {
-                "src": "https://vendure.buzznerdrv.com/assets/source/14/rh-1.png",
-                "alt": "rh-1.png"
-              }
+              "image": {}
             },
             {
               "title": "International eMV Series",
@@ -527,7 +524,7 @@
               ],
               "inventoryUrl": "/store/inventory",
               "image": {
-                "src": "https://vendure.buzznerdrv.com/assets/source/5b/rh.png",
+                "src": "https://vendure.buzznerdrv.com/assets/source/14/rh-1.png",
                 "alt": "International RH Series photo",
                 "width": 1600,
                 "height": 900
