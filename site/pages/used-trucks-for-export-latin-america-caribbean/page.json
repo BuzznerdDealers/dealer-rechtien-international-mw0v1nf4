@@ -17,7 +17,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/fb/export-header.png"
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/fb/export-header.png"
         }
       },
       "children": [
@@ -161,8 +161,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/9d/international-mv-train-bridge-chicago-251014-0013.tif1024_-1xoxar.png",
-                      "alt": "Placeholder image: lease-maintained International truck (to be replaced)"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/9d/international-mv-train-bridge-chicago-251014-0013.tif1024_-1xoxar.png",
+                      "alt": "Placeholder image: lease-maintained International truck (to be replaced)",
+                      "width": 1024,
+                      "height": 682
                     },
                     "width": "full"
                   }
@@ -482,8 +484,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/06/navistarshoot_102219_-679.jpeg1024_-1xoxar.png",
-                      "alt": "Placeholder image: lease-maintained International truck (to be replaced)"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/06/navistarshoot_102219_-679.jpeg1024_-1xoxar.png",
+                      "alt": "Placeholder image: lease-maintained International truck (to be replaced)",
+                      "width": 1024,
+                      "height": 683
                     },
                     "width": "full"
                   }
