@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "managedBy": "admin",
+  "useWildcards": false,
+  "redirects": [
+    {
+      "from": "/about-us/hours",
+      "to": "/locations",
+      "statusCode": 301
+    },
+    {
+      "from": "/dealers/ft-lauderdale",
+      "to": "/locations/ft-lauderdale",
+      "statusCode": 301
+    },
+    {
+      "from": "/dealers/ft-myers",
+      "to": "/locations/ft-myers",
+      "statusCode": 301
+    },
+    {
+      "from": "/informacion-sobre-camiones/ft-meyers-espanol",
+      "to": "/locations/ft-myers",
+      "statusCode": 301
+    },
+    {
+      "from": "/dealers/ft-pierce",
+      "to": "/locations/ft-pierce",
+      "statusCode": 301
+    },
+    {
+      "from": "/informacion-sobre-camiones/ft-pierce",
+      "to": "/locations/ft-pierce",
+      "statusCode": 301
+    },
+    {
+      "from": "/dealers/miami",
+      "to": "/locations/miami",
+      "statusCode": 301
+    },
+    {
+      "from": "/finance/international-concrete-mixer-trucks-for-sale-miami-florida",
+      "to": "/locations/miami",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-construction-trucks-for-sale-in-miami-fl",
+      "to": "/locations/miami",
+      "statusCode": 301
+    },
+    {
+      "from": "/dealers/riviera-beach",
+      "to": "/locations/riviera-beach",
+      "statusCode": 301
+    },
+    {
+      "from": "/informacion-sobre-camiones/riviera-beach",
+      "to": "/locations/riviera-beach",
+      "statusCode": 301
+    },
+    {
+      "from": "/brochures",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-information-brochures",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/s13-integrated-powertrain",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-a-cv",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/cv515",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-your-emv",
+      "to": "/emv-series",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-your-hv",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-your-hx",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/hx",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-your-lt",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/lt625",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-your-mv",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/mv607",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/build-your-rh",
+      "to": "/truck-configurator",
+      "statusCode": 301
+    },
+    {
+      "from": "/diamond-edge-difference",
+      "to": "/store/inventory?condition=new",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-360",
+      "to": "/body-shop",
+      "statusCode": 301
+    },
+    {
+      "from": "/mobileservice",
+      "to": "/mobile-service",
+      "statusCode": 301
+    },
+    {
+      "from": "/qtrac",
+      "to": "/dpf-cleaning",
+      "statusCode": 301
+    },
+    {
+      "from": "/roadside-assistance-program",
+      "to": "/mobile-service",
+      "statusCode": 301
+    },
+    {
+      "from": "/semi-truck-accessories-parts",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-parts-and-accessories",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/e-commerce",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/finance",
+      "to": "/financing",
+      "statusCode": 301
+    },
+    {
+      "from": "/finance/apply-for-financing",
+      "to": "/financing",
+      "statusCode": 301
+    },
+    {
+      "from": "/payment-calculator",
+      "to": "/financing",
+      "statusCode": 301
+    },
+    {
+      "from": "/https-www-rechtien-com-rental",
+      "to": "/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/leasing-and-rental",
+      "to": "/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/rental",
+      "to": "/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/return-a-truck-lease-early",
+      "to": "/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/section179",
+      "to": "/q4-advantage",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-trucks-promotions",
+      "to": "/store/inventory?condition=new",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/new-vehicle-specials",
+      "to": "/store/inventory?condition=new",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/pre-owned-vehicle-specials",
+      "to": "/store/inventory/truck?fvid=704",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/priced-under-20k",
+      "to": "/store/inventory/truck?fvid=704",
+      "statusCode": 301
+    },
+    {
+      "from": "/parts/parts-specials",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/quarterly-parts-promotions",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-specials",
+      "to": "/service-specials",
+      "statusCode": 301
+    },
+    {
+      "from": "/a-r-portal-registration-request",
+      "to": "/contact",
+      "statusCode": 301
+    },
+    {
+      "from": "/contact-us",
+      "to": "/contact",
+      "statusCode": 301
+    },
+    {
+      "from": "/value-your-trade",
+      "to": "/contact",
+      "statusCode": 301
+    },
+    {
+      "from": "/vehicle-finder-service",
+      "to": "/store/inventory",
+      "statusCode": 301
+    },
+    {
+      "from": "/rental-reservation-inquiry",
+      "to": "/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/parts/contact-parts",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/parts/order-parts",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/contact-service",
+      "to": "/service",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/schedule-service",
+      "to": "/service",
+      "statusCode": 301
+    },
+    {
+      "from": "/commercial-truck-export",
+      "to": "/used-trucks-for-export-latin-america-caribbean",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries/dump-trucks",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries/fire-and-rescue",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries/food-beverage",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries/general-freight",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries/government-municipal",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/industries/tanker",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/about-us",
+      "to": "/about",
+      "statusCode": 301
+    },
+    {
+      "from": "/about-us/customer-testimonials",
+      "to": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/about-us/reviews",
+      "to": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/covid19-statement",
+      "to": "/about",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-truck-logo",
+      "to": "/about",
+      "statusCode": 301
+    },
+    {
+      "from": "/safety-seminar-2025",
+      "to": "/about",
+      "statusCode": 301
+    },
+    {
+      "from": "/why-choose-rechtien",
+      "to": "/about",
+      "statusCode": 301
+    },
+    {
+      "from": "/sitemap",
+      "to": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/navigator",
+      "to": "/store/inventory/truck/p/16-2026-navigator-rt6500g2",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-forklifts",
+      "to": "/store/showrooms?fvid=1099",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-forklift",
+      "to": "/store/showrooms?fvid=1099",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/hino-trucks",
+      "to": "/store/inventory/truck/p/16-2026-hino-l6",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/new-hino",
+      "to": "/store/inventory/truck/p/16-2026-hino-l6",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-international-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/international-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/international",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/other-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/all-trailers",
+      "to": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/dorsey-trailers",
+      "to": "/store/showrooms?fvid=1060",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/dorsey-trailers/remolques-dorsey",
+      "to": "/store/showrooms?fvid=1060",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/east-trailers",
+      "to": "/store/inventory/trailer/p/16-2026-east-trailer-genesis-dump",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-trailers",
+      "to": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-trailers",
+      "to": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "from": "/all-vehicles",
+      "to": "/store/inventory",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/asphalt-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/beverage-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/box-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/bucket-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/cab-chassis",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/chipper-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/concrete-mixers",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/crane-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/dump-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/flatbed-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/grapple-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/refrigerated-trucks",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/tractors",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/idealease-used-inventory",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/pre-owned-trucks",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-freightliner",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-hino-trucks",
+      "to": "/store/inventory/truck/p/16-2019-hino-hino-338",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-international-4300",
+      "to": "/store/inventory/truck/p/16-2019-international-4300",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-international-lt625",
+      "to": "/store/inventory/truck/p/16-2021-international-lt625",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-international-prostar-models",
+      "to": "/store/inventory/truck/p/16-2017-international-prostar-122-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-international-trucks",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vehicles/used-peterbilt",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-vehicles/kalmar-ottawa",
+      "to": "/store/inventory",
+      "statusCode": 301
+    },
+    {
+      "from": "/2022-trucking-industry-trends",
+      "to": "/blog/trucking-industry-trends-for-2022",
+      "statusCode": 301
+    },
+    {
+      "from": "/apps-for-truckers",
+      "to": "/blog/helpful-apps-for-truckers-on-the-road",
+      "statusCode": 301
+    },
+    {
+      "from": "/best-truck-stops",
+      "to": "/blog/best-truck-stops-in-america",
+      "statusCode": 301
+    },
+    {
+      "from": "/electric-commercial-trucks-future",
+      "to": "/blog/the-future-of-electric-commercial-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/how-to-pass-your-cdl-test",
+      "to": "/blog/how-to-pass-your-cdl-exam",
+      "statusCode": 301
+    },
+    {
+      "from": "/how-to-start-a-trucking-business",
+      "to": "/blog/how-to-start-a-trucking-business",
+      "statusCode": 301
+    },
+    {
+      "from": "/hydration-tips-for-truck-drivers",
+      "to": "/blog/hydration-tips-for-truck-drivers-on-long-hauls",
+      "statusCode": 301
+    },
+    {
+      "from": "/paid-vs-private-cdl-training",
+      "to": "/blog/paid-vs-private-cdl-training",
+      "statusCode": 301
+    },
+    {
+      "from": "/rechtien-carolina",
+      "to": "/blog/rechtien-international-trucks-acquires-carolina-international-trucks-inc",
+      "statusCode": 301
+    },
+    {
+      "from": "/rechtien-international-trucks-earns-prestigious-presidential-award",
+      "to": "/blog/rechtien-international-trucks-earns-prestigious-presidential-award",
+      "statusCode": 301
+    },
+    {
+      "from": "/rechtien-international-trucks-inc-and-wallace-international-trucks-inc-announcement",
+      "to": "/blog/rechtien-international-trucks-and-wallace-international-trucks-announcement",
+      "statusCode": 301
+    },
+    {
+      "from": "/tariffs-impact-on-trucking",
+      "to": "/blog/impact-of-tariffs-on-trucking",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/fuel-efficient-truck-driving-tips",
+      "to": "/blog/fuel-saving-tips-for-commercial-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/what-is-otr",
+      "to": "/blog/what-does-otr-mean",
+      "statusCode": 301
+    },
+    {
+      "from": "/will-ai-impact-the-trucking-industry",
+      "to": "/blog/will-ai-impact-the-trucking-industry",
+      "statusCode": 301
+    },
+    {
+      "from": "/drive-now-pay-later-90-day-no-payment-financing",
+      "to": "/blog/drive-now-pay-later-90-day-no-payment-financing",
+      "statusCode": 301
+    },
+    {
+      "from": "/2021-international-cv-truck-interior",
+      "to": "/blog/2021-international-cv-truck-interior",
+      "statusCode": 301
+    },
+    {
+      "from": "/2024-international-cv-interior",
+      "to": "/blog/2024-international-cv-interior",
+      "statusCode": 301
+    },
+    {
+      "from": "/2024-international-cv-payload-capacity",
+      "to": "/blog/2024-international-cv-payload-capacity",
+      "statusCode": 301
+    },
+    {
+      "from": "/gvwr-meaning",
+      "to": "/blog/what-does-gvwr-mean",
+      "statusCode": 301
+    },
+    {
+      "from": "/how-much-can-a-dump-truck-carry",
+      "to": "/blog/how-much-can-a-dump-truck-carry",
+      "statusCode": 301
+    },
+    {
+      "from": "/hv-series-redesign",
+      "to": "/blog/hv-series-redesign",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-cv-truck-interior",
+      "to": "/blog/2020-international-cv-truck-interior",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-emv-series-overview",
+      "to": "/blog/international-emv-series-overview",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-hv-series-s13-site-work",
+      "to": "/blog/quarries-concrete-hv-series-s13-new-standard-site-work",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-hx-interior",
+      "to": "/blog/international-hx-interior-comfortable-driver-focused",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-hx-reviews",
+      "to": "/blog/international-hx-reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-hx-series-truck",
+      "to": "/blog/new-international-hx-truck-overview",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-lonestar-reviews",
+      "to": "/blog/international-lonestar-reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-lt-design-updates",
+      "to": "/blog/international-lt-design-updates",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-lt-series-trims-cabs",
+      "to": "/blog/international-lt-series-cab-trim-options",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-mv-interior",
+      "to": "/blog/international-mv-interior",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-mv-series-body-engine-options",
+      "to": "/blog/new-international-mv-series-body-engine-options",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-semi-truck-warranty",
+      "to": "/blog/what-does-the-international-semi-truck-warranty-cover",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-trucks-hv-series-configurations",
+      "to": "/blog/what-are-the-hv-series-configurations",
+      "statusCode": 301
+    },
+    {
+      "from": "/lower-cost-per-load-s13-fuel-efficiency",
+      "to": "/blog/lowering-your-cost-per-load-s13-integrated-powertrain",
+      "statusCode": 301
+    },
+    {
+      "from": "/navistar-rebrand",
+      "to": "/blog/navistar-rebrand",
+      "statusCode": 301
+    },
+    {
+      "from": "/s13-integrated-powertrain-specs",
+      "to": "/blog/s13-integrated-powertrain-specs",
+      "statusCode": 301
+    },
+    {
+      "from": "/s13-powertrain-2027-transition-technicians",
+      "to": "/blog/90-consistency-s13-2027-transition-technicians",
+      "statusCode": 301
+    },
+    {
+      "from": "/s13-strategy-2027-epa-shift",
+      "to": "/blog/s13-strategy-why-smart-fleets-buying-before-2027-epa-shift",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/international-emv-series-overview",
+      "to": "/blog/international-emv-series-overview",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/international-semi-truck-warranty",
+      "to": "/blog/what-does-the-international-semi-truck-warranty-cover",
+      "statusCode": 301
+    },
+    {
+      "from": "/types-of-vocational-trucks",
+      "to": "/blog/types-of-vocational-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/what-is-cab-chassis",
+      "to": "/blog/what-is-a-chassis-cab-truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/dorsey-trailer-reviews",
+      "to": "/blog/dorsey-flatbed-trailer-reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/east-trailer-genesis-specs",
+      "to": "/blog/east-trailer-genesis-specs",
+      "statusCode": 301
+    },
+    {
+      "from": "/flatbed-and-lowboy-trailers",
+      "to": "/blog/difference-between-flatbed-and-lowboy-trailers",
+      "statusCode": 301
+    },
+    {
+      "from": "/types-of-flatbed-trailers",
+      "to": "/blog/types-of-flatbed-trailers",
+      "statusCode": 301
+    },
+    {
+      "from": "/customizing-pre-auction-trucks-specific-trade",
+      "to": "/blog/as-is-advantage-customizing-pre-auction-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/scale-fleet-under-20000-pre-auction-pricing",
+      "to": "/blog/pre-auction-pricing-scale-your-fleet-under-20000",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-vs-new-semi-trucks",
+      "to": "/blog/used-vs-new-semi-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/aftermarket-vs-oem-parts",
+      "to": "/blog/aftermarket-vs-oem-parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/common-replacement-parts",
+      "to": "/blog/common-replacement-truck-parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/genuine-international-truck-ac-parts-vs-aftermarket",
+      "to": "/blog/keep-your-cool-genuine-international-ac-parts-vs-aftermarket-risks",
+      "statusCode": 301
+    },
+    {
+      "from": "/beat-the-heat-june-ac-preventative-maintenance",
+      "to": "/blog/beat-the-heat-june-critical-month-air-conditioning-pm",
+      "statusCode": 301
+    },
+    {
+      "from": "/brake-safety-week-is-aug-21-27th",
+      "to": "/blog/brake-safety-week-is-aug-21-27th",
+      "statusCode": 301
+    },
+    {
+      "from": "/drum-brakes-vs-disc-brakes",
+      "to": "/blog/drum-brakes-vs-disc-brakes-for-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/fmcsa-pre-trip-inspection-requirements",
+      "to": "/blog/truck-pre-trip-inspection-key-to-safety-compliance-and-reliability",
+      "statusCode": 301
+    },
+    {
+      "from": "/t14-transmission-comparison",
+      "to": "/blog/t14-transmission-comparison",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-brake-replacement",
+      "to": "/blog/truck-brake-replacement",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-fleet-management",
+      "to": "/blog/how-to-manage-a-fleet-of-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-rust-prevention-south-florida",
+      "to": "/blog/truck-rust-prevention-south-florida",
+      "statusCode": 301
+    }
+  ]
+}
