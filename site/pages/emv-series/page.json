@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/c7/international-emv-grille-badge-close-up-260914.jpg3508_-1xoxar.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/c7/international-emv-grille-badge-close-up-260914.jpg3508_-1xoxar.png",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -166,8 +166,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/11/international-emv-box-truck-parked-charging-260311.jpg3508_-1xoxar.png",
-                      "alt": "Blue International eMV electric box truck"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/11/international-emv-box-truck-parked-charging-260311.jpg3508_-1xoxar.png",
+                      "alt": "Blue International eMV electric box truck",
+                      "width": 2000,
+                      "height": 1333
                     },
                     "width": "full"
                   }
@@ -324,8 +326,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/57/emv_bottom_clay_ontransparent_v004.png1024_-1xoxar.png",
-                      "alt": "International eMV chassis cutaway showing the battery packs, motor and thermal management system"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/57/emv_bottom_clay_ontransparent_v004.png1024_-1xoxar.png",
+                      "alt": "International eMV chassis cutaway showing the battery packs, motor and thermal management system",
+                      "width": 1024,
+                      "height": 640
                     },
                     "width": "full"
                   }
@@ -457,8 +461,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/51/international-emv-badge-close-up-240318-1754.jpg1024_-1xoxar-1.png",
-                      "alt": "Blue International eMV cab and chassis"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/51/international-emv-badge-close-up-240318-1754.jpg1024_-1xoxar-1.png",
+                      "alt": "Blue International eMV cab and chassis",
+                      "width": 1024,
+                      "height": 683
                     },
                     "width": "full"
                   }
