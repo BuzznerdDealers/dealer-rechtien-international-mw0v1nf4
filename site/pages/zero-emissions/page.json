@@ -163,7 +163,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/db/international-emv-series-utility-boom-arm-driver-fixing-powerlines-260914.jpg1024_-1xoxar.png",
-                      "alt": "Blue International electric truck with a refrigerated box driving across a bridge"
+                      "alt": "Blue International electric truck with a refrigerated box driving across a bridge",
+                      "width": 1024,
+                      "height": 683
                     },
                     "width": "full"
                   }
@@ -252,7 +254,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/04/international-emv-digital-cluster-260311.jpg3508_-1xoxar.png",
-                      "alt": "Electric truck digital instrument display reading Electric Powered, with power and speed gauges"
+                      "alt": "Electric truck digital instrument display reading Electric Powered, with power and speed gauges",
+                      "width": 2000,
+                      "height": 763
                     },
                     "width": "full"
                   }
