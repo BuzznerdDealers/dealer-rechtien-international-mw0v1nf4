@@ -505,7 +505,7 @@
                             "items": [
                               {
                                 "label": "Open application",
-                                "url": "https://vendure.ai4dealerships.com/assets/source/df/rechtien-new-credit-application.pdf",
+                                "url": "https://vendure.buzznerdrv.com/assets/source/df/rechtien-new-credit-application.pdf",
                                 "style": "primary"
                               }
                             ],
@@ -546,7 +546,7 @@
                             "items": [
                               {
                                 "label": "Open application",
-                                "url": "https://vendure.ai4dealerships.com/assets/source/4e/customercreditapplication2024.pdf",
+                                "url": "https://vendure.buzznerdrv.com/assets/source/4e/customercreditapplication2024.pdf",
                                 "style": "primary"
                               }
                             ],
@@ -696,7 +696,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/a0/international-mv-lt-series-parked-sideway-sunset-atc-exterior-231205-8770.tif3508_-1xoxar.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/a0/international-mv-lt-series-parked-sideway-sunset-atc-exterior-231205-8770.tif3508_-1xoxar.png",
                       "alt": "International dump truck, available new or used with customized leases and secured loans",
                       "width": 700,
                       "height": 484

@@ -12,12 +12,12 @@
         "minHeight": "full",
         "backgroundVideo": {
           "src": "https://www.youtube.com/watch?v=PtBG7HDH8iA",
-          "poster": "https://vendure.ai4dealerships.com/assets/source/61/screenshot-2026-12-01-at-7.38.32a¯pm.png"
+          "poster": "https://vendure.buzznerdrv.com/assets/source/61/screenshot-2026-12-01-at-7.38.32a¯pm.png"
         }
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/61/screenshot-2026-12-01-at-7.38.32a¯pm.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/61/screenshot-2026-12-01-at-7.38.32a¯pm.png",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -3094,7 +3094,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/d9/brands-image-home-page-1.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/d9/brands-image-home-page-1.png",
                       "alt": "Red International truck on the lot",
                       "width": 700,
                       "height": 484
@@ -3207,7 +3207,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/ae/mac-dump-hero-3.webp",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/ae/mac-dump-hero-3.webp",
                       "alt": "Idealease International truck parked in front of a brick building",
                       "width": 1200,
                       "height": 969
@@ -3292,7 +3292,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/66/s13-header.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/66/s13-header.png",
                       "alt": "International S13 Integrated Powertrain",
                       "width": 1200,
                       "height": 700

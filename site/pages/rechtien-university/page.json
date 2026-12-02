@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.ai4dealerships.com/assets/source/e6/_ph_6093.jpg3508_-1xoxar.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e6/_ph_6093.jpg3508_-1xoxar.png",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -220,7 +220,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.ai4dealerships.com/assets/source/d1/logocit.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/d1/logocit.png",
                       "alt": "Rechtien University online training logo",
                       "width": 600,
                       "height": 600
