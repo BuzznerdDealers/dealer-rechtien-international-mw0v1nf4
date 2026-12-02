@@ -170,7 +170,6 @@ main [data-bz-node="bl-ft-b-t"] p{color:rgba(255,255,255,.88);font-size:.9375rem
 [data-bz-node="bl-cta-h"] h2{max-width:13em;margin-inline:auto;font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.15}
 @media (max-width:1100px){[data-bz-node="bl-else-grid"] .bz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* The intro lines up with the Post grid below it (category filters, cards and pager live in that component:
-   Components → Designed → "Post grid"). */
+/* Intro width. */
 .bz-section[data-bz-node="bl-intro"]>.bz-container{max-width:1140px;padding-inline:var(--space-4)}
 [data-bz-node="bl-intro-t"] p{max-width:52rem!important}
