@@ -936,7 +936,7 @@
           "ls-map": {
             "locations": [
               {
-                "id": "45",
+                "id": "18",
                 "name": "Miami",
                 "subtitle": "",
                 "slug": "miami",
@@ -944,14 +944,14 @@
                 "href": null,
                 "streetAddress": "7227 NW 74th Ave",
                 "city": "Miami",
-                "region": "FL",
+                "region": ",FL",
                 "postalCode": "33166",
                 "country": null,
-                "latitude": 25.84,
-                "longitude": -80.32,
+                "latitude": null,
+                "longitude": null,
                 "phone": "(305) 888-0111",
                 "phoneUrl": "tel:3058880111",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -961,8 +961,8 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Sales · Service · Parts",
-                "hours": "Sales: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nService: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
@@ -974,8 +974,8 @@
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/85/xnn8iexojeeyyvwx3d5n.webp",
-                  "alt": "xnn8iexojeeyyvwx3d5n.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
@@ -987,15 +987,7 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
-                  },
-                  {
-                    "name": "Service",
-                    "key": "service",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -1010,7 +1002,7 @@
                   {
                     "department": "Sales",
                     "key": "sales",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -1021,92 +1013,36 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "18:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "18:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "18:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "18:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "18:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "08:00 AM - 12:00 PM",
+                        "hours": "08:00 AM - 06:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "12:00",
-                        "closed": false
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
@@ -1199,7 +1135,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -1734,7 +1670,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -1983,7 +1919,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -2232,7 +2168,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -2405,14 +2341,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -2646,15 +2582,15 @@
               "num": "03",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -2894,7 +2830,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -3613,8 +3549,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -3622,7 +3558,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -4653,22 +4589,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "46",
-                "name": "Ft. Lauderdale",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "ft-lauderdale",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "2565 St Rd 84",
-                "city": "Ft Lauderdale",
-                "region": "FL",
-                "postalCode": "33312",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 26.09,
-                "longitude": -80.17,
-                "phone": "(954) 957-8390",
-                "phoneUrl": "tel:9549578390",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -4678,8 +4614,8 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Sales · Service",
-                "hours": "Sales: 08:00 AM - 05:00 PM Mon–Fri\n\nService: 07:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
@@ -4691,8 +4627,8 @@
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/f0/lft-lau-location-headers.webp",
-                  "alt": "lft-lau-location-headers.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
@@ -4704,22 +4640,22 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "08:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Parts",
+                    "key": "parts",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
                     "department": "Sales",
                     "key": "sales",
-                    "summary": "08:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -4730,52 +4666,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 06:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 06:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 06:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 06:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 06:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "department": "Parts",
+                    "key": "parts",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -4786,45 +4722,45 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   }
@@ -4852,7 +4788,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -5276,7 +5212,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -5461,7 +5397,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -5646,7 +5582,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -5883,14 +5819,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -6124,15 +6060,15 @@
               "num": "03",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -6372,7 +6308,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -7091,8 +7027,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -7100,7 +7036,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -8131,22 +8067,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "47",
-                "name": "Riviera Beach",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "riviera-beach",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "3787 Interstate Park Rd S",
-                "city": "Riviera Beach",
-                "region": "FL",
-                "postalCode": "33404",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 26.78,
-                "longitude": -80.07,
-                "phone": "(561) 882-9050",
-                "phoneUrl": "tel:5618829050",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -8156,8 +8092,8 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Sales · Service · Parts",
-                "hours": "Sales: 07:00 AM - 05:00 PM Mon–Fri\n\nService: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
@@ -8169,8 +8105,8 @@
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/31/rivera-location-headers-1-1.webp",
-                  "alt": "rivera-location-headers-1-1.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
@@ -8182,15 +8118,7 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Service",
-                    "key": "service",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -8198,14 +8126,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
                     "department": "Sales",
                     "key": "sales",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -8216,108 +8144,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -8328,37 +8200,37 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
@@ -8389,14 +8261,14 @@
               "href": null,
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -8924,14 +8796,14 @@
               "href": null,
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -9173,14 +9045,14 @@
               "href": null,
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -9427,7 +9299,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -9669,7 +9541,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -9841,15 +9713,15 @@
               "num": "03",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -10089,7 +9961,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -10808,8 +10680,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -10817,7 +10689,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -11848,22 +11720,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "48",
-                "name": "Ft. Pierce",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "ft-pierce",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "1699 North US Highway 1",
-                "city": "Fort Pierce",
-                "region": "FL",
-                "postalCode": "34950",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 27.46,
-                "longitude": -80.33,
-                "phone": "(772) 466-1842",
-                "phoneUrl": "tel:7724661842",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -11873,8 +11745,8 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Sales · Service · Parts",
-                "hours": "Sales: 07:00 AM - 05:00 PM Mon–Fri\n\nService: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
@@ -11886,8 +11758,8 @@
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/20/pierce-location-headers-3.webp",
-                  "alt": "pierce-location-headers-3.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
@@ -11899,15 +11771,7 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Service",
-                    "key": "service",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -11915,14 +11779,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
                     "department": "Sales",
                     "key": "sales",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -11933,108 +11797,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -12045,45 +11853,45 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   }
@@ -12105,15 +11913,15 @@
               "num": "01",
               "href": null,
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -12640,15 +12448,15 @@
               "num": "01",
               "href": null,
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -12889,15 +12697,15 @@
               "num": "01",
               "href": null,
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -13144,7 +12952,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -13386,7 +13194,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -13559,14 +13367,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -13806,7 +13614,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -14525,8 +14333,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -14534,7 +14342,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -15565,22 +15373,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "49",
-                "name": "Ft. Myers",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "ft-myers",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "2761 Edison Avenue",
-                "city": "Fort Myers",
-                "region": "FL",
-                "postalCode": "33916",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 26.63,
-                "longitude": -81.85,
-                "phone": "(239) 334-1000",
-                "phoneUrl": "tel:2393341000",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -15590,8 +15398,8 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Sales · Service · Parts",
-                "hours": "Sales: 07:00 AM - 05:00 PM Mon–Fri\n\nService: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
@@ -15603,8 +15411,8 @@
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/86/myer-location-headers-2.webp",
-                  "alt": "myer-location-headers-2.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
@@ -15616,15 +15424,7 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Service",
-                    "key": "service",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -15632,14 +15432,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
                     "department": "Sales",
                     "key": "sales",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -15650,108 +15450,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -15762,45 +15506,45 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   }
@@ -15828,7 +15572,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -16363,7 +16107,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -16612,7 +16356,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -16861,7 +16605,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -17103,7 +16847,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -17276,14 +17020,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -17517,15 +17261,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -18242,8 +17986,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -18251,7 +17995,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -19282,22 +19026,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "50",
-                "name": "Columbia",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "columbia",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "1619 Bluff Road",
-                "city": "Columbia",
-                "region": "SC",
-                "postalCode": "29201",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 33.96,
-                "longitude": -81.03,
-                "phone": "(803) 799-4923",
-                "phoneUrl": "tel:8037994923",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=1619%20Bluff%20Road%2C%20Columbia%2C%20SC%2C%2029201",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -19307,33 +19051,33 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Service · Parts",
-                "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
                 "phone3Url": null,
-                "group": "Carolina",
-                "groupKey": "new-group-2",
+                "group": "Florida",
+                "groupKey": "new-group",
                 "photo": {
                   "src": "",
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/93/columbia-location-headers-5.webp",
-                  "alt": "columbia-location-headers-5.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
                 "perkRows": [],
                 "departmentRows": [
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Sales",
+                    "key": "sales",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -19341,14 +19085,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -19359,52 +19103,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -19450,10 +19194,10 @@
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   }
@@ -20275,7 +20019,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -20517,7 +20261,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -20690,14 +20434,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -20931,15 +20675,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -21179,7 +20923,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -21720,8 +21464,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -21729,7 +21473,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -22760,22 +22504,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "51",
-                "name": "Greenville",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "greenville",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "1501 Whitehorse Rd",
-                "city": "Greenville",
-                "region": "SC",
-                "postalCode": "29605",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 34.79,
-                "longitude": -82.41,
-                "phone": "(864) 335-0440",
-                "phoneUrl": "tel:8643350440",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=1501%20Whitehorse%20Rd%2C%20Greenville%2C%20SC%2C%2029605",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -22785,33 +22529,33 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Service · Parts · Leasing · Leasing Repairs",
-                "hours": "Service: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri\n\nLeasing: 08:00 AM - 05:00 PM Mon–Fri\n\nLeasing Repairs: 08:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
                 "phone3Url": null,
-                "group": "Carolina",
-                "groupKey": "new-group-2",
+                "group": "Florida",
+                "groupKey": "new-group",
                 "photo": {
                   "src": "",
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/a2/greenville-location-headers-9.webp",
-                  "alt": "greenville-location-headers-9.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
                 "perkRows": [],
                 "departmentRows": [
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Sales",
+                    "key": "sales",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -22819,30 +22563,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Leasing",
-                    "key": "leasing",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "08:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Leasing Repairs",
-                    "key": "leasing_repairs",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "08:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -22853,52 +22581,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -22909,157 +22637,45 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Leasing",
-                    "key": "leasing",
-                    "summary": "08:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 12:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Leasing Repairs",
-                    "key": "leasing_repairs",
-                    "summary": "08:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   }
@@ -24359,7 +23975,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -24601,7 +24217,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -24774,14 +24390,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -25015,15 +24631,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -25263,7 +24879,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -25676,8 +25292,8 @@
               "slug": "charleston",
               "num": "07",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -25685,7 +25301,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -26716,22 +26332,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "52",
-                "name": "Charleston",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "charleston",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "2580 Oscar Johnson Dr",
-                "city": "Charleston",
-                "region": "SC",
-                "postalCode": "29405",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 32.88,
-                "longitude": -79.97,
-                "phone": "(843) 747-3040",
-                "phoneUrl": "tel:8437473040",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -26741,33 +26357,33 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Service · Parts · Leasing · Leasing Repairs",
-                "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri\n\nLeasing: 09:00 AM - 05:00 PM Mon–Fri\n\nLeasing Repairs: 07:00 AM - 04:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
                 "phone3Url": null,
-                "group": "Carolina",
-                "groupKey": "new-group-2",
+                "group": "Florida",
+                "groupKey": "new-group",
                 "photo": {
                   "src": "",
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/0d/charleston-location-headers-4.webp",
-                  "alt": "charleston-location-headers-4.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
                 "perkRows": [],
                 "departmentRows": [
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Sales",
+                    "key": "sales",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -26775,30 +26391,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Leasing",
-                    "key": "leasing",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "09:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Leasing Repairs",
-                    "key": "leasing_repairs",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "07:00 AM - 04:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -26809,52 +26409,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -26900,122 +26500,10 @@
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Leasing",
-                    "key": "leasing",
-                    "summary": "09:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "09:00 AM - 05:00 PM",
-                        "opensAt": "09:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "09:00 AM - 05:00 PM",
-                        "opensAt": "09:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "09:00 AM - 05:00 PM",
-                        "opensAt": "09:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "09:00 AM - 05:00 PM",
-                        "opensAt": "09:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "09:00 AM - 05:00 PM",
-                        "opensAt": "09:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Leasing Repairs",
-                    "key": "leasing_repairs",
-                    "summary": "07:00 AM - 04:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "07:00 AM - 04:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "16:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "07:00 AM - 04:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "16:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "07:00 AM - 04:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "16:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "07:00 AM - 04:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "16:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "07:00 AM - 04:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "16:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   }
@@ -27036,8 +26524,8 @@
               "slug": "charleston",
               "num": "01",
               "href": null,
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -27045,7 +26533,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -27682,8 +27170,8 @@
               "slug": "charleston",
               "num": "01",
               "href": null,
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -27691,7 +27179,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -27995,8 +27483,8 @@
               "slug": "charleston",
               "num": "01",
               "href": null,
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -28004,7 +27492,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -28315,7 +27803,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -28557,7 +28045,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -28730,14 +28218,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -28971,15 +28459,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -29219,7 +28707,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -30672,22 +30160,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "53",
-                "name": "Florence",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "florence",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "350 E Campground Rd",
-                "city": "Florence",
-                "region": "SC",
-                "postalCode": "29506",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 34.15,
-                "longitude": -79.74,
-                "phone": "(843) 468-9560",
-                "phoneUrl": "tel:8434689560",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=350%20E%20Campground%20Rd%2C%20Florence%2C%20SC%2C%2029506",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -30697,33 +30185,33 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Service · Parts · Administration",
-                "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri\n\nAdministration: 08:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
                 "phone3Url": null,
-                "group": "Carolina",
-                "groupKey": "new-group-2",
+                "group": "Florida",
+                "groupKey": "new-group",
                 "photo": {
                   "src": "",
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/7e/florence-location-headers-7.webp",
-                  "alt": "florence-location-headers-7.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
                 "perkRows": [],
                 "departmentRows": [
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Sales",
+                    "key": "sales",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -30731,22 +30219,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Administration",
-                    "key": "administration",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "08:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -30757,52 +30237,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -30848,66 +30328,10 @@
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Administration",
-                    "key": "administration",
-                    "summary": "08:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 12:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   }
@@ -31968,7 +31392,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -32210,7 +31634,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -32383,14 +31807,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -32624,15 +32048,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -32872,7 +32296,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -33591,8 +33015,8 @@
               "slug": "charleston",
               "num": "08",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -33600,7 +33024,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -34389,22 +33813,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "54",
-                "name": "Greer",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "greer",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "2520 Hwy 14 S",
-                "city": "Greer",
-                "region": "SC",
-                "postalCode": "29650",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 34.89,
-                "longitude": -82.2,
-                "phone": "(864) 848-0050",
-                "phoneUrl": "tel:8648480050",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=2520%20Hwy%2014%20S%2C%20Greer%2C%20SC%2C%2029650",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -34414,33 +33838,33 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Service · Parts · Leasing Repairs · Administration",
-                "hours": "Service: 07:00 AM - 06:00 PM Mon–Fri\n\nParts: 07:00 AM - 06:00 PM Mon–Fri\n\nLeasing Repairs: 07:00 AM - 05:00 PM Mon–Fri\n\nAdministration: 08:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
                 "phone3Url": null,
-                "group": "Carolina",
-                "groupKey": "new-group-2",
+                "group": "Florida",
+                "groupKey": "new-group",
                 "photo": {
                   "src": "",
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/67/greer-location-headers-8.webp",
-                  "alt": "greer-location-headers-8.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
                 "perkRows": [],
                 "departmentRows": [
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Sales",
+                    "key": "sales",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -34448,30 +33872,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 06:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Leasing Repairs",
-                    "key": "leasing_repairs",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
-                  },
-                  {
-                    "name": "Administration",
-                    "key": "administration",
-                    "phone": null,
-                    "phoneUrl": null,
-                    "email": null,
-                    "hours": "08:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -34482,52 +33890,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 06:00 PM",
-                        "opensAt": "07:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
                         "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 06:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -34573,122 +33981,10 @@
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Leasing Repairs",
-                    "key": "leasing_repairs",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      }
-                    ]
-                  },
-                  {
-                    "department": "Administration",
-                    "key": "administration",
-                    "summary": "08:00 AM - 05:00 PM Mon–Fri",
-                    "days": [
-                      {
-                        "day": "Sunday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
-                      },
-                      {
-                        "day": "Monday",
-                        "hours": "08:00 AM - 05:00 PM",
+                        "hours": "08:00 AM - 12:00 PM",
                         "opensAt": "08:00",
-                        "closesAt": "17:00",
+                        "closesAt": "12:00",
                         "closed": false
-                      },
-                      {
-                        "day": "Tuesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Wednesday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Thursday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Friday",
-                        "hours": "08:00 AM - 05:00 PM",
-                        "opensAt": "08:00",
-                        "closesAt": "17:00",
-                        "closed": false
-                      },
-                      {
-                        "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
                       }
                     ]
                   }
@@ -35988,7 +35284,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -36230,7 +35526,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -36403,14 +35699,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -36644,15 +35940,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -36892,7 +36188,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -37611,8 +36907,8 @@
               "slug": "charleston",
               "num": "08",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -37620,7 +36916,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -38345,22 +37641,22 @@
           "ls-map": {
             "locations": [
               {
-                "id": "55",
-                "name": "Conway",
+                "id": "18",
+                "name": "Miami",
                 "subtitle": "",
-                "slug": "conway",
+                "slug": "miami",
                 "num": "01",
                 "href": null,
-                "streetAddress": "299 East Cox Ferry Road",
-                "city": "Conway",
-                "region": "SC",
-                "postalCode": "29526",
+                "streetAddress": "7227 NW 74th Ave",
+                "city": "Miami",
+                "region": ",FL",
+                "postalCode": "33166",
                 "country": null,
-                "latitude": 33.78,
-                "longitude": -79.0,
-                "phone": "(843) 438-3130",
-                "phoneUrl": "tel:8434383130",
-                "mapUrl": "https://www.google.com/maps/search/?api=1&query=299%20East%20Cox%20Ferry%20Road%2C%20Conway%2C%20SC%2C%2029526",
+                "latitude": null,
+                "longitude": null,
+                "phone": "(305) 888-0111",
+                "phoneUrl": "tel:3058880111",
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20%2CFL%2C%2033166",
                 "email": null,
                 "brands": "",
                 "services": "",
@@ -38370,33 +37666,33 @@
                 "perk1": null,
                 "perk2": null,
                 "perk3": null,
-                "departments": "Service · Parts",
-                "hours": "Service: 07:00 AM - 05:00 PM Mon–Fri\n\nParts: 07:00 AM - 05:00 PM Mon–Fri",
+                "departments": "Sales · Parts",
+                "hours": "Sales: 08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat\n\nParts: 07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                 "phone2": null,
                 "phone2Url": null,
                 "phone3": null,
                 "phone3Url": null,
-                "group": "Carolina",
-                "groupKey": "new-group-2",
+                "group": "Florida",
+                "groupKey": "new-group",
                 "photo": {
                   "src": "",
                   "alt": ""
                 },
                 "banner": {
-                  "src": "https://vendure.buzznerdrv.com/assets/source/40/conway-location-headers-6.webp",
-                  "alt": "conway-location-headers-6.webp"
+                  "src": "",
+                  "alt": ""
                 },
                 "brandRows": [],
                 "serviceRows": [],
                 "perkRows": [],
                 "departmentRows": [
                   {
-                    "name": "Service",
-                    "key": "service",
+                    "name": "Sales",
+                    "key": "sales",
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   },
                   {
                     "name": "Parts",
@@ -38404,14 +37700,14 @@
                     "phone": null,
                     "phoneUrl": null,
                     "email": null,
-                    "hours": "07:00 AM - 05:00 PM Mon–Fri"
+                    "hours": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat"
                   }
                 ],
                 "hoursRows": [
                   {
-                    "department": "Service",
-                    "key": "service",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "department": "Sales",
+                    "key": "sales",
+                    "summary": "08:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -38422,52 +37718,52 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
-                        "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "hours": "08:00 AM - 06:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   },
                   {
                     "department": "Parts",
                     "key": "parts",
-                    "summary": "07:00 AM - 05:00 PM Mon–Fri",
+                    "summary": "07:00 AM - 06:00 PM Mon–Fri, 08:00 AM - 12:00 PM Sat",
                     "days": [
                       {
                         "day": "Sunday",
@@ -38478,45 +37774,45 @@
                       },
                       {
                         "day": "Monday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Tuesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Wednesday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Thursday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Friday",
-                        "hours": "07:00 AM - 05:00 PM",
+                        "hours": "07:00 AM - 06:00 PM",
                         "opensAt": "07:00",
-                        "closesAt": "17:00",
+                        "closesAt": "18:00",
                         "closed": false
                       },
                       {
                         "day": "Saturday",
-                        "hours": "Closed",
-                        "opensAt": null,
-                        "closesAt": null,
-                        "closed": true
+                        "hours": "08:00 AM - 12:00 PM",
+                        "opensAt": "08:00",
+                        "closesAt": "12:00",
+                        "closed": false
                       }
                     ]
                   }
@@ -39338,7 +38634,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(305) 888-0111",
+              "phone": "(305)-888-0111",
               "phoneUrl": "tel:3058880111",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=7227%20NW%2074th%20Ave%2C%20Miami%2C%20FL%2C%2033166",
               "email": null,
@@ -39580,7 +38876,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(954) 957-8390",
+              "phone": "(954)-957-8390",
               "phoneUrl": "tel:9549578390",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2565%20St%20Rd%2084%2C%20Ft%20Lauderdale%2C%20FL%2C%2033312",
               "email": null,
@@ -39753,14 +39049,14 @@
               "href": "/locations/riviera-beach",
               "streetAddress": "3787 Interstate Park Rd S",
               "city": "Riviera Beach",
-              "region": "FL",
-              "postalCode": "33404",
+              "region": "FL 33404",
+              "postalCode": "USA",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(561) 882-9050",
+              "phone": "(561)-882-9050",
               "phoneUrl": "tel:5618829050",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2C%2033404",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=3787%20Interstate%20Park%20Rd%20S%2C%20Riviera%20Beach%2C%20FL%2033404%2C%20USA",
               "email": null,
               "brands": "",
               "services": "",
@@ -39994,15 +39290,15 @@
               "num": "04",
               "href": "/locations/ft-pierce",
               "streetAddress": "1699 North US Highway 1",
-              "city": "Fort Pierce",
+              "city": "Fort Pierce,",
               "region": "FL",
               "postalCode": "34950",
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(772) 466-1842",
+              "phone": "(772)-466-1842",
               "phoneUrl": "tel:7724661842",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%20FL%2C%2034950",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1699%20North%20US%20Highway%201%2C%20Fort%20Pierce%2C%2C%20FL%2C%2034950",
               "email": null,
               "brands": "",
               "services": "",
@@ -40242,7 +39538,7 @@
               "country": null,
               "latitude": null,
               "longitude": null,
-              "phone": "(239) 334-1000",
+              "phone": "(239)-334-1000",
               "phoneUrl": "tel:2393341000",
               "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Fort%20Myers%2C%20FL%2C%2033916",
               "email": null,
@@ -40961,8 +40257,8 @@
               "slug": "charleston",
               "num": "08",
               "href": "/locations/charleston",
-              "streetAddress": "2580 Oscar Johnson Dr",
-              "city": "Charleston",
+              "streetAddress": "2580 Oscar Johnson",
+              "city": "Dr Charleston",
               "region": "SC",
               "postalCode": "29405",
               "country": null,
@@ -40970,7 +40266,7 @@
               "longitude": null,
               "phone": "(843) 747-3040",
               "phoneUrl": "tel:8437473040",
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%20Dr%2C%20Charleston%2C%20SC%2C%2029405",
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
               "email": null,
               "brands": "",
               "services": "",
@@ -41826,7 +41122,7 @@
       "region": "FL",
       "streetAddress": "7227 NW 74th Ave",
       "postalCode": "33166",
-      "phone": "(305) 888-0111"
+      "phone": "(305)-888-0111"
     },
     {
       "slug": "ft-lauderdale",
@@ -41835,25 +41131,25 @@
       "region": "FL",
       "streetAddress": "2565 St Rd 84",
       "postalCode": "33312",
-      "phone": "(954) 957-8390"
+      "phone": "(954)-957-8390"
     },
     {
       "slug": "riviera-beach",
       "name": "Riviera Beach",
       "city": "Riviera Beach",
-      "region": "FL",
+      "region": "FL 33404",
       "streetAddress": "3787 Interstate Park Rd S",
-      "postalCode": "33404",
-      "phone": "(561) 882-9050"
+      "postalCode": "USA",
+      "phone": "(561)-882-9050"
     },
     {
       "slug": "ft-pierce",
       "name": "Ft. Pierce",
-      "city": "Fort Pierce",
+      "city": "Fort Pierce,",
       "region": "FL",
       "streetAddress": "1699 North US Highway 1",
       "postalCode": "34950",
-      "phone": "(772) 466-1842"
+      "phone": "(772)-466-1842"
     },
     {
       "slug": "ft-myers",
@@ -41862,7 +41158,7 @@
       "region": "FL",
       "streetAddress": "2761 Edison Avenue",
       "postalCode": "33916",
-      "phone": "(239) 334-1000"
+      "phone": "(239)-334-1000"
     },
     {
       "slug": "columbia",
@@ -41885,9 +41181,9 @@
     {
       "slug": "charleston",
       "name": "Charleston",
-      "city": "Charleston",
+      "city": "Dr Charleston",
       "region": "SC",
-      "streetAddress": "2580 Oscar Johnson Dr",
+      "streetAddress": "2580 Oscar Johnson",
       "postalCode": "29405",
       "phone": "(843) 747-3040"
     },
