@@ -642,7 +642,7 @@
     "path": "/cit-university",
     "out": "cit-university/index.html",
     "dir": "cit-university",
-    "status": "published",
+    "status": "archived",
     "seo": {
       "ogImage": null,
       "noindex": true
