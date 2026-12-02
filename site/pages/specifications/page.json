@@ -434,7 +434,7 @@
                 }
               ],
               "inventoryUrl": "/store/inventory",
-              "videoSrc": "/videos/specifications-banner-placeholder.mp4",
+              "videoSrc": "https://www.youtube.com/watch?v=6J4UuCLGYDU",
               "videoPoster": "/images/specifications-banner-poster.jpg"
             },
             {
@@ -455,7 +455,7 @@
                 }
               ],
               "inventoryUrl": "/store/inventory",
-              "videoSrc": "/videos/specifications-banner-placeholder.mp4",
+              "videoSrc": "https://www.youtube.com/watch?v=hQ6z4m01FwQ",
               "videoPoster": "/images/specifications-banner-poster.jpg"
             },
             {
@@ -480,7 +480,7 @@
                 }
               ],
               "inventoryUrl": "/store/inventory",
-              "videoSrc": "/videos/specifications-banner-placeholder.mp4",
+              "videoSrc": "https://www.youtube.com/watch?v=vSkQZmiQPLk",
               "videoPoster": "/images/specifications-banner-poster.jpg"
             },
             {
@@ -501,7 +501,7 @@
                 }
               ],
               "inventoryUrl": "/store/inventory",
-              "videoSrc": "/videos/specifications-banner-placeholder.mp4",
+              "videoSrc": "https://www.youtube.com/watch?v=-jlVFYEUtqA",
               "videoPoster": "/images/specifications-banner-poster.jpg"
             },
             {
@@ -547,7 +547,7 @@
                 }
               ],
               "inventoryUrl": "/store/inventory",
-              "videoSrc": "/videos/specifications-banner-placeholder.mp4",
+              "videoSrc": "https://www.youtube.com/watch?v=ipNU-9ouGpU",
               "videoPoster": "/images/specifications-banner-poster.jpg"
             }
           ]
