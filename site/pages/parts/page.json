@@ -171,7 +171,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/0f/fleetrite_parts_01-hires.jpg1024_-1xoxar.png",
-                      "alt": "Red International commercial truck serviced and supplied by our parts department"
+                      "alt": "Red International commercial truck serviced and supplied by our parts department",
+                      "width": 1024,
+                      "height": 683
                     },
                     "width": "full"
                   }
@@ -1283,7 +1285,9 @@
                   "props": {
                     "image": {
                       "src": "https://vendure.buzznerdrv.com/assets/source/b6/fleetrite_hands_on_03-hires.jpg1024_-1xoxar-1.png",
-                      "alt": "White International truck ready for parts and service"
+                      "alt": "White International truck ready for parts and service",
+                      "width": 1024,
+                      "height": 683
                     },
                     "width": "full"
                   }
