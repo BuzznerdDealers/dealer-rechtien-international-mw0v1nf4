@@ -1,8 +1,8 @@
 {
   "$schema": "./dealer.config.schema.json",
   "contractVersion": "5.0.0",
-  "name": "BuzzNerd Dealer",
-  "shortName": "BuzzNerd",
+  "name": "Rechtien International Trucks and Carolina International Trucks",
+  "shortName": "Rechtien International ",
   "channelToken": "rechtien-truck-group-mx4pvl8m",
   "domain": "dealer-rechtien-international-mw0v1nf4.vercel.app",
   "url": "https://dealer-rechtien-international-mw0v1nf4.vercel.app",
@@ -33,8 +33,8 @@
     ]
   },
   "seo": {
-    "defaultTitle": "BuzzNerd Dealer | Trucks, Parts & Service",
-    "titleTemplate": "%s | BuzzNerd Dealer",
+    "defaultTitle": "Rechtien International Trucks and Carolina International Trucks",
+    "titleTemplate": "%s | Rechtien International Trucks and Carolina International Trucks",
     "defaultDescription": "New and used trucks, expert service, genuine parts, financing and leasing from a dealer you can trust.",
     "ogImage": "/og-default.jpg",
     "locale": "en_US",
