@@ -925,6 +925,451 @@
       "source": "/truck-rust-prevention-south-florida{/}?",
       "destination": "/blog/truck-rust-prevention-south-florida",
       "statusCode": 301
+    },
+    {
+      "source": "/truck-information/how-to-become-a-truck-driver{/}?",
+      "destination": "/blog/how-to-pass-your-cdl-exam",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/how-to-get-loads-for-trucks{/}?",
+      "destination": "/blog/how-to-start-a-trucking-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/our-favorite-truck-driving-tips{/}?",
+      "destination": "/blog/fuel-saving-tips-for-commercial-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/our-favorite-truck-driving-tips/truck-driver-hours{/}?",
+      "destination": "/blog/what-does-otr-mean",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/our-favorite-truck-driving-tips/trucker-tools{/}?",
+      "destination": "/blog/helpful-apps-for-truckers-on-the-road",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/safe-driving-tips{/}?",
+      "destination": "/blog/truck-pre-trip-inspection-key-to-safety-compliance-and-reliability",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/safe-truck-driving-tips{/}?",
+      "destination": "/blog/truck-pre-trip-inspection-key-to-safety-compliance-and-reliability",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/starting-trucking-company-checklist{/}?",
+      "destination": "/blog/how-to-start-a-trucking-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/wallace-international-trucks-is-now-rechtien-international-trucks-inc{/}?",
+      "destination": "/blog/rechtien-international-trucks-and-wallace-international-trucks-announcement",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/emv{/}?",
+      "destination": "/blog/international-emv-series-overview",
+      "statusCode": 301
+    },
+    {
+      "source": "/informacion-sobre-camiones/aprende-sobre-el-motor-integrado-de-international-s13{/}?",
+      "destination": "/blog/s13-integrated-powertrain-specs",
+      "statusCode": 301
+    },
+    {
+      "source": "/informacion-sobre-camiones/longevidad-de-semirremolques{/}?",
+      "destination": "/blog/understanding-the-lifespan-of-a-used-commercial-truck-for-your-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/intervalos-de-cambio-de-aceite-para-semirremolques{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/comprar-un-semirremolque-lo-que-debe-considerar{/}?",
+      "destination": "/blog/used-vs-new-semi-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/motor-de-international-s13{/}?",
+      "destination": "/blog/s13-integrated-powertrain-specs",
+      "statusCode": 301
+    },
+    {
+      "source": "/finance/commercial-truck-ownership-transition-program{/}?",
+      "destination": "/blog/your-guide-to-financing-a-semi-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/finance/five-reasons-to-choose-international-trucks{/}?",
+      "destination": "/blog/four-reasons-why-fleet-managers-choose-the-international-cv-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/finance/how-to-finance-a-semi-truck{/}?",
+      "destination": "/blog/your-guide-to-financing-a-semi-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/finance/lease-a-semi-truck{/}?",
+      "destination": "/blog/how-semi-truck-leasing-can-save-your-business-money",
+      "statusCode": 301
+    },
+    {
+      "source": "/finance/off-lease-semi-truck{/}?",
+      "destination": "/blog/discover-the-benefits-of-buying-a-used-heavy-duty-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/finance/semi-truck-buyers-guide{/}?",
+      "destination": "/blog/the-ultimate-checklist-for-buying-a-reliable-used-semi-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-financing-options{/}?",
+      "destination": "/blog/your-guide-to-financing-a-semi-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/forklift-maintenance-schedule{/}?",
+      "destination": "/blog/your-complete-guide-to-buying-the-perfect-forklift",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/causes-of-forklift-injuries{/}?",
+      "destination": "/blog/your-complete-guide-to-buying-the-perfect-forklift",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/how-mich-does-a-forklift-weigh{/}?",
+      "destination": "/blog/your-complete-guide-to-buying-the-perfect-forklift",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/how-to-calculate-forklift-weight-capacity{/}?",
+      "destination": "/blog/your-complete-guide-to-buying-the-perfect-forklift",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/who-makes-navigator-forklifts{/}?",
+      "destination": "/blog/your-complete-guide-to-buying-the-perfect-forklift",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/who-makes-hino-trucks{/}?",
+      "destination": "/blog/discovering-the-key-features-and-benefits-of-hino-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/international-cv-towing-capacity{/}?",
+      "destination": "/blog/2024-international-cv-payload-capacity",
+      "statusCode": 301
+    },
+    {
+      "source": "/semi-truck-sizes{/}?",
+      "destination": "/blog/how-to-size-a-heavy-duty-truck-for-your-operation",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-life{/}?",
+      "destination": "/blog/understanding-the-lifespan-of-a-used-commercial-truck-for-your-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-weight{/}?",
+      "destination": "/blog/what-does-gvwr-mean",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-trucks-manual-or-automatic{/}?",
+      "destination": "/blog/t14-transmission-comparison",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/automated-vs-automatic{/}?",
+      "destination": "/blog/t14-transmission-comparison",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/customize-your-own-semi-truck{/}?",
+      "destination": "/blog/as-is-advantage-customizing-pre-auction-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/how-much-does-a-semi-truck-cost{/}?",
+      "destination": "/blog/used-vs-new-semi-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/hx-520-vs-hx-620{/}?",
+      "destination": "/blog/new-international-hx-truck-overview",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-cv-truck-price{/}?",
+      "destination": "/blog/introducing-the-2025-international-cv-series-trucks-new-features-and-enhancement",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-cv-vs-chevrolet-silverado{/}?",
+      "destination": "/blog/four-reasons-why-fleet-managers-choose-the-international-cv-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-cv-vs-ford-f-550{/}?",
+      "destination": "/blog/four-reasons-why-fleet-managers-choose-the-international-cv-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-cv-vs-ram-5500{/}?",
+      "destination": "/blog/four-reasons-why-fleet-managers-choose-the-international-cv-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-emv-series-range{/}?",
+      "destination": "/blog/international-emv-series-overview",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-lt-series-options{/}?",
+      "destination": "/blog/international-lt-series-cab-trim-options",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-mv607-sba-specs-engine{/}?",
+      "destination": "/blog/new-international-mv-series-body-engine-options",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/international-s13-integrated-specs{/}?",
+      "destination": "/blog/s13-integrated-powertrain-specs",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/medium-duty-trucks{/}?",
+      "destination": "/blog/a-guide-to-buying-a-medium-duty-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/mv-series-vs-hv-series{/}?",
+      "destination": "/blog/what-are-the-hv-series-configurations",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/mv-vs-npr{/}?",
+      "destination": "/blog/your-guide-to-buy-a-new-international-mv-series-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/new-international-trucks-powertrain{/}?",
+      "destination": "/blog/s13-integrated-powertrain-specs",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/semi-truck-sizes{/}?",
+      "destination": "/blog/how-to-size-a-heavy-duty-truck-for-your-operation",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/semi-truck-tips{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/sleeper-cab-vs-day-cab-truck{/}?",
+      "destination": "/blog/benefits-of-owning-day-cab-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/what-is-a-cv-truck{/}?",
+      "destination": "/blog/introducing-the-2025-international-cv-series-trucks-new-features-and-enhancement",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/who-owns-international-trucks{/}?",
+      "destination": "/blog/navistar-rebrand",
+      "statusCode": 301
+    },
+    {
+      "source": "/who-makes-international-trucks{/}?",
+      "destination": "/blog/navistar-rebrand",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/east-walking-floor-trailers-packed-full-of-features{/}?",
+      "destination": "/blog/east-trailer-genesis-specs",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/five-considerations-when-buying-semi-truck-trailer{/}?",
+      "destination": "/blog/safety-inspection-checklist-for-used-semi-truck-trailers",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/where-are-dorsey-trailers-manufactured{/}?",
+      "destination": "/blog/dorsey-flatbed-trailer-reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information{/}?",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/used-commercial-trucks-vs-new-commercial-trucks{/}?",
+      "destination": "/blog/used-vs-new-semi-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/used-semi-truck-tips{/}?",
+      "destination": "/blog/the-ultimate-checklist-for-buying-a-reliable-used-semi-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/what-does-certified-pre-owned-mean{/}?",
+      "destination": "/blog/five-key-considerations-for-purchasing-used-commercial-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/international-hx-accessories{/}?",
+      "destination": "/blog/new-international-hx-truck-overview",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/commercial-truck-parts-accessories{/}?",
+      "destination": "/blog/buying-guide-selecting-the-right-heavy-duty-truck-parts-for-your-fleet",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/forklift-accessories{/}?",
+      "destination": "/blog/your-complete-guide-to-buying-the-perfect-forklift",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/how-often-should-you-replace-your-semi-truck-battery{/}?",
+      "destination": "/blog/common-replacement-truck-parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/how-to-install-semi-truck-batteries{/}?",
+      "destination": "/blog/common-replacement-truck-parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-batteries-care-guide{/}?",
+      "destination": "/blog/common-replacement-truck-parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-oil-change-intervals{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-tires{/}?",
+      "destination": "/blog/common-replacement-truck-parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/truck-tire-selection-and-maintenance{/}?",
+      "destination": "/blog/common-replacement-truck-parts",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/what-is-semi-synthetic-oil{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips{/}?",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/bus-maintenance-schedule{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/check-transmission-fluid-in-a-semi-truck{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/diesel-engine-maintenance-schedule-for-trucks{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/how-long-do-semi-truck-brakes-last{/}?",
+      "destination": "/blog/truck-brake-replacement",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/how-to-check-brakes-semi-truck{/}?",
+      "destination": "/blog/brake-out-of-adjustment-violations-with-automatic-slack-adjusters",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/how-to-set-cruise-control{/}?",
+      "destination": "/blog/fuel-saving-tips-for-commercial-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/how-to-wash-semi-truck{/}?",
+      "destination": "/blog/elevate-the-appearance-of-your-used-commercial-truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/prestige-service-vs-normal-service{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/semi-truck-maintenance-checklist{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/truck-brake-maintenance{/}?",
+      "destination": "/blog/truck-brake-replacement",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/service-parts-tips/truck-maintenance-schedule{/}?",
+      "destination": "/blog/the-importance-of-preventative-maintenance-for-commercial-heavy-duty-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/brake-safety{/}?",
+      "destination": "/blog/brake-safety-week-is-aug-21-27th",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/fleet-management{/}?",
+      "destination": "/blog/how-to-manage-a-fleet-of-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/truck-information/our-favorite-truck-driving-tips/dot-inspection{/}?",
+      "destination": "/blog/fmsca-inspection-requirements",
+      "statusCode": 301
+    },
+    {
+      "source": "/forklift-certification{/}?",
+      "destination": "/store/showrooms?fvid=1099",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy{/}?",
+      "destination": "/accessibility",
+      "statusCode": 301
     }
   ]
 }
