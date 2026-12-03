@@ -8,21 +8,16 @@
   --ink:#151515; --ink-dark:#0c0c0c;
   --muted:#5f5e5a; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
   --night:#2b2a27;
-  --text-h1:clamp(1.75rem,3.05vw,2.875rem);
-  --text-h2:clamp(1.5rem,2.45vw,2.25rem);
-  --text-h3:1.375rem;
-  --text-body:1rem; --text-small:.875rem; --text-eyebrow:.6875rem;
   --weight-heading:800; --leading-heading:1.1;
   --container:1266px;
   --radius-nav:4px; --radius-input:2px; --radius-card:0; --radius-chip:4px;
 }
 body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-font-smoothing:antialiased}
 /* ---- Type ---------------------------------------------------------------- */
-.bz-block h1,.bz-block h2,.bz-block h3{text-transform:uppercase;letter-spacing:0;font-weight:700}
-.bz-block h1{font-size:var(--text-h1);line-height:1.04}
-.bz-block h2{font-size:clamp(1.375rem,2vw,1.8125rem);line-height:1.08;margin-bottom:var(--space-5)}
-.bz-block p{font-size:.9375rem;line-height:1.75}
-.bz-block .bz-eyebrow,.bz-eyebrow{font:700 var(--text-eyebrow)/1.4 var(--font-body);letter-spacing:.22em;color:var(--muted);margin-bottom:var(--space-2)}
+/* Type sizes, weights, case and tracking: the site-wide type scale in site/custom-code.json
+   (sizes from site/tokens.json). Rules here set colour and spacing only. */
+.bz-block h2{margin-bottom:var(--space-5)}
+.bz-block .bz-eyebrow,.bz-eyebrow{color:var(--muted);margin-bottom:var(--space-2)}
 .bz-block--heading{padding-block:0 var(--space-2)}
 /* Buttons: styled globally (site/custom-code.json). Rules here only position them. */
 .bz-btns{margin-block:var(--space-5) 0}
@@ -32,9 +27,9 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 
 main .bz-block{padding-block:0 var(--space-3)}
 main .bz-section p{max-width:none}
-.bz-block h2{font-size:clamp(1.375rem,2.1vw,1.875rem);line-height:1.1}
-.bz-block .bz-eyebrow,.bz-eyebrow{font:700 .625rem/1.4 var(--font-body);letter-spacing:.22em;color:var(--muted);margin-bottom:var(--space-2)}
-main .bz-text p{font-size:.875rem;line-height:1.85;color:#3d3c39;margin:0 0 var(--space-3)}
+.bz-block h2{font-size:var(--type-h2);line-height:1.1}
+.bz-block .bz-eyebrow,.bz-eyebrow{font:700 var(--type-eyebrow)/1.4 var(--font-body);letter-spacing:.22em;color:var(--muted);margin-bottom:var(--space-2)}
+main .bz-text p{font-size:var(--type-body);line-height:1.85;color:#3d3c39;margin:0 0 var(--space-3)}
 .bz-section--bg-ink{background:var(--night)}
 main .bz-section--bg-ink .bz-eyebrow{color:rgba(255,255,255,.75)}
 main .bz-section--bg-ink h2,main .bz-section--bg-ink h3{color:#fff}
@@ -44,15 +39,15 @@ main .bz-section--bg-ink .bz-text p{color:rgba(255,255,255,.9)}
 .bz-section[data-bz-node="hero"]{min-height:clamp(300px,25vw,380px);display:flex;flex-direction:column;justify-content:center;padding:96px 0 64px;color:#fff;isolation:isolate}
 .bz-section[data-bz-node="hero"]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,14,.72) 0%,rgba(8,10,14,.55) 55%,rgba(8,10,14,.7) 100%)}
 [data-bz-node="hero"] .bz-container{max-width:960px}
-[data-bz-node="hero-h"] h1{color:#fff;margin:0 0 var(--space-3);letter-spacing:.04em;font-size:clamp(1.75rem,4vw,3rem);line-height:1.1}
-[data-bz-node="hero-sub"] p{color:var(--accent)!important;font:500 clamp(1.125rem,2vw,1.5rem)/1.3 var(--font-heading)!important;text-transform:uppercase;margin:0!important}
+[data-bz-node="hero-h"] h1{color:#fff;margin:0 0 var(--space-3);font-size:var(--type-h1);line-height:1.1}
+[data-bz-node="hero-sub"] p{color:var(--accent)!important;font:500 var(--type-h3)/1.3 var(--font-heading)!important;text-transform:uppercase;margin:0!important}
 
 [data-bz-node="hero"] .bz-container{max-width:900px}
-[data-bz-node="hero-h"] .bz-eyebrow{color:var(--accent);letter-spacing:.24em;margin-bottom:var(--space-3)}
-[data-bz-node="hero-crumbs"] p{font:700 .625rem/1.4 var(--font-body)!important;letter-spacing:.2em;text-transform:uppercase;color:#fff!important;margin:0 0 var(--space-3)!important}
+[data-bz-node="hero-h"] .bz-eyebrow{color:var(--accent);letter-spacing:.22em;margin-bottom:var(--space-3)}
+[data-bz-node="hero-crumbs"] p{font:700 var(--type-eyebrow)/1.4 var(--font-body)!important;letter-spacing:.2em;text-transform:uppercase;color:#fff!important;margin:0 0 var(--space-3)!important}
 [data-bz-node="hero-crumbs"] a{color:#fff;border-bottom:1px solid transparent;transition:border-color .18s ease}
 [data-bz-node="hero-crumbs"] a:hover{border-bottom-color:currentColor}
-[data-bz-node="hero-lede"] p{color:#fff!important;font-size:1rem!important;line-height:1.7;max-width:38rem;margin:0 auto!important}
+[data-bz-node="hero-lede"] p{color:#fff!important;font-size:var(--type-body)!important;line-height:1.7;max-width:38rem;margin:0 auto!important}
 [data-bz-node="hero-cta"] .bz-btns{justify-content:center;margin-top:var(--space-5)}
 
 
@@ -62,15 +57,15 @@ main .bz-section--bg-ink .bz-text p{color:rgba(255,255,255,.9)}
 [data-bz-node="about-h"] h2{margin:0 0 var(--space-3)}
 [data-bz-node^="about-t"]{padding-bottom:0;margin-bottom:var(--space-3)}
 [data-bz-node="hero-crumbs"]{margin-bottom:var(--space-4)}
-[data-bz-node^="about-t"] p{max-width:60rem;margin:0;font-size:.9375rem;line-height:1.8;color:#2f2e2b}
+[data-bz-node^="about-t"] p{max-width:60rem;margin:0;font-size:var(--type-body);line-height:1.8;color:#2f2e2b}
 .bz-section[data-bz-node="lists"]{padding-top:0}
 .bz-section[data-bz-node="quote"]{padding-block:clamp(28px,3vw,44px) clamp(40px,4vw,64px)}
-[data-bz-node="quote-t"] p{margin:0;font-size:.9375rem;line-height:1.6;color:var(--ink)}
+[data-bz-node="quote-t"] p{margin:0;font-size:var(--type-body);line-height:1.6;color:var(--ink)}
 [data-bz-node="quote-t"] a{color:var(--accent-dark);text-decoration:underline;text-underline-offset:3px}
 .bz-section[data-bz-node="upgrade"]{text-align:left}
 [data-bz-node="upgrade-h"]{margin-bottom:var(--space-3)}
 [data-bz-node="upgrade-h"] h2{margin:0}
-[data-bz-node="upgrade-t"] p{max-width:46rem;margin:0;font-size:1rem;line-height:1.75}
+[data-bz-node="upgrade-t"] p{max-width:46rem;margin:0;font-size:var(--type-body);line-height:1.75}
 /* ---- Closing call to action ---------------------------------------------------------------------------- */
 [data-bz-node="cta-btn"] .bz-btns{justify-content:center;margin-top:var(--space-4)}
 @media (max-width:640px){.bz-section[data-bz-node="hero"]{padding:88px 0 48px}}
@@ -78,11 +73,11 @@ main .bz-section--bg-ink .bz-text p{color:rgba(255,255,255,.9)}
 /* ---- Contact our Body Shops: a heading and two locations, ordinary blocks edited on the canvas ---- */
 .bz-section[data-bz-node="visit"]{padding-block:clamp(40px,5vw,64px)}
 [data-bz-node="visit"] .bz-block{padding-block:0}
-main [data-bz-node="visit-title"] .bz-text p{margin:0 0 var(--space-5);text-align:center;font:400 clamp(1.125rem,1.7vw,1.375rem)/1.3 var(--font-body);color:var(--ink)}
+main [data-bz-node="visit-title"] .bz-text p{margin:0 0 var(--space-5);text-align:center;font:400 var(--type-body)/1.3 var(--font-body);color:var(--ink)}
 [data-bz-node="visit-row"]{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:var(--space-6) clamp(32px,6vw,96px)}
 [data-bz-node="visit-row"]>.bz-col{grid-column:auto;flex:1 1 20rem;max-width:30rem;text-align:center;padding:0}
 [data-bz-node^="visit-"][data-bz-node$="-h"] h2{margin:0 0 var(--space-3)}
 [data-bz-node^="visit-"][data-bz-node$="-addr"]{margin-bottom:var(--space-4)}
-main [data-bz-node^="visit-"][data-bz-node$="-addr"] .bz-text p{margin:0;font-size:.9375rem;line-height:1.7;color:#3d3c39}
+main [data-bz-node^="visit-"][data-bz-node$="-addr"] .bz-text p{margin:0;font-size:var(--type-body);line-height:1.7;color:#3d3c39}
 [data-bz-node^="visit-"][data-bz-node$="-cta"] .bz-btns{justify-content:center;flex-wrap:wrap;gap:12px;margin:0}
 
