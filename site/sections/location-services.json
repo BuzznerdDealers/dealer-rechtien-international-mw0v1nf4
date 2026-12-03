@@ -132,5 +132,5 @@
       ]
     }
   ],
-  "css": ".bz-section[data-bz-node=\"lv\"]{padding-block:clamp(56px,6vw,88px)}\n[data-bz-node=\"lv\"] .bz-block{padding-block:0}\n[data-bz-node^=\"lv-cards\"]{margin-top:var(--space-5);row-gap:var(--space-4)}\n[data-bz-node^=\"lv-cards\"]>.bz-col{background:#fff;padding:clamp(22px,2.2vw,28px);display:flex;flex-direction:column;gap:var(--space-3)}\n[data-bz-node^=\"lv-name\"] h3{font:700 .875rem/1.3 var(--font-heading);text-transform:uppercase;margin:0}\n[data-bz-node^=\"lv-desc\"] p{font-size:.8125rem;line-height:1.75;color:#4a4945;margin:0}\n"
+  "css": ".bz-section[data-bz-node=\"lv\"]{padding-block:clamp(56px,6vw,88px)}\n[data-bz-node=\"lv\"] .bz-block{padding-block:0}\n[data-bz-node^=\"lv-cards\"]{margin-top:var(--space-5);row-gap:var(--space-4)}\n[data-bz-node^=\"lv-cards\"]>.bz-col{background:#fff;padding:clamp(22px,2.2vw,28px);display:flex;flex-direction:column;gap:var(--space-3)}\n[data-bz-node^=\"lv-name\"] h3{font:700 var(--type-body)/1.3 var(--font-heading);text-transform:uppercase;margin:0}\n[data-bz-node^=\"lv-desc\"] p{font-size:var(--type-body);line-height:1.75;color:#4a4945;margin:0}\n"
 }
