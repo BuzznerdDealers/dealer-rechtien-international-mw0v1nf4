@@ -217,7 +217,7 @@
                           },
                           "styles": {
                             "base": {
-                              "fontSize": 12,
+                              "fontSize": 13,
                               "fontWeight": "500",
                               "textTransform": "uppercase"
                             }
