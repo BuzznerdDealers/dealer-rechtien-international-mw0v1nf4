@@ -11,21 +11,16 @@
   --ink:#151515; --ink-dark:#0c0c0c;
   --muted:#5f5e5a; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
   --night:#2b2a27;
-  --text-h1:clamp(1.75rem,3.05vw,2.875rem);
-  --text-h2:clamp(1.5rem,2.45vw,2.25rem);
-  --text-h3:1.375rem;
-  --text-body:1rem; --text-small:.875rem; --text-eyebrow:.6875rem;
   --weight-heading:800; --leading-heading:1.1;
   --container:1266px;
   --radius-nav:4px; --radius-input:2px; --radius-card:0; --radius-chip:4px;
 }
 body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-font-smoothing:antialiased}
 /* ---- Type ---------------------------------------------------------------- */
-.bz-block h1,.bz-block h2,.bz-block h3{text-transform:uppercase;letter-spacing:0;font-weight:700}
-.bz-block h1{font-size:var(--text-h1);line-height:1.04}
-.bz-block h2{font-size:clamp(1.375rem,2vw,1.8125rem);line-height:1.08;margin-bottom:var(--space-5)}
-.bz-block p{font-size:.9375rem;line-height:1.75}
-.bz-block .bz-eyebrow,.bz-eyebrow{font:700 var(--text-eyebrow)/1.4 var(--font-body);letter-spacing:.22em;color:var(--muted);margin-bottom:var(--space-2)}
+/* Type sizes, weights, case and tracking: the site-wide type scale in site/custom-code.json
+   (sizes from site/tokens.json). Rules here set colour and spacing only. */
+.bz-block h2{margin-bottom:var(--space-5)}
+.bz-block .bz-eyebrow,.bz-eyebrow{color:var(--muted);margin-bottom:var(--space-2)}
 .bz-block--heading{padding-block:0 var(--space-2)}
 /* Buttons: styled globally (site/custom-code.json). Rules here only position them. */
 .bz-btns{margin-block:var(--space-5) 0}
@@ -37,39 +32,39 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="hero"]>.bz-container{max-width:none;padding-inline:0}
 [data-bz-node="hero-row"]{position:relative;z-index:2;max-width:920px;margin-inline:auto;padding-inline:var(--space-4);width:100%;box-sizing:border-box}
 [data-bz-node="hero"] .bz-block{padding-block:0}
-[data-bz-node="hero-crumbs"] p{font:700 .625rem/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:#fff;margin:0 0 var(--space-3)}
+[data-bz-node="hero-crumbs"] p{font:700 var(--type-eyebrow)/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:#fff;margin:0 0 var(--space-3)}
 [data-bz-node="hero-crumbs"] a{color:#fff;border-bottom:1px solid transparent}
 [data-bz-node="hero-crumbs"] a:hover{border-bottom-color:currentColor}
 [data-bz-node="hero-h"] h1{color:#fff;margin:0 auto var(--space-4);max-width:16em;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-[data-bz-node="hero-lede"] p{color:#fff;max-width:36rem;margin:0 auto;font-size:.9375rem;line-height:1.7;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+[data-bz-node="hero-lede"] p{color:#fff;max-width:36rem;margin:0 auto;font-size:var(--type-body);line-height:1.7;text-shadow:0 1px 14px rgba(0,0,0,.4)}
 [data-bz-node="hero-cta"] .bz-btns{justify-content:center;margin-top:var(--space-5)}
 /* ---- Intro + stat boxes ------------------------------------------------------- */
 .bz-section[data-bz-node="intro"]{padding-block:clamp(48px,5vw,72px)}
 [data-bz-node="intro"] .bz-block{padding-block:0}
 [data-bz-node="intro-col"]{max-width:880px}
-[data-bz-node^="intro-t"] p{font-size:.9375rem;line-height:1.85;margin:0 0 var(--space-4)}
+[data-bz-node^="intro-t"] p{font-size:var(--type-body);line-height:1.85;margin:0 0 var(--space-4)}
 [data-bz-node="stats-row"]{margin-top:var(--space-5)}
 [data-bz-node="stats"] .bz-grid{gap:12px}
 [data-bz-node="stats"] .bz-feature{background:#242322;color:#fff;border:0;border-radius:0;padding:24px 26px}
-[data-bz-node="stats"] .bz-feature__t{font:800 clamp(2rem,3.4vw,2.75rem)/1 var(--font-heading);color:#fff;margin:0 0 10px}
-[data-bz-node="stats"] .bz-feature__d{font:700 .625rem/1.5 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);margin:0}
+[data-bz-node="stats"] .bz-feature__t{font:800 var(--type-h1)/1 var(--font-heading);color:#fff;margin:0 0 10px}
+[data-bz-node="stats"] .bz-feature__d{font:700 var(--type-eyebrow)/1.5 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);margin:0}
 /* ---- Warranty (dark) ----------------------------------------------------------------- */
 .bz-section[data-bz-node="warranty"]{background:#242322;color:#fff;padding-block:clamp(56px,6vw,88px)}
 [data-bz-node="warranty"] .bz-block{padding-block:0}
 [data-bz-node="warranty"] .bz-eyebrow{color:rgba(255,255,255,.7)}
 [data-bz-node="warranty-h"] h2{color:#fff}
-[data-bz-node="warranty-t"] p{color:rgba(255,255,255,.86);font-size:.9375rem;line-height:1.8}
+[data-bz-node="warranty-t"] p{color:rgba(255,255,255,.86);font-size:var(--type-body);line-height:1.8}
 [data-bz-node="warranty-list"] .bz-grid{gap:12px}
 [data-bz-node="warranty-list"] .bz-feature{background:transparent;border:1px solid rgba(255,255,255,.16);border-radius:0;padding:22px 24px}
-[data-bz-node="warranty-list"] .bz-feature__t{font:700 .8125rem/1.3 var(--font-heading);text-transform:uppercase;color:#fff;margin:0 0 8px}
-[data-bz-node="warranty-list"] .bz-feature__d{font-size:.8125rem;line-height:1.7;color:rgba(255,255,255,.82);margin:0}
+[data-bz-node="warranty-list"] .bz-feature__t{font:700 var(--type-body)/1.3 var(--font-heading);text-transform:uppercase;color:#fff;margin:0 0 8px}
+[data-bz-node="warranty-list"] .bz-feature__d{font-size:var(--type-body);line-height:1.7;color:rgba(255,255,255,.82);margin:0}
 /* ---- Split bands: mobile service (light) and parts (dark) ------------------------------- */
 .bz-section[data-bz-node="mobile"],.bz-section[data-bz-node="parts"]{padding-block:clamp(56px,6vw,96px)}
 .bz-section[data-bz-node="parts"]{background:#242322;color:#fff}
 [data-bz-node="mobile"] .bz-block,[data-bz-node="parts"] .bz-block{padding-block:0 var(--space-3)}
 [data-bz-node="mobile-img"] img,[data-bz-node="parts-img"] img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:0;display:block}
 [data-bz-node="mobile-img"],[data-bz-node="parts-img"]{padding:0}
-[data-bz-node^="mobile-t"] p,[data-bz-node="parts-t"] p{font-size:.9375rem;line-height:1.8;margin:0}
+[data-bz-node^="mobile-t"] p,[data-bz-node="parts-t"] p{font-size:var(--type-body);line-height:1.8;margin:0}
 [data-bz-node="parts"] .bz-eyebrow{color:rgba(255,255,255,.7)}
 [data-bz-node="parts-h"] h2{color:#fff}
 [data-bz-node="parts-t"] p{color:rgba(255,255,255,.86)}
@@ -80,16 +75,16 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="fleet-row"]{margin-top:var(--space-5)}
 [data-bz-node="fleet-list"] .bz-grid{gap:12px}
 [data-bz-node="fleet-list"] .bz-feature{background:#fff;border:0;border-radius:0;padding:24px 26px}
-[data-bz-node="fleet-list"] .bz-feature__t{font:700 .875rem/1.3 var(--font-heading);text-transform:uppercase;margin:0 0 8px}
-[data-bz-node="fleet-list"] .bz-feature__d{font-size:.8125rem;line-height:1.75;color:#4a4945;margin:0}
+[data-bz-node="fleet-list"] .bz-feature__t{font:700 var(--type-body)/1.3 var(--font-heading);text-transform:uppercase;margin:0 0 8px}
+[data-bz-node="fleet-list"] .bz-feature__d{font-size:var(--type-body);line-height:1.75;color:#4a4945;margin:0}
 /* ---- Resources (brochure, credit, appointment) --------------------------------------------- */
 .bz-section[data-bz-node="res"]{padding-block:clamp(56px,6vw,88px)}
 [data-bz-node="res-grid"]{background:transparent;padding-block:0}
 [data-bz-node="res-grid"] .bz-lede{max-width:40rem;margin-bottom:var(--space-5)}
 [data-bz-node="res-grid"] .bz-grid{gap:16px}
 [data-bz-node="res-grid"] .bz-service{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);border-radius:0;padding:26px 24px;display:flex;flex-direction:column;gap:12px}
-[data-bz-node="res-grid"] .bz-service__t{font:700 1rem/1.25 var(--font-heading);text-transform:uppercase;margin:0}
-[data-bz-node="res-grid"] .bz-service__d{font-size:.8125rem;line-height:1.75;color:#4a4945;margin:0 0 auto}
+[data-bz-node="res-grid"] .bz-service__t{font:700 var(--type-body)/1.25 var(--font-heading);text-transform:uppercase;margin:0}
+[data-bz-node="res-grid"] .bz-service__d{font-size:var(--type-body);line-height:1.75;color:#4a4945;margin:0 0 auto}
 [data-bz-node="res-grid"] .bz-btns{margin:var(--space-3) 0 0}
 /* ---- Brands ------------------------------------------------------------------------------------ */
 .bz-section[data-bz-node="brands"]{padding-block:clamp(56px,6vw,88px);background:var(--paper)}
@@ -97,7 +92,7 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="brands-logos"] .bz-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:var(--space-5)}
 [data-bz-node="brands-logos"] .bz-logo{background:#fff;border:1px solid var(--line);min-height:96px;display:grid;place-items:center;padding:14px 12px;text-align:center}
 [data-bz-node="brands-logos"] .bz-logo img{max-height:56px;width:auto;max-width:100%;object-fit:contain}
-[data-bz-node="brands-logos"] .bz-logo__t{font:800 .8125rem/1.25 var(--font-heading);letter-spacing:.02em;text-transform:uppercase;color:#4a4945}
+[data-bz-node="brands-logos"] .bz-logo__t{font:800 var(--type-small)/1.25 var(--font-heading);letter-spacing:.02em;text-transform:uppercase;color:#4a4945}
 /* ---- FAQ ------------------------------------------------------------------------------------------ */
 .bz-section[data-bz-node="faq"]{padding-block:clamp(56px,6vw,96px)}
 [data-bz-node="faq"] .bz-container{max-width:920px}
@@ -105,11 +100,11 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="faq-list"]{margin-top:var(--space-5)}
 [data-bz-node="faq"] .bz-faqs{gap:0;border-top:1px solid var(--line)}
 [data-bz-node="faq"] .bz-faq{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0}
-[data-bz-node="faq"] .bz-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 .75rem/1.4 var(--font-heading);text-transform:uppercase;letter-spacing:.02em;cursor:pointer}
+[data-bz-node="faq"] .bz-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 var(--type-small)/1.4 var(--font-heading);text-transform:uppercase;letter-spacing:.02em;cursor:pointer}
 [data-bz-node="faq"] .bz-faq summary::-webkit-details-marker{display:none}
 [data-bz-node="faq"] .bz-faq summary::after{content:"+";font:400 1.25rem/1 var(--font-body);flex:none}
 [data-bz-node="faq"] .bz-faq[open] summary::after{content:"\00d7"}
-[data-bz-node="faq"] .bz-faq__a{font-size:.8125rem;line-height:1.8;color:#4a4945;margin:0;padding:0 40px 24px 0;max-width:46rem}
+[data-bz-node="faq"] .bz-faq__a{font-size:var(--type-body);line-height:1.8;color:#4a4945;margin:0;padding:0 40px 24px 0;max-width:46rem}
 /* ---- Closing call to action ------------------------------------------------------------------------- */
 .bz-section[data-bz-node="cta"]{background:#242322;color:#fff;padding-block:clamp(56px,6vw,88px)}
 [data-bz-node="cta"] .bz-container{max-width:1000px}
@@ -120,14 +115,14 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="cta-btn"] .bz-btns{justify-content:center;margin-top:var(--space-5)}
 /* ---- Tablet & mobile ------------------------------------------------------------------------------------ */
 @media (max-width:1100px){[data-bz-node="brands-logos"] .bz-logos{grid-template-columns:repeat(3,minmax(0,1fr))}[data-bz-node="fleet-list"] .bz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.bz-section[data-bz-node="hero"]{min-height:520px;padding:96px 0 56px}[data-bz-node="stats"] .bz-grid,[data-bz-node="warranty-list"] .bz-grid,[data-bz-node="fleet-list"] .bz-grid,[data-bz-node="res-grid"] .bz-grid{grid-template-columns:1fr}[data-bz-node="brands-logos"] .bz-logos{grid-template-columns:repeat(2,minmax(0,1fr))}[data-bz-node="faq"] .bz-faq summary{font-size:.6875rem}}
+@media (max-width:640px){.bz-section[data-bz-node="hero"]{min-height:520px;padding:96px 0 56px}[data-bz-node="stats"] .bz-grid,[data-bz-node="warranty-list"] .bz-grid,[data-bz-node="fleet-list"] .bz-grid,[data-bz-node="res-grid"] .bz-grid{grid-template-columns:1fr}[data-bz-node="brands-logos"] .bz-logos{grid-template-columns:repeat(2,minmax(0,1fr))}[data-bz-node="faq"] .bz-faq summary{font-size:var(--type-eyebrow)}}
 /* serviceGrid draws for a dark band by default; this one sits on white. */
 [data-bz-node="res-grid"] h2,[data-bz-node="res-grid"] .bz-service__t{color:var(--ink)}
 [data-bz-node="res-grid"] .bz-lede{color:#4a4945}
 /* ---- Service appointment form -------------------------------------------------------------------- */
 .bz-section[data-bz-node="appt"]{padding-block:clamp(56px,6vw,96px)}
 [data-bz-node="appt"] .bz-block{padding-block:0 var(--space-3)}
-[data-bz-node^="appt-t"] p{font-size:.9375rem;line-height:1.75;max-width:30rem}
+[data-bz-node^="appt-t"] p{font-size:var(--type-body);line-height:1.75;max-width:30rem}
 [data-bz-node="appt-form-col"]{background:#fff;padding:clamp(24px,3vw,40px)}
 [data-bz-node="appt-form"] .bz-form{max-width:none;border:0;padding:0;background:transparent}
 [data-bz-node="appt-form"] [aria-labelledby="sa-service-l"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px}
@@ -138,8 +133,8 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="voices-list"] .bz-grid{gap:20px}
 [data-bz-node="voices-list"] .bz-quote{background:#fff;border:1px solid var(--line);border-radius:0;box-shadow:none;margin:0;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:248px;transition:box-shadow .2s ease,transform .2s ease}
 [data-bz-node="voices-list"] .bz-quote:hover{box-shadow:0 10px 28px rgba(0,0,0,.08);transform:translateY(-2px)}
-[data-bz-node="voices-list"] blockquote{margin:0;font:400 .9375rem/1.55 var(--font-body);color:var(--ink)}
-[data-bz-node="voices-list"] .bz-quote__n{font:700 .8125rem/1.3 var(--font-body);color:var(--ink)}
+[data-bz-node="voices-list"] blockquote{margin:0;font:400 var(--type-body)/1.55 var(--font-body);color:var(--ink)}
+[data-bz-node="voices-list"] .bz-quote__n{font:700 var(--type-small)/1.3 var(--font-body);color:var(--ink)}
 /* Many reviews of very different lengths: cards flow down three columns (two on tablet, one on
    phones) so a long review does not stretch the row around it. */
 [data-bz-node="voices-list"] .bz-grid{display:block;column-count:3;column-gap:20px}
@@ -147,7 +142,7 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 /* The block draws five stars when a review carries no rating, so stars show only on the reviews
    that have one (they also carry a month and year); older reviews without a rating stay plain. */
 [data-bz-node="voices-list"] .bz-stars{display:none}
-[data-bz-node="voices-list"] .bz-quote:has(.bz-quote__r) .bz-stars{display:block;margin:0;color:var(--accent-dark,#ff7144);letter-spacing:.12em;font-size:.875rem}
-[data-bz-node="voices-list"] .bz-quote__r{font:400 .8125rem/1.3 var(--font-body);color:#5f5e5a}
+[data-bz-node="voices-list"] .bz-quote:has(.bz-quote__r) .bz-stars{display:block;margin:0;color:var(--accent-dark,#ff7144);letter-spacing:.12em;font-size:var(--type-body)}
+[data-bz-node="voices-list"] .bz-quote__r{font:400 var(--type-small)/1.3 var(--font-body);color:#5f5e5a}
 @media (max-width:1000px){[data-bz-node="voices-list"] .bz-grid{column-count:2}}
 @media (max-width:640px){[data-bz-node="voices-list"] .bz-grid{column-count:1}}
