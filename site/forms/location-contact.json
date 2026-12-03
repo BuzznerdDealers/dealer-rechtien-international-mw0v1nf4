@@ -487,6 +487,256 @@
       "email": "jallen@carolinainternational.com"
     },
     {
+      "id": "lc-sales-new-columbia",
+      "name": "Sales · New · Columbia",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Columbia"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Bill Faircloth",
+      "email": "bfaircloth@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-used-columbia",
+      "name": "Sales · Used · Columbia",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Columbia"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Ricky Lee",
+      "email": "rlee@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-new-charleston",
+      "name": "Sales · New · Charleston",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Charleston"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Charlie Howle",
+      "email": "chowle@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-used-charleston",
+      "name": "Sales · Used · Charleston",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Charleston"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Charlie Howle",
+      "email": "chowle@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-new-conway",
+      "name": "Sales · New · Conway",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Conway"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Joe Allen",
+      "email": "jallen@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-used-conway",
+      "name": "Sales · Used · Conway",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Conway"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Joe Allen",
+      "email": "jallen@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-new-greenville",
+      "name": "Sales · New · Greenville",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greenville"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Steven Myers",
+      "email": "smyers@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-used-greenville",
+      "name": "Sales · Used · Greenville",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greenville"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Steven Myers",
+      "email": "smyers@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-new-greer",
+      "name": "Sales · New · Greer",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greer"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Charlie Champion",
+      "email": "cchampion@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-used-greer",
+      "name": "Sales · Used · Greer",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greer"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Charlie Champion",
+      "email": "cchampion@carolinainternational.com"
+    },
+    {
       "id": "lc-service",
       "name": "Service enquiries",
       "logic": "AND",
@@ -516,6 +766,15 @@
       "targetType": "role",
       "roleId": "parts-manager",
       "scopeMode": "dynamic"
+    },
+    {
+      "id": "lc-fallback",
+      "name": "Fallback — anything unmatched",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "email",
+      "contactName": "Rechtien Sales",
+      "email": "sales@rechtien.com"
     }
   ],
   "updatedAt": "2026-11-20T16:44:33.362Z",
