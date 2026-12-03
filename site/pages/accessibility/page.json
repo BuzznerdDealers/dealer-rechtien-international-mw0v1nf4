@@ -131,7 +131,7 @@
                       },
                       {
                         "label": "Images and media",
-                        "desc": "Meaningful images have text alternatives, motion is reduced for visitors who ask for it, and the moving video on our home page has a pause button."
+                        "desc": "Meaningful images have text alternatives, motion is reduced for visitors who ask for it, and the home page background video is skipped for them."
                       },
                       {
                         "label": "Forms",
