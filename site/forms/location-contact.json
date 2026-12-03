@@ -737,21 +737,6 @@
       "email": "cchampion@carolinainternational.com"
     },
     {
-      "id": "lc-service",
-      "name": "Service enquiries",
-      "logic": "AND",
-      "rules": [
-        {
-          "fieldId": "lc-topic",
-          "operator": "is",
-          "value": "service"
-        }
-      ],
-      "targetType": "role",
-      "roleId": "service-advisor",
-      "scopeMode": "dynamic"
-    },
-    {
       "id": "lc-parts",
       "name": "Parts enquiries",
       "logic": "AND",
