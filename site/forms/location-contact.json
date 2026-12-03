@@ -188,18 +188,18 @@
   "notifications": [
     {
       "id": "lc-sales",
-      "name": "Sales enquiries",
+      "name": "Sales · New · Miami",
       "logic": "AND",
       "rules": [
-        {
-          "fieldId": "lc-inventory",
-          "operator": "is",
-          "value": "New Inventory"
-        },
         {
           "fieldId": "lc-topic",
           "operator": "is",
           "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
         },
         {
           "fieldId": "lc-location",
@@ -208,11 +208,283 @@
         }
       ],
       "targetType": "email",
-      "roleId": "salesperson",
-      "scopeMode": "dynamic",
-      "administratorId": "10",
-      "contactName": "sharma",
-      "email": "sharma@buzznerd.com"
+      "contactName": "Raul Arellano",
+      "email": "rarellano@rechtien.com"
+    },
+    {
+      "id": "lc-sales-used-miami",
+      "name": "Sales · Used · Miami",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Miami"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Abel Diaz",
+      "email": "adiaz@rechtien.com"
+    },
+    {
+      "id": "lc-sales-new-ftl",
+      "name": "Sales · New · Ft. Lauderdale",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Lauderdale"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Jose Sanchez",
+      "email": "josanchez@rechtien.com"
+    },
+    {
+      "id": "lc-sales-used-ftl",
+      "name": "Sales · Used · Ft. Lauderdale",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Lauderdale"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Jose Sanchez",
+      "email": "josanchez@rechtien.com"
+    },
+    {
+      "id": "lc-sales-new-riviera",
+      "name": "Sales · New · Riviera Beach",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Riviera Beach"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Carlos Correa",
+      "email": "ccorrea@rechtien.com"
+    },
+    {
+      "id": "lc-sales-used-riviera",
+      "name": "Sales · Used · Riviera Beach",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Riviera Beach"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Hiram Gordillo",
+      "email": "hgordillo@rechtien.com"
+    },
+    {
+      "id": "lc-sales-new-ftpierce",
+      "name": "Sales · New · Ft. Pierce",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Pierce"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Hiram Gordillo",
+      "email": "hgordillo@rechtien.com"
+    },
+    {
+      "id": "lc-sales-used-ftpierce",
+      "name": "Sales · Used · Ft. Pierce",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Pierce"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Hiram Gordillo",
+      "email": "hgordillo@rechtien.com"
+    },
+    {
+      "id": "lc-sales-new-ftmyers",
+      "name": "Sales · New · Ft. Myers",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Myers"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Laddie Williams",
+      "email": "lwilliams@rechtien.com"
+    },
+    {
+      "id": "lc-sales-used-ftmyers",
+      "name": "Sales · Used · Ft. Myers",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Myers"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Laddie Williams",
+      "email": "lwilliams@rechtien.com"
+    },
+    {
+      "id": "lc-sales-new-florence",
+      "name": "Sales · New · Florence",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "New Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Florence"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Joe Allen",
+      "email": "jallen@carolinainternational.com"
+    },
+    {
+      "id": "lc-sales-used-florence",
+      "name": "Sales · Used · Florence",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-topic",
+          "operator": "is",
+          "value": "sales"
+        },
+        {
+          "fieldId": "lc-inventory",
+          "operator": "is",
+          "value": "Used Inventory"
+        },
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Florence"
+        }
+      ],
+      "targetType": "email",
+      "contactName": "Joe Allen",
+      "email": "jallen@carolinainternational.com"
     },
     {
       "id": "lc-service",
