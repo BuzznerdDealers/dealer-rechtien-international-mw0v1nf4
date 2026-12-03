@@ -747,10 +747,9 @@
           "value": "service"
         }
       ],
-      "targetType": "email",
+      "targetType": "role",
       "roleId": "service-advisor",
-      "scopeMode": "dynamic",
-      "email": "vik@buzznerd.com"
+      "scopeMode": "dynamic"
     },
     {
       "id": "lc-parts",
