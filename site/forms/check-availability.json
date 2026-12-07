@@ -13,7 +13,7 @@
   "submitLabel": "Check availability",
   "successMessage": "Thanks — we will confirm availability shortly.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this enquiry by phone, text or email."
   },
@@ -80,5 +80,5 @@
       "email": "av@buzznerd.com, ash@buzznerd.com"
     }
   ],
-  "updatedAt": "2026-12-07T14:28:20.918Z"
+  "updatedAt": "2026-12-07T14:29:55.849Z"
 }
