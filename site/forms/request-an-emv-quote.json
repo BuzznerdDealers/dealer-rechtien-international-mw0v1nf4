@@ -1,7 +1,7 @@
 {
   "id": "request-an-emv-quote",
   "name": "Request an eMV quote",
-  "status": "draft",
+  "status": "live",
   "submitLabel": "Submit",
   "successMessage": "Thanks — we will be in touch shortly.",
   "consent": {
@@ -92,7 +92,40 @@
       "required": false
     }
   ],
-  "notifications": [],
+  "notifications": [
+    {
+      "id": "n-mxf443ztb",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "f-mxf423qxa",
+          "operator": "is",
+          "value": "South Florida"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "rviegas@rechtien.com,SNunez@rechtien.com"
+    },
+    {
+      "id": "n-mxf45he6c",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "f-mxf423qxa",
+          "operator": "is",
+          "value": "South Carolina"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com"
+    }
+  ],
   "confirmations": [],
-  "updatedAt": "2026-12-08T19:48:27.360Z"
+  "updatedAt": "2026-12-08T19:50:20.712Z"
 }
