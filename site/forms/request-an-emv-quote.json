@@ -1,0 +1,98 @@
+{
+  "id": "request-an-emv-quote",
+  "name": "Request an eMV quote",
+  "status": "draft",
+  "submitLabel": "Submit",
+  "successMessage": "Thanks — we will be in touch shortly.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry."
+  },
+  "fields": [
+    {
+      "id": "f-mxf3x3rd1",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "f-mxf3x7wz2",
+      "type": "single_line",
+      "label": "Company ",
+      "required": false
+    },
+    {
+      "id": "f-mxf3xxhc3",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "f-mxf3xyli4",
+      "type": "phone",
+      "label": "Phone",
+      "required": true
+    },
+    {
+      "id": "f-mxf423qxa",
+      "type": "dropdown",
+      "label": "Which region?",
+      "required": false,
+      "options": [
+        {
+          "label": "South Florida"
+        },
+        {
+          "label": "South Carolina"
+        }
+      ]
+    },
+    {
+      "id": "f-mxf3yeju5",
+      "type": "single_line",
+      "label": "How many units?",
+      "required": false
+    },
+    {
+      "id": "f-mxf3yvo07",
+      "type": "radio",
+      "label": "Do you have a trade-in?",
+      "required": false,
+      "options": [
+        {
+          "label": "Yes"
+        },
+        {
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "f-mxf4168o8",
+      "type": "paragraph",
+      "label": "Tell us about the trade-in",
+      "required": false,
+      "logic": {
+        "action": "show",
+        "logic": "AND",
+        "rules": [
+          {
+            "fieldId": "f-mxf3yvo07",
+            "operator": "is",
+            "value": "Yes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-mxf41w5c9",
+      "type": "paragraph",
+      "label": "Anything else?",
+      "required": false
+    }
+  ],
+  "notifications": [],
+  "confirmations": [],
+  "updatedAt": "2026-12-08T19:48:27.360Z"
+}
