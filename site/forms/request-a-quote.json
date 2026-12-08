@@ -44,47 +44,6 @@
       "required": true
     },
     {
-      "id": "f-mxf733c2w",
-      "type": "dropdown",
-      "label": "Dropdown",
-      "required": false,
-      "options": [
-        {
-          "label": "Miami"
-        },
-        {
-          "label": "Ft. Lauderdale "
-        },
-        {
-          "label": "Riviera Beach"
-        },
-        {
-          "label": " Ft. Pierce "
-        },
-        {
-          "label": "Ft. Myers"
-        },
-        {
-          "label": "Charleston "
-        },
-        {
-          "label": "Columbia "
-        },
-        {
-          "label": "Conway"
-        },
-        {
-          "label": " Florence"
-        },
-        {
-          "label": " Greenville "
-        },
-        {
-          "label": "Greer"
-        }
-      ]
-    },
-    {
       "id": "rq-qty",
       "type": "number",
       "label": "How many units?",
@@ -135,12 +94,80 @@
       "id": "n-mxexa6mp2",
       "name": "Default",
       "logic": "AND",
-      "rules": [],
+      "rules": [
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "miami"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "ft-lauderdale"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "riviera-beach"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "ft-pierce"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "ft-myers"
+        }
+      ],
       "targetType": "email",
       "roleId": "",
       "scopeMode": "dynamic",
-      "email": "sales@rechtien.com"
+      "email": "rviegas@rechtien.com,SNunez@rechtien.com"
+    },
+    {
+      "id": "n-mxf7u3z4y",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "columbia"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "greenville"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "charleston"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "florence"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "greer"
+        },
+        {
+          "fieldId": "spec:location",
+          "operator": "is",
+          "value": "conway"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "",
+      "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T21:28:39.691Z"
+  "updatedAt": "2026-12-08T21:34:34.517Z"
 }
