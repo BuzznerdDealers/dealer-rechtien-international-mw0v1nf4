@@ -266,9 +266,10 @@
       "name": "Service advisors (routing to be finalised)",
       "logic": "AND",
       "rules": [],
-      "targetType": "role",
+      "targetType": "email",
       "roleId": "service-advisor",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "email": "sales@rechtien.com"
     }
   ],
   "confirmations": [
@@ -294,5 +295,6 @@
       "rules": [],
       "message": "Thanks — your appointment request is in. A service advisor will contact you to confirm the date and time."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-08T16:39:44.550Z"
 }
