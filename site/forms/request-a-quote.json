@@ -44,6 +44,20 @@
       "required": true
     },
     {
+      "id": "f-mxf31vz44",
+      "type": "dropdown",
+      "label": "Dropdown",
+      "required": false,
+      "options": [
+        {
+          "label": "Option one"
+        },
+        {
+          "label": "Option two"
+        }
+      ]
+    },
+    {
       "id": "rq-qty",
       "type": "number",
       "label": "How many units?",
@@ -101,5 +115,5 @@
       "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T16:37:46.181Z"
+  "updatedAt": "2026-12-08T19:20:48.888Z"
 }
