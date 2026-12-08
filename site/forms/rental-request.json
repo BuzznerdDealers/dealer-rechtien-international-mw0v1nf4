@@ -60,6 +60,20 @@
       "width": "half"
     },
     {
+      "id": "f-mxf2v0v72",
+      "type": "dropdown",
+      "label": "Which region? ",
+      "required": true,
+      "options": [
+        {
+          "label": " South Florida"
+        },
+        {
+          "label": "South Carolina"
+        }
+      ]
+    },
+    {
       "id": "rr-handover",
       "type": "radio",
       "label": "Pickup or delivery?",
@@ -112,5 +126,5 @@
       "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T16:37:08.308Z"
+  "updatedAt": "2026-12-08T19:15:14.051Z"
 }
