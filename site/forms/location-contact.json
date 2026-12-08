@@ -742,26 +742,172 @@
       "logic": "AND",
       "rules": [
         {
-          "fieldId": "lc-topic",
+          "fieldId": "lc-location",
           "operator": "is",
-          "value": "parts"
+          "value": "Charleston"
         }
       ],
-      "targetType": "role",
+      "targetType": "email",
       "roleId": "parts-manager",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "contactName": "Benson, Barry",
+      "email": "abennett@carolinainternational.com"
     },
     {
-      "id": "lc-fallback",
-      "name": "Fallback — anything unmatched",
+      "id": "n-mxf4eythd",
+      "name": "Parts enquiries",
       "logic": "AND",
-      "rules": [],
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Columbia"
+        }
+      ],
       "targetType": "email",
-      "contactName": "Rechtien Sales",
-      "email": "sales@rechtien.com"
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "mpelletterie@carolinainternational.com",
+      "contactName": "Pelletterie, Michael"
+    },
+    {
+      "id": "n-mxf4ghofe",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Florence"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "JPATE@CAROLINAINTERNATIONAL.COM",
+      "contactName": "Pate, Jason"
+    },
+    {
+      "id": "n-mxf4k9egf",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Myers"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Carwile, Richard",
+      "email": "rcarwile@rechtien.com"
+    },
+    {
+      "id": "n-mxf4lz95g",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Lauderdale"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Bryant, Joe",
+      "email": "jbryant@rechtien.com"
+    },
+    {
+      "id": "n-mxf4nfz0h",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Pierce"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Tucker, Kirby",
+      "email": "ktucker@rechtien.com"
+    },
+    {
+      "id": "n-mxf4o4vbi",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greenville"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Maddox, Greg",
+      "email": "GMADDOX@CAROLINAINTERNATIONAL.COM"
+    },
+    {
+      "id": "n-mxf4p09gj",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greer"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Keener, John",
+      "email": "JKEENER@CAROLINAINTERNATIONAL.COM"
+    },
+    {
+      "id": "n-mxf4q6pxk",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Miami"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Almeida, Andy",
+      "email": "aalmeida@rechtien.com"
+    },
+    {
+      "id": "n-mxf4r37rl",
+      "name": "Parts enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Riviera Beach"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Abreu, Juan",
+      "email": "jabreu@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-03T15:18:43.481Z",
+  "updatedAt": "2026-12-08T20:07:58.809Z",
   "confirmations": [
     {
       "id": "c-mwp6oio51",
