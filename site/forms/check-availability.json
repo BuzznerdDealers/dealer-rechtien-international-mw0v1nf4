@@ -76,9 +76,9 @@
       "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "contactName": "av",
-      "email": "av@buzznerd.com,ash@buzznerd.com"
+      "contactName": "",
+      "email": "rviegas@rechtien.com,SNunez@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T21:23:00.726Z"
+  "updatedAt": "2026-12-08T21:36:16.412Z"
 }
