@@ -136,8 +136,9 @@
       "targetType": "email",
       "roleId": "finance-manager",
       "scopeMode": "dynamic",
-      "email": "sales@rechtien.com"
+      "email": "apolo@rechtien.com",
+      "contactName": "Alex Polo"
     }
   ],
-  "updatedAt": "2026-12-08T16:36:19.768Z"
+  "updatedAt": "2026-12-08T18:57:14.424Z"
 }
