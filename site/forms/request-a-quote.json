@@ -87,6 +87,20 @@
       "type": "paragraph",
       "label": "Anything else?",
       "required": false
+    },
+    {
+      "id": "f-mxf733c2w",
+      "type": "dropdown",
+      "label": "Dropdown",
+      "required": false,
+      "options": [
+        {
+          "label": "Option one"
+        },
+        {
+          "label": "Option two"
+        }
+      ]
     }
   ],
   "notifications": [
@@ -101,5 +115,5 @@
       "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:41:19.627Z"
+  "updatedAt": "2026-12-08T21:12:07.119Z"
 }
