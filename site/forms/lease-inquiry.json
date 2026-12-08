@@ -117,10 +117,36 @@
       "id": "li-default",
       "name": "Default",
       "logic": "AND",
-      "rules": [],
-      "targetType": "role",
+      "rules": [
+        {
+          "fieldId": "li-region",
+          "operator": "is",
+          "value": "south-carolina"
+        }
+      ],
+      "targetType": "email",
       "roleId": "salesperson",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "email": "jbell@carolinainternational.com",
+      "contactName": "Bell, Jason"
+    },
+    {
+      "id": "n-mxevu2861",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "li-region",
+          "operator": "is",
+          "value": "south-florida"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "adiaz@rechtien.com",
+      "contactName": "Abel Diaz"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-08T15:57:39.493Z"
 }
