@@ -107,15 +107,77 @@
         {
           "fieldId": "ze-location",
           "operator": "is",
-          "value": ""
+          "value": "Miami"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "Ft. Lauderdale"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "Riviera Beach"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "Ft. Pierce"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "Ft. Myers"
         }
       ],
       "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "email": "rviegas@rechtien.com",
+      "email": "rviegas@rechtien.com,SNunez@rechtien.com",
       "contactName": "Viegas, Rodrigo"
+    },
+    {
+      "id": "n-mxf2pc4u1",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "charleston"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "columbia"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "florence"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "greer"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "greenville"
+        },
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": "conway"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "",
+      "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:05:56.462Z"
+  "updatedAt": "2026-12-08T19:11:30.912Z"
 }
