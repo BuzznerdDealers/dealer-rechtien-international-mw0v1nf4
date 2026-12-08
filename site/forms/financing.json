@@ -148,13 +148,35 @@
       "id": "fi-default",
       "name": "Default",
       "logic": "AND",
-      "rules": [],
+      "rules": [
+        {
+          "fieldId": "f-mxf3ko1w5",
+          "operator": "is",
+          "value": "South Florida"
+        }
+      ],
       "targetType": "email",
       "roleId": "finance-manager",
       "scopeMode": "dynamic",
-      "email": "apolo@rechtien.com",
-      "contactName": "Alex Polo"
+      "email": "rviegas@rechtien.com,SNunez@rechtien.com",
+      "contactName": ""
+    },
+    {
+      "id": "n-mxf3nh096",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "f-mxf3ko1w5",
+          "operator": "is",
+          "value": "South Carolina"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com,apolo@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:34:59.086Z"
+  "updatedAt": "2026-12-08T19:37:03.399Z"
 }
