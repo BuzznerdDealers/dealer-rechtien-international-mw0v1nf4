@@ -97,28 +97,13 @@
       "id": "ri-sales",
       "name": "Sales enquiries",
       "logic": "AND",
-      "rules": [
-        {
-          "fieldId": "ri-topic",
-          "operator": "is",
-          "value": "sales"
-        },
-        {
-          "fieldId": "spec:location",
-          "operator": "is",
-          "value": "miami"
-        },
-        {
-          "fieldId": "spec:category",
-          "operator": "is",
-          "value": "Used Inventory"
-        }
-      ],
-      "targetType": "user",
+      "rules": [],
+      "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "administratorId": "10"
+      "administratorId": "10",
+      "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-11-20T16:42:05.562Z"
+  "updatedAt": "2026-12-08T16:38:30.328Z"
 }
