@@ -118,13 +118,36 @@
       "id": "rr-default",
       "name": "Default",
       "logic": "AND",
-      "rules": [],
+      "rules": [
+        {
+          "fieldId": "f-mxf2v0v72",
+          "operator": "is",
+          "value": " South Florida"
+        }
+      ],
       "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "contactName": "",
-      "email": "sales@rechtien.com"
+      "contactName": "Denise D'Orazio ",
+      "email": "dorazio@rechtien.com"
+    },
+    {
+      "id": "n-mxf2z9b93",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "f-mxf2v0v72",
+          "operator": "is",
+          "value": "South Carolina"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Jennifer Schneider",
+      "email": "JSchneider@carolinainternational.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:15:14.051Z"
+  "updatedAt": "2026-12-08T19:17:39.499Z"
 }
