@@ -108,9 +108,9 @@
       "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "contactName": "Abel Diaz",
-      "email": "adiaz@rechtien.com"
+      "contactName": "",
+      "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T15:59:27.425Z"
+  "updatedAt": "2026-12-08T16:37:08.308Z"
 }
