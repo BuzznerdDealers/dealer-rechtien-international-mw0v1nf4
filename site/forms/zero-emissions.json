@@ -89,9 +89,11 @@
       "name": "Default",
       "logic": "AND",
       "rules": [],
-      "targetType": "role",
+      "targetType": "email",
       "roleId": "salesperson",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "email": "sales@rechtien.com"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-08T16:40:07.517Z"
 }
