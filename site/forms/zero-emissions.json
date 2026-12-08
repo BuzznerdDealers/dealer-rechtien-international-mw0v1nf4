@@ -73,6 +73,21 @@
         {
           "value": "conway",
           "label": "Conway"
+        },
+        {
+          "label": "Miami"
+        },
+        {
+          "label": "Ft. Lauderdale"
+        },
+        {
+          "label": "Riviera Beach"
+        },
+        {
+          "label": "Ft. Pierce"
+        },
+        {
+          "label": "Ft. Myers"
         }
       ]
     },
@@ -88,12 +103,19 @@
       "id": "ze-default",
       "name": "Default",
       "logic": "AND",
-      "rules": [],
+      "rules": [
+        {
+          "fieldId": "ze-location",
+          "operator": "is",
+          "value": ""
+        }
+      ],
       "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "email": "sales@rechtien.com"
+      "email": "rviegas@rechtien.com",
+      "contactName": "Viegas, Rodrigo"
     }
   ],
-  "updatedAt": "2026-12-08T16:40:07.517Z"
+  "updatedAt": "2026-12-08T19:05:56.462Z"
 }
