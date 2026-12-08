@@ -905,9 +905,179 @@
       "scopeMode": "dynamic",
       "contactName": "Abreu, Juan",
       "email": "jabreu@rechtien.com"
+    },
+    {
+      "id": "n-mxf4t6t9m",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Charleston"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Chmielowiec, Mike",
+      "email": "mchmielowiec@carolinainternational.com"
+    },
+    {
+      "id": "n-mxf4v33nn",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Columbia"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Seegars, Richard",
+      "email": "rseegars@carolinainternational.com"
+    },
+    {
+      "id": "n-mxf4whzfo",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Conway"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Wandall, William",
+      "email": "wwandall@carolinainternational.com"
+    },
+    {
+      "id": "n-mxf4xsjxp",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Florence"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Sinclair, Steve",
+      "email": "SSINCLAIR@CAROLINAINTERNATIONAL.COM"
+    },
+    {
+      "id": "n-mxf4yp2rq",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Lauderdale"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Avendano, Johnatan",
+      "email": "javendano@rechtien.com"
+    },
+    {
+      "id": "n-mxf4zmgmr",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Ft. Pierce"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Endres, Jason",
+      "email": "jendres@rechtien.com"
+    },
+    {
+      "id": "n-mxf50jrvs",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greenville"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Cothran, Jesse",
+      "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM"
+    },
+    {
+      "id": "n-mxf51fz1t",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Greer"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "email": "BMCKABA@CAROLINAINTERNATIONAL.COM",
+      "contactName": "McKaba, Brandon"
+    },
+    {
+      "id": "n-mxf52lpmu",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Miami"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Perez, David",
+      "email": "dperez@rechtien.com"
+    },
+    {
+      "id": "n-mxf53hpuv",
+      "name": "Service enquiries",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "lc-location",
+          "operator": "is",
+          "value": "Riviera Beach"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Nitz, Joe",
+      "email": "jnitz@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T20:07:58.809Z",
+  "updatedAt": "2026-12-08T20:17:45.788Z",
   "confirmations": [
     {
       "id": "c-mwp6oio51",
