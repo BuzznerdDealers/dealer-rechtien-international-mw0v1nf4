@@ -12,7 +12,7 @@
   "submitLabel": "Send me photos",
   "successMessage": "Thanks — we will send the photos to you shortly.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this listing by phone, text or email."
   },
@@ -92,5 +92,5 @@
       "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T16:38:55.296Z"
+  "updatedAt": "2026-12-09T15:57:54.491Z"
 }
