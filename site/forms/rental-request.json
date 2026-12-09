@@ -12,7 +12,7 @@
   "submitLabel": "Request these dates",
   "successMessage": "Thanks — the branch will confirm availability and the rate. Nothing is booked until they do.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this rental by phone, text or email."
   },
@@ -149,5 +149,5 @@
       "email": "JSchneider@carolinainternational.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:17:39.499Z"
+  "updatedAt": "2026-12-09T15:57:17.043Z"
 }
