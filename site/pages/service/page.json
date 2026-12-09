@@ -16,7 +16,7 @@
           "type": "image",
           "props": {
             "image": {
-              "src": "https://vendure.buzznerdrv.com/assets/source/5b/international-lt-service-bay-dealer-251017-0073.tif1024_-1xoxar.png",
+              "src": "https://vendure.buzznerdrv.com/assets/source/3a/international-lt-service-bay-dealer-251017-0073.tif1024_-1xoxar-1.webp",
               "alt": "International truck in for service"
             },
             "width": "full"
@@ -327,7 +327,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/11/mobile-service-2000-x-1500-px.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/7a/mobile-service-2000-x-1500-px-1.webp",
                       "alt": "International truck on the road"
                     },
                     "width": "full"
