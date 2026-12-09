@@ -11,7 +11,7 @@
   "submitLabel": "Submit",
   "successMessage": "Thank you — your request has been received. A member of our team will be in touch about zero-emission trucks.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about zero-emission trucks by phone, text or email."
   },
@@ -179,5 +179,5 @@
       "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:11:30.912Z"
+  "updatedAt": "2026-12-09T15:59:15.258Z"
 }
