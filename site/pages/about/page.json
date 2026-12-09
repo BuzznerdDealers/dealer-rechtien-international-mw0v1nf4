@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6e/about-us-header.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/5e/about-us-header-1.webp",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -154,7 +154,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/98/brands-image-home-page.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/89/brands-image-home-page-1.webp",
                       "alt": "White International commercial truck from our South Florida and South Carolina dealership network",
                       "width": 4500,
                       "height": 1500
@@ -650,8 +650,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/f5/int_zh_day003_service-center_47511-4.jpg1024_-1xoxar.png",
-                      "alt": "Red International commercial truck delivered with the support of our sales, service and parts teams"
+                      "src": "https://vendure.buzznerdrv.com/assets/source/ae/int_zh_day003_service-center_47511-4.jpg1024_-1xoxar-1.webp",
+                      "alt": "Red International commercial truck delivered with the support of our sales, service and parts teams",
+                      "width": 1024,
+                      "height": 683
                     },
                     "width": "full"
                   }
