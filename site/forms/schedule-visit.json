@@ -12,7 +12,7 @@
   "submitLabel": "Request this time",
   "successMessage": "Thanks — the branch will confirm the time with you shortly.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this visit by phone, text or email."
   },
@@ -84,5 +84,5 @@
       "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T16:39:21.765Z"
+  "updatedAt": "2026-12-09T15:58:04.874Z"
 }
