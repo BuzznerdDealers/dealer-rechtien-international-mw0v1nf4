@@ -44,6 +44,20 @@
       "required": true
     },
     {
+      "id": "f-mxg8izenz",
+      "type": "dropdown",
+      "label": "Chose your location ",
+      "required": false,
+      "options": [
+        {
+          "label": "Miami"
+        },
+        {
+          "label": "Ft. Lauderdale"
+        }
+      ]
+    },
+    {
       "id": "rq-qty",
       "type": "number",
       "label": "How many units?",
@@ -169,5 +183,5 @@
       "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T21:34:34.517Z"
+  "updatedAt": "2026-12-09T14:41:12.102Z"
 }
