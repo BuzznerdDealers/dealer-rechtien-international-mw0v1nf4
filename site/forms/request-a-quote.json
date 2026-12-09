@@ -46,7 +46,7 @@
     {
       "id": "f-mxg8izenz",
       "type": "dropdown",
-      "label": "Chose your location ",
+      "label": "Choose your location ",
       "required": false,
       "options": [
         {
@@ -121,5 +121,5 @@
       "email": "vik@buzznerd.com,av@buzznerd.com"
     }
   ],
-  "updatedAt": "2026-12-09T15:07:03.048Z"
+  "updatedAt": "2026-12-09T15:08:27.800Z"
 }
