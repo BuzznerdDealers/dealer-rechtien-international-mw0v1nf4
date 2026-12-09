@@ -12,7 +12,7 @@
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/b6/export-header-1.png",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/33/export-header-1-1.webp",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "background": "#151515"
@@ -170,7 +170,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/0f/fleetrite_parts_01-hires.jpg1024_-1xoxar.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/3e/fleetrite_parts_01-hires.jpg1024_-1xoxar-1.webp",
                       "alt": "Red International commercial truck serviced and supplied by our parts department",
                       "width": 1024,
                       "height": 683
@@ -1284,7 +1284,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/b6/fleetrite_hands_on_03-hires.jpg1024_-1xoxar-1.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/d0/fleetrite_hands_on_03-hires.jpg1024_-1xoxar-1-1.webp",
                       "alt": "White International truck ready for parts and service",
                       "width": 1024,
                       "height": 683
@@ -1328,7 +1328,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/45/fleetrite_hands-on_02-hires.jpg1024_-1xoxar.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/6c/fleetrite_hands-on_02-hires.jpg1024_-1xoxar-1.webp",
                       "alt": "International truck on a delivery route"
                     },
                     "width": "full"
@@ -1541,7 +1541,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "https://vendure.buzznerdrv.com/assets/source/9f/result-27.png",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/92/result-27-1.webp",
                       "alt": "International truck ready to be fitted with parts ordered online"
                     },
                     "width": "full"
