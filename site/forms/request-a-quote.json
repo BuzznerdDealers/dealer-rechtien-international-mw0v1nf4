@@ -118,8 +118,26 @@
       "targetType": "email",
       "roleId": "",
       "scopeMode": "dynamic",
-      "email": "vik@buzznerd.com,av@buzznerd.com"
+      "email": "vik@buzznerd.com",
+      "contactName": "Vik"
+    },
+    {
+      "id": "n-mxg9p9td1",
+      "name": "Notification 2",
+      "logic": "AND",
+      "rules": [
+        {
+          "fieldId": "f-mxg8izenz",
+          "operator": "is",
+          "value": "Ft. Lauderdale"
+        }
+      ],
+      "targetType": "email",
+      "roleId": "",
+      "scopeMode": "dynamic",
+      "contactName": "Av",
+      "email": "av@buzznerd.com"
     }
   ],
-  "updatedAt": "2026-12-09T15:08:27.800Z"
+  "updatedAt": "2026-12-09T15:13:53.615Z"
 }
