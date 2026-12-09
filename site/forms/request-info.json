@@ -14,7 +14,7 @@
   "submitLabel": "Send request",
   "successMessage": "Thanks — someone from the team will be in touch.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this enquiry by phone, text or email."
   },
@@ -105,5 +105,5 @@
       "email": "sales@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T16:38:30.328Z"
+  "updatedAt": "2026-12-09T15:57:43.275Z"
 }
