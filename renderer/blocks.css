@@ -927,6 +927,36 @@ a.bz-person__n:hover { text-decoration: underline; }
 #bz-consent-root .bz-consent-revisit.bz-pos-bottom-left { left: 20px; }
 #bz-consent-root .bz-consent-revisit.bz-pos-bottom-right { right: 20px; }
 
+/* A video, map or other embed held back by the cookie register, in place of
+   the frame until its category is allowed (client/consent.js). Outside the
+   consent root, so it carries the root's palette itself; the dealer's own
+   colours arrive as the same --bzc-* variables on the element. */
+.bz-embed-blocked {
+  --bzc-primary: var(--accent, #0a3d70);
+  --bzc-btn-text: var(--ink-dark, #ffffff);
+  --bzc-text: var(--ink, #3a3a3a);
+  --bzc-bg: var(--card, #ffffff);
+  box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  width: 100%; padding: 20px; text-align: center;
+  background: var(--bzc-bg); color: var(--bzc-text); border: 1px solid rgba(0, 0, 0, .1); border-radius: var(--radius-card, 10px);
+  font-family: var(--bzc-font, var(--font-body, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif));
+  font-size: var(--bzc-font-size, 14px); line-height: 1.5;
+}
+.bz-embed-blocked--fill { position: absolute; inset: 0; z-index: 1; border: 0; border-radius: 0; }
+.bz-embed-blocked__text { margin: 0; max-width: 46ch; }
+.bz-embed-blocked__actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.bz-embed-blocked__allow {
+  margin: 0; padding: 10px 18px; border: 1px solid var(--bzc-primary); border-radius: 6px; cursor: pointer;
+  background: var(--bzc-primary); color: var(--bzc-btn-text); font: inherit; font-weight: 600; line-height: 1.2;
+}
+.bz-embed-blocked__allow:hover { opacity: .9; }
+.bz-embed-blocked__settings {
+  margin: 0; padding: 10px 6px; border: none; background: transparent; cursor: pointer;
+  color: var(--bzc-primary); font: inherit; text-decoration: underline;
+}
+.bz-embed-blocked__allow:focus-visible,
+.bz-embed-blocked__settings:focus-visible { outline: 2px solid var(--bzc-primary); outline-offset: 2px; }
+
 .bz-consent-toast {
   position: fixed; z-index: 2147483600; left: 50%; bottom: 24px; transform: translate(-50%, 20px);
   max-width: calc(100vw - 32px); padding: 12px 18px; border-radius: 8px;
