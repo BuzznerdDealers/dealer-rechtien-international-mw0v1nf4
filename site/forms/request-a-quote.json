@@ -44,20 +44,6 @@
       "required": true
     },
     {
-      "id": "f-mxg8izenz",
-      "type": "dropdown",
-      "label": "Choose your location ",
-      "required": false,
-      "options": [
-        {
-          "label": "Miami"
-        },
-        {
-          "label": "Ft. Lauderdale"
-        }
-      ]
-    },
-    {
       "id": "rq-qty",
       "type": "number",
       "label": "How many units?",
@@ -139,5 +125,5 @@
       "email": "av@buzznerd.com"
     }
   ],
-  "updatedAt": "2026-12-09T15:13:53.615Z"
+  "updatedAt": "2026-12-09T15:23:59.045Z"
 }
