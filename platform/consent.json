@@ -1,5 +1,5 @@
 {
-  "mode": "off",
+  "mode": "opt-out",
   "version": 1,
   "gcmEnabled": true,
   "layout": "banner",
