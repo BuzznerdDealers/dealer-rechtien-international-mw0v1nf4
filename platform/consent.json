@@ -95,7 +95,7 @@
       "category": "essential",
       "pattern": "",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_iy9euwx8",
