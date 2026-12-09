@@ -94,36 +94,13 @@
       "id": "n-mxg8lhxy10",
       "name": "Notification 3",
       "logic": "AND",
-      "rules": [
-        {
-          "fieldId": "f-mxg8izenz",
-          "operator": "is",
-          "value": "Miami"
-        }
-      ],
+      "rules": [],
       "targetType": "email",
       "roleId": "",
       "scopeMode": "dynamic",
       "email": "vik@buzznerd.com",
       "contactName": "Vik"
-    },
-    {
-      "id": "n-mxg9p9td1",
-      "name": "Notification 2",
-      "logic": "AND",
-      "rules": [
-        {
-          "fieldId": "f-mxg8izenz",
-          "operator": "is",
-          "value": "Ft. Lauderdale"
-        }
-      ],
-      "targetType": "email",
-      "roleId": "",
-      "scopeMode": "dynamic",
-      "contactName": "Av",
-      "email": "av@buzznerd.com"
     }
   ],
-  "updatedAt": "2026-12-09T15:23:59.045Z"
+  "updatedAt": "2026-12-09T15:24:23.030Z"
 }
