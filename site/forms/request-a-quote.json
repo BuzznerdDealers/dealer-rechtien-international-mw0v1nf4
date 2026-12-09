@@ -113,18 +113,13 @@
           "fieldId": "f-mxg8izenz",
           "operator": "is",
           "value": "Miami"
-        },
-        {
-          "fieldId": "rq-name",
-          "operator": "is",
-          "value": ""
         }
       ],
       "targetType": "email",
       "roleId": "",
       "scopeMode": "dynamic",
-      "email": "vik@buzznerd.com,av@buzznerrd.com"
+      "email": "vik@buzznerd.com,av@buzznerd.com"
     }
   ],
-  "updatedAt": "2026-12-09T15:06:31.547Z"
+  "updatedAt": "2026-12-09T15:07:03.048Z"
 }
