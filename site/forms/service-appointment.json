@@ -9,7 +9,7 @@
   "submitLabel": "Request appointment",
   "successMessage": "Thanks — the service team will contact you to confirm your appointment.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this service appointment by phone, text or email."
   },
@@ -296,5 +296,5 @@
       "message": "Thanks — your appointment request is in. A service advisor will contact you to confirm the date and time."
     }
   ],
-  "updatedAt": "2026-12-08T16:39:44.550Z"
+  "updatedAt": "2026-12-09T15:58:40.624Z"
 }
