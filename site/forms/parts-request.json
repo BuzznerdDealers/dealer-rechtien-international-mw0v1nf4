@@ -11,7 +11,7 @@
   "submitLabel": "Submit parts request",
   "successMessage": "Thank you — your parts request has been received. One of our parts specialists will contact you using your preferred contact method.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about this parts request by phone, text or email."
   },
@@ -160,5 +160,6 @@
       "roleId": "parts-manager",
       "scopeMode": "dynamic"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-09T15:57:01.442Z"
 }
