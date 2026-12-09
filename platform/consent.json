@@ -1,5 +1,5 @@
 {
-  "mode": "off",
+  "mode": "opt-out",
   "version": 1,
   "gcmEnabled": true,
   "layout": "banner",
@@ -51,7 +51,7 @@
       "category": "analytics",
       "pattern": "google-analytics.com|googletagmanager.com|analytics.google.com|stats.g.doubleclick.net",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_gid",
@@ -61,17 +61,6 @@
       "description": "Google Analytics cookie used to distinguish users.",
       "category": "analytics",
       "pattern": "",
-      "httpOnly": false,
-      "enabled": true
-    },
-    {
-      "id": "ck_hjsessionuser",
-      "name": "_hjSessionUser",
-      "domain": ".hotjar.com",
-      "duration": "1 year",
-      "description": "Hotjar cookie set when a user first lands on a page.",
-      "category": "analytics",
-      "pattern": "hotjar.com",
       "httpOnly": false,
       "enabled": false
     },
@@ -139,7 +128,7 @@
       "category": "essential",
       "pattern": "",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_8wywadje",
@@ -150,7 +139,7 @@
       "category": "essential",
       "pattern": "youtube.com",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_fbg9fdim",
@@ -161,7 +150,7 @@
       "category": "essential",
       "pattern": ".youtube.com",
       "httpOnly": false,
-      "enabled": true
+      "enabled": false
     }
   ]
 }
