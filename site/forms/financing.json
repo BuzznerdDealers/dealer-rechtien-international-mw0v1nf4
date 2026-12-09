@@ -12,7 +12,7 @@
   "submitLabel": "Send to the finance team",
   "successMessage": "Thanks — a finance manager will be in touch. Nothing you sent is a credit application or a credit check.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": true,
     "text": "I agree to be contacted about financing by phone, text or email."
   },
@@ -178,5 +178,5 @@
       "email": "JCOTHRAN@CAROLINAINTERNATIONAL.COM,rviegas@rechtien.com,SNunez@rechtien.com,apolo@rechtien.com"
     }
   ],
-  "updatedAt": "2026-12-08T19:37:03.399Z"
+  "updatedAt": "2026-12-09T15:56:06.742Z"
 }
