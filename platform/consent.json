@@ -29,7 +29,7 @@
       "category": "analytics",
       "pattern": "",
       "httpOnly": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ck_bz_sid",
