@@ -22,18 +22,18 @@
     },
     {
       "id": "ck_bz_vid",
-      "name": "bz_vid",
+      "name": "bz_visitor",
       "domain": "",
       "duration": "1 year",
-      "description": "Identifies a returning visitor so this site can count unique visits.",
+      "description": "Identifies a returning visitor on the inventory pages so this site can count unique visits.",
       "category": "analytics",
       "pattern": "",
       "httpOnly": true,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "ck_bz_sid",
-      "name": "bz_sid",
+      "name": "bz_session",
       "domain": "",
       "duration": "30 minutes",
       "description": "Groups the pages a visitor views in one visit.",
