@@ -1740,6 +1740,11 @@
       "source": "/counts{/}?",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/dpf-cleaning{/}?",
+      "destination": "/service",
+      "statusCode": 301
     }
   ]
 }

@@ -1697,6 +1697,12 @@
       "from": "/counts",
       "to": "/",
       "statusCode": 301
+    },
+    {
+      "from": "/dpf-cleaning",
+      "to": "/service",
+      "statusCode": 301,
+      "note": "Page moved to /dpf-cleaning2222"
     }
   ]
 }
