@@ -1,7 +1,7 @@
 {
   "version": 1,
   "managedBy": "admin",
-  "useWildcards": false,
+  "useWildcards": true,
   "redirects": [
     {
       "from": "/about-us/hours",
@@ -1703,6 +1703,36 @@
       "to": "/service",
       "statusCode": 301,
       "note": "Page moved to /dpf-cleaning2222"
+    },
+    {
+      "from": "/how-much-a-semi-truck-weight",
+      "to": "/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/tips-for-driving-in-urban-areas",
+      "to": "/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2025-international-hv607-sba-6x4-cab-chassis-52350-cab-chassis-1htektar8ss452724",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-navigator-rt6500-0-102694s3516772",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-navigator-rt6500-0-102694s3516773",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2027-international-mv607-sba-4x2-cab-chassis-25999-cab-chassis-3haeumml6vl485000",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
     }
   ]
 }
