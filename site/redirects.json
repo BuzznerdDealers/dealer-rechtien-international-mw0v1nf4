@@ -1360,7 +1360,7 @@
     },
     {
       "from": "/service/service-parts-tips/what-is-dpf",
-      "to": "/dpf-cleaning",
+      "to": "/service",
       "statusCode": 301
     },
     {

@@ -1403,7 +1403,7 @@
     },
     {
       "source": "/service/service-parts-tips/what-is-dpf{/}?",
-      "destination": "/dpf-cleaning",
+      "destination": "/service",
       "statusCode": 301
     },
     {
