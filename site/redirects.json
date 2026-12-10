@@ -570,7 +570,7 @@
     },
     {
       "from": "/new-vehicles/kalmar-ottawa",
-      "to": "/lease-rental",
+      "to": "https://ottawatruckscenter.com/inventory/",
       "statusCode": 301
     },
     {
