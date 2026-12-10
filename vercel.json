@@ -248,7 +248,7 @@
     },
     {
       "source": "/section179{/}?",
-      "destination": "/q4-advantage",
+      "destination": "/financing",
       "statusCode": 301
     },
     {
@@ -613,7 +613,7 @@
     },
     {
       "source": "/new-vehicles/kalmar-ottawa{/}?",
-      "destination": "/store/inventory",
+      "destination": "/lease-rental",
       "statusCode": 301
     },
     {
@@ -1774,6 +1774,206 @@
     {
       "source": "/inventory/new-2027-international-mv607-sba-4x2-cab-chassis-25999-cab-chassis-3haeumml6vl485000{/}?",
       "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-international-hv607-sba-6x4-cab-chassis-54000-cab-chassis-1htektar9ss412409{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2015-peterbilt-348-0-2np3lj0xxfm179689{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2019-international-mv607-refrigerated-van-26000-refrigerated-van-1hteumml3kh184590{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2017-international-4000-flatbed-25999-flatbed-1htmmmmlxhh465516{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-refrigerated-van-33000-refrigerated-van-3haeummn2ll883898{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-navigator-rt6500-forklift-0-forklift-042594s3516152{/}?",
+      "destination": "/store/showrooms?fvid=1099",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-sba-4x2-box-truck-33000-box-truck-1hteummn8lh093091{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-sba-4x2-box-truck-33000-box-truck-1hteummn4lh092892{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2019-isuzu-nqr-0-jale5w16xk7304751{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2018-navigator-navigator-6500-94s3514885s{/}?",
+      "destination": "/store/showrooms?fvid=1099",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2026-international-hv607-sba-6x4-66000-1htektat4ts214222{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2019-international-lt625-day-cab-80000-day-cab-3hcdzapr2kl135359{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2027-international-lt625-6x4-day-cab-80000-day-cab-3hsdzapr4vn819097{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-sba-4x2-flatbed-33000-flatbed-1hteummn8lh093091{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-sba-4x2-cab-chassis-25999-cab-chassis-3haeumml2ll859602{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-refrigerated-van-33000-refrigerated-van-3haeummn9ll858822{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-international-lt625-6x4-day-cab-80000-day-cab-3hsdzszr0sn273588{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2018-international-hx615-sba-6x4-roll-off-66000-roll-off-3htdssnt9jn501359{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2022-international-cv515-sfa-4x2-cab-chassis-23500-cab-chassis-1htksswm1nh307858{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2019-international-mv607-25999-1hteumml6kh803005{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2023-international-cv515-sfa-4x4-gooseneck-0-gooseneck-1htktswm9ph217051{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2024-international-cv515-sfa-4x2-cab-chassis-22940-cab-chassis-1htksswm3rh767643{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2017-international-4300-sba-4x2-box-truck-25999-box-truck-1htmmmml3hh750591{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2019-international-hv613-0-1htestzt9kh221652{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-33000-3haeummn4ll398842{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-international-lt625-6x4-day-cab-80000-day-cab-3hsdzszr9sn276389{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2020-international-mv607-sba-4x2-cab-chassis-33000-cab-chassis-1hteummn4lh092892{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2024-dorsey-trailer-45-flatbed-flatbed-trailer-0-flatbed-trailer-7kyfb4528red40515{/}?",
+      "destination": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-international-lt625-6x4-day-cab-80000-day-cab-3hsdzszr7sn508312{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-east-trailer-genesis-dump-dump-trailer-0-dump-trailer-1e1d1p383sr087354{/}?",
+      "destination": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2016-wabash-national-wabash-national-trailer-13500-trailer-1jjv532d7gl946508{/}?",
+      "destination": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2023-international-cv515-sfa-4x4-gooseneck-0-gooseneck-1htktswmxph217043{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2026-international-hx520-sfa-6x4-dump-truck-77020-dump-truck-3htpaapt6tn215186{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2024-international-cv515-sfa-4x2-cab-chassis-22940-cab-chassis-1htksswm1rh785073{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2016-wabash-national-wabash-national-13500-1jjv532d7gl946508{/}?",
+      "destination": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2017-international-4300-sba-4x2-box-truck-33000-box-truck-1htmmmmn1hh743463{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2024-international-cv515-sfa-4x4-cab-chassis-22500-cab-chassis-1htktswm2rh618931{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-international-lt625-6x4-80000-sleeper-3hsdzapr7sn616135{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-2025-international-lt625-6x4-day-cab-tractor-3hsdzszr0sn273588{/}?",
+      "destination": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory/used-2019-international-hv613-1htestzt9kh221652{/}?",
+      "destination": "/store/inventory/truck?fvid=784",
       "statusCode": 301
     }
   ]
