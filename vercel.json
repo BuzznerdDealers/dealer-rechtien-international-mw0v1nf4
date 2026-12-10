@@ -188,7 +188,7 @@
     },
     {
       "source": "/qtrac{/}?",
-      "destination": "/dpf-cleaning",
+      "destination": "/service",
       "statusCode": 301
     },
     {
@@ -1458,7 +1458,7 @@
     },
     {
       "source": "/service/service-parts-tips/do-semi-trucks-have-catalytic-converters{/}?",
-      "destination": "/dpf-cleaning",
+      "destination": "/service",
       "statusCode": 301
     },
     {
