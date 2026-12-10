@@ -1327,6 +1327,376 @@
       "from": "/privacy-policy",
       "to": "/accessibility",
       "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2025-international-hv607-sba-6x4-cab-chassis-54000-cab-chassis-1htektar7ss418404",
+      "to": "/store/inventory/truck/p/16-2025-international-hv607-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2027-international-hx620-sba-6x4-66000-3htpcaptxvn208013",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/what-is-repairlink",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations/fort-myers/trucks-for-sale-in-fort-myers-fl",
+      "to": "/locations/ft-myers",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/truck/p/16-2026-international-hx520-sfa-6x4-5",
+      "to": "/store/inventory/truck/p/16-2026-international-hx520-sfa-6x4-5",
+      "statusCode": 301
+    },
+    {
+      "from": "/informacion-sobre-camiones/resumen-de-diamond-logic",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/what-is-dpf",
+      "to": "/dpf-cleaning",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-rental",
+      "to": "/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/what-is-a-walking-floor-trailer",
+      "to": "/store/inventory/trailer",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-hino-l6-cab-chassis-25950-cab-chassis-5pvnj7dv2t5t52747",
+      "to": "/store/inventory/truck/p/16-2026-hino-l6",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/how-many-axles-does-a-semi-truck-have",
+      "to": "/blog/what-are-the-hv-series-configurations",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/significado-luz-econ",
+      "to": "/blog/fuel-saving-tips-for-commercial-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations/miami/trucks-for-sale-in-miami-fl",
+      "to": "/locations/miami",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/semi-trucks-manual-or-automatic/1000",
+      "to": "/blog/t14-transmission-comparison",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2016-international-4300-sba-4x2-refrigerated-van-32000-refrigerated-van-1htmmmmn4gh742211",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-mv607-sba-4x2-cab-chassis-25999-cab-chassis-1hteumml9ts568765",
+      "to": "/store/inventory/truck/p/16-2026-international-mv607-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2025-international-hv607-sba-6x4-cab-chassis-54000-cab-chassis-1htektar0ss505013",
+      "to": "/store/inventory/truck/p/16-2025-international-hv607-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/do-semi-trucks-have-catalytic-converters",
+      "to": "/dpf-cleaning",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx620-sba-6x4-grapple-66000-grapple-3htpcapt9tn455701",
+      "to": "/store/inventory/truck/p/16-2026-international-hx620-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2020-international-mv607-sba-4x2-refrigerated-van-33000-refrigerated-van-1hteummn4lh093332",
+      "to": "/store/inventory/truck/p/16-2020-international-mv607-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-east-trailer-genesis-dump-80000-1e1d1p388tr091157",
+      "to": "/store/inventory/trailer/p/16-2026-east-trailer-genesis-dump",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-mv607-sba-4x2-refrigerated-van-33000-refrigerated-van-3haeummn7kl238677",
+      "to": "/store/inventory/truck/p/16-2019-international-mv607-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hv607-sba-6x4-66000-1htektat9ts213910",
+      "to": "/store/inventory/truck/p/16-2026-international-hv607-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hv615-sba-6x4-66000-3hapvszt4tl480944",
+      "to": "/store/inventory/truck/p/16-2026-international-hv615-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/semi-trucks-manual-or-automatic",
+      "to": "/blog/t14-transmission-comparison",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/truck-term-glossary",
+      "to": "/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations/fort-pierce-center-spotlight/trucks-for-sale-in-fort-pierce-fl",
+      "to": "/locations/ft-pierce",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx520-sfa-6x4-77020-3htpaapt8tn215240",
+      "to": "/store/inventory/truck/p/16-2026-international-hx520-sfa-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/brake-safety-week-is-aug-21-27th/feed",
+      "to": "/blog/brake-safety-week-is-aug-21-27th",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/v1/Current/International/2019-HV-Series/Extended-Cab---9919211",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/straight-truck-vs-semi-truck",
+      "to": "/blog/a-guide-to-buying-a-medium-duty-truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx520-sfa-6x4-dump-truck-77020-dump-truck-3htpaapt8tn215240",
+      "to": "/store/inventory/truck/p/16-2026-international-hx520-sfa-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/can-i-jump-start-a-semi",
+      "to": "/mobile-service",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2020-international-mv607-sba-4x2-flatbed-33000-flatbed-1hteummn4lh093332",
+      "to": "/store/inventory/truck/p/16-2020-international-mv607-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/how-do-i-get-insurance-for-my-truck",
+      "to": "/financing",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2020-international-mv607-sba-4x2-box-truck-33000-box-truck-1hteummn4lh093332",
+      "to": "/store/inventory/truck/p/16-2020-international-mv607-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2023-international-cv515-sfa-4x4-dump-truck-23000-dump-truck-1htktswm0ph306152",
+      "to": "/store/inventory/truck/p/16-2023-international-cv515-sfa-4x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/truck/p/16-2026-navigator-rt6500g2",
+      "to": "/store/inventory/truck/p/16-2026-navigator-rt6500g2",
+      "statusCode": 301
+    },
+    {
+      "from": "/can-i-jump-start-a-semi-truck/!",
+      "to": "/mobile-service",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2021-isuzu-npr-box-truck-box-truck-jalc4w161m7006053",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/international-mv607-sba-specs-engine/1000",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/category/trailer-reviews",
+      "to": "/blog/dorsey-flatbed-trailer-reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2010-international-4400-sba-6x4-33000-1htmsaar6ah220571",
+      "to": "/store/inventory/truck/p/16-2010-international-4400-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/mv-series-vs-hv-series",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/semi-truck-life/1000",
+      "to": "/blog/understanding-the-lifespan-of-a-used-commercial-truck-for-your-business",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-4300-sba-4x2-0-1htmmmmn3kh146242",
+      "to": "/store/inventory/truck/p/16-2019-international-4300-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2021-isuzu-npr-box-truck-0-box-truck-jalc4w161m7006053",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/map-hours-directions-heavy-trucks-medium-trucks-dealership--fort-lauderdale-hours",
+      "to": "/locations/ft-lauderdale",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/straight-truck-vs-semi-truck/1000",
+      "to": "/blog/a-guide-to-buying-a-medium-duty-truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/blog/page/4",
+      "to": "/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/can-i-jump-start-a-semi-truck",
+      "to": "/mobile-service",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2025-east-trailer-genesis-dump-dump-trailer-80000-dump-trailer-1e1d1p38xsr088078",
+      "to": "/store/inventory/trailer/p/16-2025-east-trailer-genesis-dump",
+      "statusCode": 301
+    },
+    {
+      "from": "/semi-truck-life",
+      "to": "/blog/understanding-the-lifespan-of-a-used-commercial-truck-for-your-business",
+      "statusCode": 301
+    },
+    {
+      "from": "/straight-truck-vs-semi-truck",
+      "to": "/blog/a-guide-to-buying-a-medium-duty-truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/v1/Current/International/2019-RH-Series/Day-Cab---9920671",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2025-international-lt625-6x4-80000-3hsdzszr6sn508317",
+      "to": "/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-mv607-sba-4x2-grapple-33000-grapple-1hteummnxts442481",
+      "to": "/store/inventory/truck/p/16-2026-international-mv607-sba-4x2",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/v1/2017/International/By-Body-Type/Heavy-Duty-Truck/Prostar/ProstarES-Day-Cab/N13-122-Manual-16-Speed--Miami-Florida---6145441",
+      "to": "/store/inventory/truck/p/16-2017-international-prostar-122-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2017-international-prostar122-6x4-80000-3hsdjaprxhn672697",
+      "to": "/store/inventory/truck/p/16-2017-international-prostar-122-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/organize-your-work-truck",
+      "to": "/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/m",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/semi-truck-life/!",
+      "to": "/blog/understanding-the-lifespan-of-a-used-commercial-truck-for-your-business",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hv607-sba-6x4-cab-chassis-64000-cab-chassis-3haektat4tl214471",
+      "to": "/store/inventory/truck/p/16-2026-international-hv607-sba-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-truck-logo/1000",
+      "to": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "from": "/showrooms/showroom/p/16-dorsey-trailer-lb35-33cs-fixed-neck-lowboy",
+      "to": "/store/showrooms?fvid=1060",
+      "statusCode": 301
+    },
+    {
+      "from": "/terms",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2025-international-hx620-sba-6x4-cab-chassis-66000-cab-chassis-3htpcszt5sn570684",
+      "to": "/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx520-sfa-6x4-77020-3htpaapt3tn216795",
+      "to": "/store/inventory/truck/p/16-2026-international-hx520-sfa-6x4",
+      "statusCode": 301
+    },
+    {
+      "from": "/showrooms/showroom/severe-duty",
+      "to": "/store/inventory/truck/p/16-2026-international-hx520-sfa-6x4-5",
+      "statusCode": 301
+    },
+    {
+      "from": "/showrooms/showroom/p/16-dorsey-trailer-lb35-38cs-fixed-neck-lowboy",
+      "to": "/store/showrooms?fvid=1060",
+      "statusCode": 301
+    },
+    {
+      "from": "/international-a26-engine",
+      "to": "/specifications",
+      "statusCode": 301
+    },
+    {
+      "from": "/hino-specials",
+      "to": "/store/showrooms?fvid=1021",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/mv-series-vs-hv-series/contact-us",
+      "to": "/contact",
+      "statusCode": 301
+    },
+    {
+      "from": "/counts",
+      "to": "/",
+      "statusCode": 301
     }
   ]
 }
