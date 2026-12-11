@@ -139,7 +139,8 @@
                       {
                         "ctaId": "about-learn-more",
                         "label": "Learn More",
-                        "url": "/about"
+                        "url": "/about",
+                        "intent": "About Learn More"
                       }
                     ],
                     "align": "center"
