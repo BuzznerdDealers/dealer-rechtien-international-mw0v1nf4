@@ -180,7 +180,7 @@
                   "id": "help-t",
                   "type": "text",
                   "props": {
-                    "text": "If you have trouble using any part of this website, or need information in another format, call us at <a href=\"tel:+18006663040\">(800) 666-3040</a>, email <a href=\"mailto:sales@rechtien.com\">sales@rechtien.com</a>, or use our <a href=\"/contact\">contact form</a>. Please tell us the page address and what went wrong. We will work with you to provide the information, product or service you need.",
+                    "text": "If you have trouble using any part of this website, or need information in another format, call us at <a href=\"tel:+18006663040\">(800) 666-3040</a>, email <a href=\"mailto:sales@rechtien.com\">sales@rechtien.com</a>, or use our <a href=\"/contact\">contact form</a>. Please tell us the page address and what went wrong. We aim to respond within two business days, and we will work with you to provide the information, product or service you need.",
                     "align": "left",
                     "width": "prose"
                   }
@@ -189,7 +189,7 @@
                   "id": "date-t",
                   "type": "text",
                   "props": {
-                    "text": "This statement was last reviewed on December 2, 2026.",
+                    "text": "This statement was last reviewed on December 11, 2026.",
                     "align": "left",
                     "width": "prose"
                   }

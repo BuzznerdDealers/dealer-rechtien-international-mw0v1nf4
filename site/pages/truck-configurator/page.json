@@ -342,42 +342,42 @@
               "eyebrow": "Severe service",
               "title": "HX Series",
               "text": "Heavy-haul and severe-service chassis for dump, mixer, crane and heavy vocational work. S13 Integrated Powertrain available.",
-              "linkLabel": "View more",
+              "linkLabel": "View more HX Series trucks",
               "url": "/store/inventory"
             },
             {
               "eyebrow": "On highway",
               "title": "LT Series",
               "text": "Line-haul and regional tractor, day cab or sleeper, built around fuel economy and driver comfort. S13 available.",
-              "linkLabel": "View more",
+              "linkLabel": "View more LT Series trucks",
               "url": "/store/inventory"
             },
             {
               "eyebrow": "On highway",
               "title": "RH Series",
               "text": "Regional haul tractor for shorter runs and mixed duty cycles, day cab or sleeper. S13 available.",
-              "linkLabel": "View more",
+              "linkLabel": "View more RH Series trucks",
               "url": "/store/inventory"
             },
             {
               "eyebrow": "Vocational",
               "title": "HV Series",
               "text": "Vocational chassis in HV509, HV515, HV609 and HV615 configurations for municipal, utility and construction fleets.",
-              "linkLabel": "View more",
+              "linkLabel": "View more HV Series trucks",
               "url": "/store/inventory"
             },
             {
               "eyebrow": "Medium duty",
               "title": "MV Series",
               "text": "Medium-duty workhorse for dry van, utility, recovery, boom and snowplow bodies — the most upfit-friendly of the lineup.",
-              "linkLabel": "View more",
+              "linkLabel": "View more MV Series trucks",
               "url": "/store/inventory"
             },
             {
               "eyebrow": "Class 4–5 / electric",
               "title": "CV & eMV Series",
               "text": "CV Series for class 4–5 work, and the battery-electric eMV Series with body integration guidance for zero-emission routes.",
-              "linkLabel": "View more",
+              "linkLabel": "View more CV & eMV Series trucks",
               "url": "/emv-series"
             }
           ]

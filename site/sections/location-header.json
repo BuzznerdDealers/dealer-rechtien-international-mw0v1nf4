@@ -165,7 +165,10 @@
           "id": "lh-banner",
           "type": "image",
           "props": {
-            "image": "{{banner}}",
+            "image": {
+              "src": "{{banner.src}}",
+              "alt": "{{name}} dealership location"
+            },
             "width": "full",
             "repeat": "rooftop"
           }

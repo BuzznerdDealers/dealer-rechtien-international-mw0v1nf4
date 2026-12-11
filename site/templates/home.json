@@ -476,7 +476,7 @@
                   "type": "heading",
                   "props": {
                     "text": "Follow our Florida Channels",
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "align": "left"
                   }
                 },
@@ -565,7 +565,7 @@
                   "type": "heading",
                   "props": {
                     "text": "Follow our Carolina Channels",
-                    "headingLevel": 3,
+                    "headingLevel": 2,
                     "align": "left"
                   }
                 },
