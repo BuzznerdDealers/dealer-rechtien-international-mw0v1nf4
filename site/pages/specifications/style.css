@@ -34,6 +34,12 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="banner"]>.bz-container{max-width:none;padding-inline:0}
 [data-bz-node="banner-row"]{position:relative;z-index:2;pointer-events:none;max-width:920px;margin-inline:auto;padding-inline:var(--space-4);width:100%;box-sizing:border-box}
 [data-bz-node="banner-row"] a{pointer-events:auto}
+/* Pause / Play button for the banner video (script.js adds it once the video is playing).
+   Same look and position as the homepage hero's. */
+.bz-herobg-controls{position:absolute;right:auto;width:max-content;max-width:none;margin:0;left:clamp(12px,3.5vw,48px);bottom:clamp(12px,2.2vw,28px);z-index:3;display:flex;gap:4px}
+.bz-herobg-btn{appearance:none;display:grid;place-items:center;width:44px;height:44px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:#fff;cursor:pointer;opacity:.85;transition:opacity .18s ease,background-color .18s ease}
+.bz-herobg-btn:hover{opacity:1;background:rgba(0,0,0,.35)}
+.bz-herobg-btn:focus-visible{opacity:1;outline:2px solid #fff;outline-offset:2px;background:rgba(0,0,0,.35)}
 [data-bz-node="banner-crumbs"] p{font:700 var(--type-eyebrow)/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:#fff;margin:0 0 var(--space-3)}
 [data-bz-node="banner-crumbs"] a{color:#fff;border-bottom:1px solid transparent;transition:border-color .18s ease}
 [data-bz-node="banner-crumbs"] a:hover{border-bottom-color:currentColor}
