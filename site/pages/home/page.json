@@ -608,7 +608,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/f0/lft-lau-location-headers.webp",
-                "alt": "Lauderdale header image.webp"
+                "alt": "Lauderdale header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -786,7 +786,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/31/rivera-location-headers-1-1.webp",
-                "alt": "Riviera Beach Header image.webp"
+                "alt": "Riviera Beach Header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1028,7 +1028,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/20/pierce-location-headers-3.webp",
-                "alt": "Pierce header image.webp"
+                "alt": "Pierce header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1270,7 +1270,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/86/myer-location-headers-2.webp",
-                "alt": "myer header image.webp"
+                "alt": "Myer header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1512,7 +1512,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/93/columbia-location-headers-5.webp",
-                "alt": "columbia header image.webp"
+                "alt": "Columbia header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1690,7 +1690,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/a2/greenville-location-headers-9.webp",
-                "alt": "greenville header image.webp"
+                "alt": "Greenville header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -1996,7 +1996,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/0d/charleston-location-headers-4.webp",
-                "alt": "charleston header image.webp"
+                "alt": "charleston header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -2302,7 +2302,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/7e/florence-location-headers-7.webp",
-                "alt": "florence header image.webp"
+                "alt": "florence header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -2544,7 +2544,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/67/greer-location-headers-8.webp",
-                "alt": "greer header image.webp"
+                "alt": "Greer header image"
               },
               "brandRows": [],
               "serviceRows": [],
@@ -2850,7 +2850,7 @@
               },
               "banner": {
                 "src": "https://vendure.buzznerdrv.com/assets/source/40/conway-location-headers-6.webp",
-                "alt": "conway header image.webp"
+                "alt": "Conway header image"
               },
               "brandRows": [],
               "serviceRows": [],
