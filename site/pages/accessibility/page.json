@@ -84,114 +84,30 @@
               },
               "children": [
                 {
-                  "id": "goal-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "Our goal",
-                    "headingLevel": 2,
-                    "align": "left"
-                  }
-                },
-                {
-                  "id": "goal-t",
+                  "id": "text",
                   "type": "text",
                   "props": {
-                    "text": "We aim for this website to meet the <strong>Web Content Accessibility Guidelines (WCAG) 2.2, Level AA</strong>. These guidelines explain how to make web content easier to use for people with disabilities, including people who are blind or have low vision, are deaf or hard of hearing, or use a keyboard instead of a mouse.",
                     "align": "left",
-                    "width": "prose"
+                    "width": "prose",
+                    "text": "Rechtien International Trucks and Carolina International Trucks  is committed to ensuring our customers can readily access the products and services we provide, both in our physical locations and on our website. Our dealerships have voluntarily undertaken efforts to comply with the World Wide Web Consortium’s Web Content Accessibility Guidelines 2.0, Level AA (WCAG2.0AA”), a set of guidelines adopted by a private group designed to maximize the accessibility of web content.\n"
                   }
                 },
                 {
-                  "id": "done-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "What we have done",
-                    "headingLevel": 2,
-                    "align": "left"
-                  }
-                },
-                {
-                  "id": "done-list",
-                  "type": "list",
-                  "props": {
-                    "headingLevel": 2,
-                    "columns": 1,
-                    "items": [
-                      {
-                        "label": "Keyboard access",
-                        "desc": "Menus, filters and forms can be used with a keyboard, focus is clearly visible, and a “Skip to main content” link is the first stop on every page."
-                      },
-                      {
-                        "label": "Readable text",
-                        "desc": "Text and buttons meet the WCAG contrast minimums, and pages work when zoomed to 200% and on phone screens."
-                      },
-                      {
-                        "label": "Structure",
-                        "desc": "Pages use headings in order, landmark regions and descriptive link text, so screen readers can navigate them."
-                      },
-                      {
-                        "label": "Images and media",
-                        "desc": "Meaningful images have text alternatives, motion is reduced for visitors who ask for it, and the home page background video is skipped for them."
-                      },
-                      {
-                        "label": "Forms",
-                        "desc": "Every form field has a label, and required fields are marked."
-                      }
-                    ]
-                  }
-                },
-                {
-                  "id": "done-t",
+                  "id": "text-2",
                   "type": "text",
                   "props": {
-                    "text": "We checked the site with automated accessibility testing and manual keyboard testing in December 2026, and we review it again when pages change.",
                     "align": "left",
-                    "width": "prose"
+                    "width": "prose",
+                    "text": "Please note that our website may link to or interface with third-party websites we do not control. These third-party vendors may not have undertaken the efforts that Rechtien International Trucks and Carolina International Trucks has to comply with WCAG standards. To maximize accessibility w2.0AA with our customers, we are working with our vendors to encourage them to comply voluntarily with these standards.\nAs the law and accessibility standards continue to change, we strive to deliver the most update content online; please understand that our efforts to improve online accessibility are ongoing. We encourage you to report any accessibility issues you may encounter by contacting us at <a href=\"https://www.rechtien.com/contact\">our contact us</a> form.\n"
                   }
                 },
                 {
-                  "id": "limits-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "Known limitations",
-                    "headingLevel": 2,
-                    "align": "left"
-                  }
-                },
-                {
-                  "id": "limits-t",
+                  "id": "text-3",
                   "type": "text",
                   "props": {
-                    "text": "Some parts of the site come from other companies and may not fully meet the standard yet: the live inventory and parts store, the International truck configurator, embedded maps and videos, and manufacturer brochures (PDF). If any of these get in your way, contact us and we will help you directly.",
                     "align": "left",
-                    "width": "prose"
-                  }
-                },
-                {
-                  "id": "help-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "Need help or found a problem?",
-                    "headingLevel": 2,
-                    "align": "left"
-                  }
-                },
-                {
-                  "id": "help-t",
-                  "type": "text",
-                  "props": {
-                    "text": "If you have trouble using any part of this website, or need information in another format, call us at <a href=\"tel:+18006663040\">(800) 666-3040</a>, email <a href=\"mailto:sales@rechtien.com\">sales@rechtien.com</a>, or use our <a href=\"/contact\">contact form</a>. Please tell us the page address and what went wrong. We will work with you to provide the information, product or service you need.",
-                    "align": "left",
-                    "width": "prose"
-                  }
-                },
-                {
-                  "id": "date-t",
-                  "type": "text",
-                  "props": {
-                    "text": "This statement was last reviewed on December 2, 2026.",
-                    "align": "left",
-                    "width": "prose"
+                    "width": "prose",
+                    "text": "We want to Thank You for your assistance in enhancing the accessibility of our website, and we look forward to serving you with your trucking needs.\nIf you wish to report an accessibility issue, have any questions, or need assistance, please contact us."
                   }
                 }
               ]
