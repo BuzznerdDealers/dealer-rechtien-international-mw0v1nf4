@@ -123,3 +123,14 @@
   // A visitor who accepts marketing cookies later gets the video then.
   document.addEventListener('bz:consent', function () { if (!started) whenIdle(); });
 })();
+
+/* Learn More button: an accessible name for screen readers.
+ *
+ * The `buttons` block has no aria-label field, so it is set here, on this one button only
+ * (node "intro-cta"). The visible text, "Learn More", is the start of the accessible name, so
+ * voice-control users who say what they see still hit it. The button is fully usable without
+ * this script; it only adds the longer name for assistive technology. */
+(function () {
+  var link = document.querySelector('[data-bz-node="intro-cta"] a');
+  if (link) link.setAttribute('aria-label', 'Learn more about Rechtien International Trucks and Carolina International Trucks');
+})();

@@ -201,5 +201,6 @@
         }
       ]
     }
-  ]
+  ],
+  "js": "/* Offerings list: give each link an accessible name that says which offering it is for.\n   The visible text is often just \"Learn more\" or \"Explore models\", which a screen reader\n   reading a list of links cannot tell apart. The buttons block has no aria-label field, so it\n   is set here from the row's own title: \"Learn more \\u2013 Financing\". The visible text stays\n   first in the name, so voice control by what is on screen still works. Without this script the\n   links are fully usable; they just carry the shorter name. */\n(function () {\n  document.querySelectorAll('[data-bz-section=\"keep-moving\"] [data-bz-node^=\"km-item\"]').forEach(function (row) {\n    var link = row.querySelector('[data-bz-node^=\"km-cta\"] a');\n    var title = row.querySelector('[data-bz-node^=\"km-title\"]');\n    if (!link || !title) return;\n    var label = link.textContent.trim();\n    var name = title.textContent.trim();\n    if (label && name) link.setAttribute('aria-label', label + ' \\u2013 ' + name);\n  });\n})();\n"
 }
