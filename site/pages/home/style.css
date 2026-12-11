@@ -97,3 +97,10 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="s13-h"] h2{font-size:var(--type-h2)}
 @media (max-width:1100px){[data-bz-node="s13-media"]{min-height:300px}[data-bz-node="s13-copy"]{padding:36px 28px}}
 @media (max-width:640px){[data-bz-node="s13-copy"]{padding:28px 22px}}
+
+/* Pause / Mute buttons for the background video (script.js adds them only once it is playing). */
+.bz-herobg-controls{position:absolute;right:auto;width:max-content;max-width:none;margin:0;left:clamp(12px,3.5vw,48px);bottom:clamp(12px,2.2vw,28px);z-index:2;display:flex;gap:4px}
+.bz-herobg-btn{appearance:none;display:grid;place-items:center;width:44px;height:44px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:#fff;cursor:pointer;opacity:.85;transition:opacity .18s ease,background-color .18s ease}
+.bz-herobg-btn:hover{opacity:1;background:rgba(0,0,0,.35)}
+.bz-herobg-btn:focus-visible{opacity:1;outline:2px solid #fff;outline-offset:2px;background:rgba(0,0,0,.35)}
+@media (prefers-reduced-motion:reduce){.bz-herobg-controls{display:none}}
