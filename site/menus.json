@@ -520,7 +520,7 @@
                 },
                 {
                   "id": "item-49",
-                  "label": "Specs & Brochures",
+                  "label": "S13 Integrated Powertrain",
                   "type": "url",
                   "ref": null,
                   "url": "/specifications",
@@ -1261,6 +1261,11 @@
           "children": []
         }
       ]
+    },
+    {
+      "id": "menu",
+      "name": "New menu",
+      "items": []
     }
   ]
 }
