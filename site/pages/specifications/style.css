@@ -128,9 +128,15 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 [data-bz-node="s13-media"],[data-bz-node="s13-copy"]{align-self:center}
 [data-bz-node="s13-media"] .bz-block{padding:0}
 [data-bz-node="s13-video"] .bz-container,[data-bz-node="s13-video"] .bz-figure{padding:0;margin:0;max-width:none}
-[data-bz-node="s13-video"] .bz-video{aspect-ratio:16/9;border-radius:8px;box-shadow:0 18px 48px rgba(0,0,0,.4);cursor:pointer}
-[data-bz-node="s13-video"] .bz-video::after{content:"";position:absolute;left:50%;top:50%;width:72px;height:72px;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") 55% 50%/46% no-repeat;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:opacity .2s ease,transform .2s ease}
-[data-bz-node="s13-video"] .bz-video:hover::after{transform:translate(-50%,-50%) scale(1.06)}
-[data-bz-node="s13-video"] .bz-video.is-playing::after{opacity:0;transform:translate(-50%,-50%) scale(.8)}
+[data-bz-node="s13-video"] .bz-video{aspect-ratio:16/9;border-radius:8px;box-shadow:0 18px 48px rgba(0,0,0,.4)}
+[data-bz-node="s13-video"] .bz-video:not(.is-playing):has(.bz-vplay:not([hidden])){cursor:pointer}
+/* The play badge is a real <button> (script.js adds it), centred on the poster, same look as before. Once the video
+   starts, the browser's own controls take over (play/pause, seek, volume, captions, fullscreen). With no script the
+   video simply shows those native controls. */
+[data-bz-node="s13-video"] .bz-vplay{position:absolute;left:50%;top:50%;z-index:2;width:72px;height:72px;margin:0;padding:0;transform:translate(-50%,-50%);border:0;border-radius:50%;cursor:pointer;appearance:none;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") 55% 50%/46% no-repeat;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .2s ease}
+[data-bz-node="s13-video"] .bz-vplay:hover{transform:translate(-50%,-50%) scale(1.06)}
+[data-bz-node="s13-video"] .bz-vplay:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--ink,#1a1714),0 6px 20px rgba(0,0,0,.35)}
+[data-bz-node="s13-video"] .bz-vplay[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){[data-bz-node="s13-video"] .bz-vplay{transition:none}}
 @media (max-width:1100px){[data-bz-node="s13-docs"]>.bz-col{grid-template-columns:36px minmax(0,1fr);column-gap:12px;padding:12px 14px}[data-bz-node="s13-docs"]>.bz-col::before{width:30px;height:37px}[data-bz-node^="s13-dact"]{grid-column:2;grid-row:3;margin-top:8px}}
 @media (max-width:640px){[data-bz-node="s13-row"]{grid-template-columns:minmax(0,1fr);gap:20px}[data-bz-node="s13-row"]>.bz-col{grid-column:1/-1}}

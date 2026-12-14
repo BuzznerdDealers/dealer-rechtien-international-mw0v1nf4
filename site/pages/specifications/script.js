@@ -86,32 +86,38 @@
   }
 })();
 
-/* S13 band video: same click-to-play thumbnail as the brochure library. The
-   native controls stay in the markup (works with no script); they are held back
-   until the first press so the poster reads as a clean thumbnail with the play
-   badge, then come in when playback starts. Enter / Space also start it. */
+/* S13 band video: a clean poster thumbnail with a real, labelled Play button. The button is a <button>
+   (keyboard and screen-reader operable), added here over the poster. Pressing it, or clicking the picture,
+   starts the video and hands over to the browser's own controls, which provide Play / Pause, seek, volume,
+   fullscreen and, when the video has a caption track, the captions menu — all keyboard accessible. Focus moves
+   to the video so a keyboard user is not left on a button that has just disappeared.
+   With no script the video shows those native controls from the start. */
 (function () {
   var box = document.querySelector('[data-bz-node="s13-video"] .bz-video--file');
   var v = box && box.querySelector('video');
   if (!v) return;
   var label = v.getAttribute('title') || 'video';
-  v.controls = false;
-  v.setAttribute('tabindex', '0');
-  v.setAttribute('role', 'button');
-  v.setAttribute('aria-label', 'Play ' + label);
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'bz-vplay';
+  btn.setAttribute('aria-label', 'Play video: ' + label);
+  v.controls = false;                       // thumbnail state; native controls return on first play
+  box.appendChild(btn);
+
   function sync() { box.classList.toggle('is-playing', !v.paused && !v.ended); }
-  function start() {
-    if (v.controls) return;
+  function reveal() {
     v.controls = true;
-    v.removeAttribute('role');
-    v.removeAttribute('aria-label');
+    btn.hidden = true;
+  }
+  function start() {
+    reveal();
     var p = v.play();
     if (p && p.catch) p.catch(function () {});
+    try { v.focus({ preventScroll: true }); } catch (e) { /* older browsers */ }
   }
-  v.addEventListener('click', start);
-  v.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); start(); }
-  });
+  btn.addEventListener('click', start);
+  v.addEventListener('click', function () { if (!v.controls) start(); });
+  v.addEventListener('play', reveal);       // started by anything else: still hand over to the controls
   ['play', 'playing', 'pause', 'ended'].forEach(function (e) { v.addEventListener(e, sync); });
   sync();
 
