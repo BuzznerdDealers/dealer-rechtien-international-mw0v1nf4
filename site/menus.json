@@ -582,6 +582,23 @@
                   "children": []
                 }
               ]
+            },
+            {
+              "id": "item-69",
+              "label": "Shop Forklifts",
+              "type": "label",
+              "url": null,
+              "ref": null,
+              "children": [
+                {
+                  "id": "item-70",
+                  "label": "Forklifts",
+                  "type": "inventory",
+                  "url": null,
+                  "ref": "showrooms?fvid=1099",
+                  "children": []
+                }
+              ]
             }
           ]
         },
