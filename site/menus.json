@@ -623,22 +623,18 @@
               ]
             },
             {
-              "id": "hn-trl-forklifts",
+              "id": "item-72",
               "label": "Shop Forklifts",
               "type": "label",
-              "ref": null,
               "url": null,
-              "newTab": false,
-              "icon": null,
+              "ref": null,
               "children": [
                 {
-                  "id": "item-62",
+                  "id": "item-73",
                   "label": "Forklifts",
                   "type": "inventory",
-                  "ref": "showrooms?fvid=1099",
                   "url": null,
-                  "newTab": false,
-                  "icon": null,
+                  "ref": "showrooms?fvid=1099",
                   "children": []
                 }
               ]
