@@ -1266,6 +1266,11 @@
       "id": "menu",
       "name": "New menu",
       "items": []
+    },
+    {
+      "id": "menu-2",
+      "name": "New menu",
+      "items": []
     }
   ]
 }
