@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Homepage — Rechtien International Trucks and Carolina International Trucks
+   This stylesheet is loaded on the homepage only (site/pages/home/style.css),
+   so the design tokens below restyle this page without touching any other.
+   Once the homepage is approved they can be promoted into site/tokens.json.
+   ========================================================================== */
+:root{
+  --accent:#ff6b3d; --accent-dark:#c4401b;
+  --ink:#151515; --ink-dark:#0c0c0c;
+  --muted:#5f5e5a; --line:#d8d8d4; --card:#ffffff; --paper:#e6e6e4;
+  --night:#2b2a27;
+  --weight-heading:800; --leading-heading:1.1;
+  --container:1266px;
+  --radius-nav:4px; --radius-input:2px; --radius-card:0; --radius-chip:4px;
+}
+body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-font-smoothing:antialiased}
+/* ---- Type ---------------------------------------------------------------- */
+/* Type sizes, weights, case and tracking: the site-wide type scale in site/custom-code.json
+   (sizes from site/tokens.json). Rules here set colour and spacing only. */
+.bz-block h2{margin-bottom:var(--space-5)}
+.bz-eyebrow{color:var(--muted);margin-bottom:var(--space-2)}
+.bz-block--heading{padding-block:0 var(--space-2)}
+/* Buttons: styled globally (site/custom-code.json). Rules here only position them. */
+.bz-btns{margin-block:var(--space-5) 0}
+/* ---- Hero ---------------------------------------------------------------- */
+.bz-section[data-bz-node="hero"]{min-height:clamp(600px,54vw,830px);display:flex;flex-direction:column;justify-content:center;padding:96px 0 72px;color:#fff;isolation:isolate}
+.bz-section[data-bz-node="hero"]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,14,.62) 0%,rgba(8,10,14,.38) 55%,rgba(8,10,14,.5) 100%)}
+[data-bz-node="hero"] .bz-container{max-width:920px}
+/* Background video (script.js). Sits under the gradient above (z -1) and over the hero photo, which
+   is the fallback. Hidden until the player reports it is playing, so a blocked autoplay shows the
+   photo, never a play button. Cover-fit without distortion: the 16:9 player is sized to be at
+   least as wide AND as tall as the hero, centred, and the wrapper crops the rest. It is scaled up
+   15% so YouTube's own title and logo strips fall outside the visible band. */
+.bz-herobg{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .9s ease;container-type:size}
+.bz-herobg.is-playing{opacity:1}
+.bz-herobg iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:0;pointer-events:none;
+  width:calc(max(100vw,177.78vh) * 1.15);height:calc(max(100vh,56.25vw) * 1.15)}
+@supports (width:1cqw){.bz-herobg iframe{width:calc(max(100cqw,177.78cqh) * 1.15);height:calc(max(100cqh,56.25cqw) * 1.15)}}
+@media (prefers-reduced-motion:reduce){.bz-herobg{display:none}}
+
+[data-bz-node="hero-h"] .bz-eyebrow{color:#fff;letter-spacing:.22em;margin-bottom:var(--space-4)}
+[data-bz-node="hero-h"] h1{color:#fff;margin:0 auto;max-width:18em;text-wrap:wrap}
+[data-bz-node="hero-search"]{padding-block:var(--space-5) var(--space-4)}
+[data-bz-node="hero-search"] .bz-searchbar{flex-wrap:nowrap;justify-content:center;gap:8px;max-width:500px;margin:0 auto}
+[data-bz-node="hero-search"] .bz-input{height:44px;min-height:44px;flex:1 1 auto;border:0;border-radius:2px;background:rgba(236,236,234,.94);color:var(--ink);font:400 var(--type-body) var(--font-body);padding:0 14px}
+[data-bz-node="hero-search"] .bz-input::placeholder{color:#6b6b68}
+[data-bz-node="hero-search"] .bz-btn{height:44px;min-height:44px;padding:0 20px;gap:9px;flex:none}
+[data-bz-node="hero-search"] .bz-btn::before{content:"";width:15px;height:15px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l5 5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l5 5'/%3E%3C/svg%3E") center/contain no-repeat}
+[data-bz-node="hero-nav"]{padding-block:var(--space-3) 0}
+[data-bz-node="hero-nav"] .bz-nav{justify-content:center;gap:var(--space-3) 40px}
+[data-bz-node="hero-nav"] .bz-navitem>a{display:block;color:#fff;font:700 var(--type-eyebrow)/1.45 var(--font-body);letter-spacing:.2em;text-transform:uppercase;text-align:center;max-width:12.5em;text-wrap:balance;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .18s ease,opacity .18s ease}
+[data-bz-node="hero-nav"] .bz-navitem>a:hover{color:#fff;border-bottom-color:#fff}
+/* ---- Built to keep business moving ---------------------------------------- */
+.bz-section[data-bz-node="intro"]{background:var(--paper);padding:0}
+[data-bz-node="intro-row"]{align-items:stretch}
+@media (min-width:1101px){[data-bz-node="intro-row"]{grid-template-columns:calc(50vw - max(16px,calc((100vw - 1266px)/2 + 16px))) minmax(0,1fr)}[data-bz-node="intro-row"]>.bz-col{grid-column:auto}}
+[data-bz-node="intro-copy"]{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:72px 56px}
+[data-bz-node="intro-copy"] .bz-text{max-width:30rem;margin-inline:auto}
+/* Learn more: the one solid orange button on the page (the shared button style is white until hover). */
+[data-bz-node="intro-cta"] .bz-btn{background:var(--btn-orange,#ff7144);color:var(--ink,#151515);border-color:var(--btn-orange,#ff7144)}
+[data-bz-node="intro-cta"] .bz-btn:hover{background:var(--accent-dark);color:#fff;border-color:var(--accent-dark)}
+[data-bz-node="intro-media"]{min-height:440px;position:relative}
+[data-bz-node="intro-media"] .bz-block--image,[data-bz-node="intro-media"] .bz-container,[data-bz-node="intro-media"] .bz-figure{height:100%;margin:0;padding:0}
+[data-bz-node="intro-media"] img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+/* ---- Trailers / brands split panels ---------------------------------------- */
+.bz-section[data-bz-node="splits"]{padding-block:clamp(56px,6vw,88px)}
+[data-bz-node="sp1"],[data-bz-node="sp2"]{border:1px solid var(--line);background:#fff;align-items:stretch}
+[data-bz-node="sp2"]{margin-bottom:clamp(40px,5vw,76px)}
+[data-bz-node="sp1-copy"],[data-bz-node="sp2-copy"]{display:flex;flex-direction:column;justify-content:center;padding:48px 38px}
+[data-bz-node="sp1-media"],[data-bz-node="sp2-media"]{min-height:420px;position:relative}
+[data-bz-node="sp1-media"] .bz-block--image,[data-bz-node="sp2-media"] .bz-block--image,
+[data-bz-node="sp1-media"] .bz-container,[data-bz-node="sp2-media"] .bz-container,
+[data-bz-node="sp1-media"] .bz-figure,[data-bz-node="sp2-media"] .bz-figure{height:100%;margin:0;padding:0}
+[data-bz-node="sp1-media"] img,[data-bz-node="sp2-media"] img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+[data-bz-node="sp1-h"] h2,[data-bz-node="sp2-h"] h2{font-size:var(--type-h2)}
+/* ---- Testimonials ------------------------------------------------------------ */
+/* ---- Call to action ------------------------------------------------------------ */
+.bz-section[data-bz-node="cta"]{background:var(--night);color:#fff;padding-block:clamp(56px,6vw,88px)}
+[data-bz-node="cta"] .bz-container{max-width:600px}
+[data-bz-node="cta-h"] h2{color:#fff;margin-bottom:var(--space-3)}
+[data-bz-node="cta-text"] p{color:rgba(255,255,255,.86);max-width:24rem;margin-inline:auto}
+[data-bz-node="cta-btn"] .bz-btns{justify-content:center;margin-top:var(--space-4)}
+[data-bz-node="cta-phone"] p{font-size:var(--type-body);color:rgba(255,255,255,.86);display:flex;gap:10px;justify-content:center;align-items:center}
+[data-bz-node="cta-phone"] p::before{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") center/contain no-repeat}
+[data-bz-node="cta-phone"] a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .18s ease}
+[data-bz-node="cta-phone"] a:hover{border-bottom-color:currentColor}
+/* ---- Tablet & mobile ------------------------------------------------------------- */
+@media (max-width:1100px){[data-bz-node="intro-copy"]{padding:56px 0 40px}[data-bz-node="intro-media"]{min-height:320px}[data-bz-node="sp1-media"],[data-bz-node="sp2-media"]{min-height:300px}[data-bz-node="sp1-copy"],[data-bz-node="sp2-copy"]{padding:36px 28px}}
+@media (max-width:640px){.bz-section[data-bz-node="hero"]{padding:88px 0 56px;min-height:560px}[data-bz-node="hero-search"] .bz-searchbar{flex-wrap:wrap}[data-bz-node="hero-search"] .bz-input{flex:1 1 100%}[data-bz-node="hero-search"] .bz-btn{flex:1 1 100%}[data-bz-node="hero-nav"] .bz-nav{gap:var(--space-2) 24px}[data-bz-node="sp1-copy"],[data-bz-node="sp2-copy"]{padding:28px 22px}[data-bz-node="intro-media"]{min-height:260px}}
+/* ---- S13 Integrated Powertrain: copy and photo in the same bordered card as the sections above, on a paper band ---- */
+.bz-section[data-bz-node="s13"]{padding-block:clamp(56px,6vw,88px)}
+[data-bz-node="s13-row"]{border:1px solid var(--line);background:#fff;align-items:stretch}
+[data-bz-node="s13-copy"]{display:flex;flex-direction:column;justify-content:center;padding:48px 38px}
+[data-bz-node="s13-media"]{min-height:420px;position:relative}
+[data-bz-node="s13-media"] .bz-block--image,[data-bz-node="s13-media"] .bz-container,[data-bz-node="s13-media"] .bz-figure{height:100%;margin:0;padding:0}
+[data-bz-node="s13-media"] img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+[data-bz-node="s13-h"] h2{font-size:var(--type-h2)}
+@media (max-width:1100px){[data-bz-node="s13-media"]{min-height:300px}[data-bz-node="s13-copy"]{padding:36px 28px}}
+@media (max-width:640px){[data-bz-node="s13-copy"]{padding:28px 22px}}
+
+/* Pause / Mute buttons for the background video (script.js adds them only once it is playing). */
+.bz-herobg-controls{position:absolute;right:auto;width:max-content;max-width:none;margin:0;left:clamp(12px,3.5vw,48px);bottom:clamp(12px,2.2vw,28px);z-index:2;display:flex;gap:4px}
+.bz-herobg-btn{appearance:none;display:grid;place-items:center;width:44px;height:44px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:#fff;cursor:pointer;opacity:.85;transition:opacity .18s ease,background-color .18s ease}
+.bz-herobg-btn:hover{opacity:1;background:rgba(0,0,0,.35)}
+.bz-herobg-btn:focus-visible{opacity:1;outline:2px solid #fff;outline-offset:2px;background:rgba(0,0,0,.35)}
+@media (prefers-reduced-motion:reduce){.bz-herobg-controls{display:none}}

@@ -887,5 +887,27 @@
       "utilityNav": null
     },
     "pageType": "Blog"
+  },
+  {
+    "slug": "home-copy",
+    "title": "Home (Copy)",
+    "description": "New and pre-owned International trucks, IC Bus, Hino and trailers from 11 locations serving South Florida and South Carolina. Parts, service, and financing!",
+    "path": "/home-copy",
+    "out": "home-copy/index.html",
+    "dir": "home-copy",
+    "status": "draft",
+    "seo": {
+      "ogImage": null,
+      "noindex": true,
+      "keywords": [
+        "International Trucks"
+      ]
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Home"
   }
 ]
