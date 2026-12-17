@@ -448,16 +448,6 @@
               "icon": null,
               "children": [
                 {
-                  "id": "item-49",
-                  "label": "International ",
-                  "type": "inventory",
-                  "ref": "showrooms?fvid=1013",
-                  "url": null,
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                },
-                {
                   "id": "item-50",
                   "label": "Hino",
                   "type": "inventory",
@@ -588,27 +578,6 @@
                   "url": "https://www.summittrailer.com/",
                   "newTab": true,
                   "showIcon": true,
-                  "icon": null,
-                  "children": []
-                }
-              ]
-            },
-            {
-              "id": "hn-trl-forklifts",
-              "label": "Shop Forklifts",
-              "type": "label",
-              "ref": null,
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": [
-                {
-                  "id": "item-62",
-                  "label": "Forklifts",
-                  "type": "inventory",
-                  "ref": "showrooms?fvid=1099",
-                  "url": null,
-                  "newTab": false,
                   "icon": null,
                   "children": []
                 }
