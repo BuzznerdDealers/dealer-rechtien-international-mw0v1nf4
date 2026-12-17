@@ -134,16 +134,6 @@
           "icon": null,
           "children": [
             {
-              "id": "nb-international",
-              "label": "International",
-              "type": "inventory",
-              "ref": "showrooms?fvid=1013",
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": []
-            },
-            {
               "id": "nb-hino",
               "label": "Hino Trucks",
               "type": "inventory",
@@ -201,16 +191,6 @@
               "label": "Dorsey Trailers",
               "type": "inventory",
               "ref": "showrooms?fvid=1060",
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": []
-            },
-            {
-              "id": "nb-navigator",
-              "label": "Navigator Forklifts",
-              "type": "inventory",
-              "ref": "showrooms?fvid=1099",
               "url": null,
               "newTab": false,
               "icon": null,
