@@ -104,7 +104,3 @@ body{background:#fff;color:var(--ink);font-weight:400;letter-spacing:0;-webkit-f
 .bz-herobg-btn:hover{opacity:1;background:rgba(0,0,0,.35)}
 .bz-herobg-btn:focus-visible{opacity:1;outline:2px solid #fff;outline-offset:2px;background:rgba(0,0,0,.35)}
 @media (prefers-reduced-motion:reduce){.bz-herobg-controls{display:none}}
-.bz-herobg-controls,
-.bz-herobg-btn {
-    display: none !important;
-}
