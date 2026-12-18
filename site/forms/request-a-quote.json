@@ -50,6 +50,48 @@
       "required": false
     },
     {
+      "id": "f-mxtb2eah1",
+      "type": "dropdown",
+      "label": "Location",
+      "required": true,
+      "options": [
+        {
+          "label": "Tampa, FL"
+        },
+        {
+          "label": "Davenport, FL"
+        },
+        {
+          "label": "Sarasota, FL"
+        },
+        {
+          "label": "Brooksville, FL"
+        },
+        {
+          "label": "Aftermarket  Tampa, FL"
+        }
+      ],
+      "width": "half"
+    },
+    {
+      "id": "f-mxtb5k742",
+      "type": "dropdown",
+      "label": "Department",
+      "required": false,
+      "options": [
+        {
+          "label": "Service & Repair"
+        },
+        {
+          "label": "Extended Service Contracts"
+        },
+        {
+          "label": "Parts Department"
+        }
+      ],
+      "width": "half"
+    },
+    {
       "id": "rq-trade",
       "type": "radio",
       "label": "Do you have a trade-in?",
@@ -102,5 +144,5 @@
       "contactName": ""
     }
   ],
-  "updatedAt": "2026-12-09T15:55:32.409Z"
+  "updatedAt": "2026-12-18T18:21:27.676Z"
 }
