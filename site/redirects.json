@@ -2427,6 +2427,156 @@
       "from": "/thank-you-for-your-commercial-interest",
       "to": "/contact",
       "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx520-sfa-6x4-77020-3htpaapt5tn216796",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/can-i-jump-start-a-semi-truck",
+      "to": "https://www.rechtien.com/service",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-mv607-refrigerated-van-33000-refrigerated-van-1hteummn2kh284343",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/truck-emergency-kit",
+      "to": "https://www.rechtien.com/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/how-big-are-semi-truck-trailers",
+      "to": "https://www.rechtien.com/blog/types-of-flatbed-trailers",
+      "statusCode": 301
+    },
+    {
+      "from": "/lease.asp",
+      "to": "https://www.rechtien.com/lease-rental",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-lonestar-80000-3hslgapr0kn330211",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-mv607-refrigerated-van-33000-refrigerated-van-1hteummn5kh298043",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2021-international-rh613-day-cab-72000-day-cab-3hsdxtznxmn367084",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/econ-light-meaning",
+      "to": "https://www.rechtien.com/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2025-international-hx620-sba-6x4-roll-off-66000-roll-off-3htpcszt7sn748174",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx620-sba-6x4-grapple-66000-grapple-3htpcapt9tn356666",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx520-sfa-6x4-dump-truck-77020-dump-truck-3htpaapt6tn217438",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations/fort-lauderdale/trucks-for-sale-fort-lauderdale",
+      "to": "https://www.rechtien.com/locations/ft-lauderdale",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2026-international-hx620-sba-6x4-cab-chassis-66000-cab-chassis-3htpcapt0tn294199",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations/fort-myers",
+      "to": "https://www.rechtien.com/locations/ft-myers",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/semi-truck-driver-salary",
+      "to": "https://www.rechtien.com/blog/what-does-otr-mean",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2023-international-cv515-sfa-4x4-dump-truck-23000-dump-truck-1htktswm0ph306166",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-lt625-day-cab-80000-day-cab-3hcdztzr2kl297727",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-lt625-6x4-tractor-80000-tractor-3hcdztzr1kl297248",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/can-i-jump-start-a-semi-truck/1000",
+      "to": "https://www.rechtien.com/service",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations/fort-pierce-center-spotlight",
+      "to": "https://www.rechtien.com/locations/ft-pierce",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-2027-international-hx620-sba-6x4-66000-3htpcapt4vn201106",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=770",
+      "statusCode": 301
+    },
+    {
+      "from": "/informacion-sobre-camiones/reconstruccion-diferencial",
+      "to": "https://www.rechtien.com/service",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck-information/truck-manufacturers-in-the-usa",
+      "to": "https://www.rechtien.com/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/how-to-clean-dpf-filter",
+      "to": "https://www.rechtien.com/service",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2019-international-lt625-tractor-80000-tractor-3hsdytzr9kn289331",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2020-international-mv607-box-truck-33000-box-truck-1hteummnxlh842683",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory/used-2018-international-lt625-6x4-day-cab-80000-day-cab-3hsdzapr2jn710437",
+      "to": "https://www.rechtien.com/store/inventory/truck?fvid=784",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-parts-tips/whats-def",
+      "to": "https://www.rechtien.com/parts",
+      "statusCode": 301
     }
   ]
 }
