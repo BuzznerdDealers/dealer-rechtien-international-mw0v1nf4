@@ -211,8 +211,8 @@
                 "height": 2000,
                 "alt": "East"
               },
-              "url": "/store/showrooms?fvid=1078",
-              "regions": "florida"
+              "regions": "florida",
+              "url": "/store/inventory/trailer?fvid=1266"
             },
             {
               "name": "Summit",
