@@ -41,6 +41,61 @@
               },
               "children": [
                 {
+                  "id": "hero-brands",
+                  "type": "row",
+                  "props": {
+                    "gap": 4,
+                    "align": "center",
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-brand-rt",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "hero-logo-rt",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/logos/rechtien.webp",
+                              "alt": "Rechtien International Trucks",
+                              "width": 840,
+                              "height": 152
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "hero-brand-cit",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "hero-logo-cit",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/logos/carolina-international-trucks.webp",
+                              "alt": "Carolina International Trucks",
+                              "width": 720,
+                              "height": 508
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
                   "id": "hero-h",
                   "type": "heading",
                   "props": {

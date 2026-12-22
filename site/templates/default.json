@@ -3,7 +3,7 @@
   "id": "default",
   "name": "Site template",
   "conditions": [{ "type": "entireSite", "ref": null }],
-  "css": "/* Logo sizes. The platform sets images inside blocks to height:auto, which beats the logo block's own height,\n   so the heights are stated here (same approach as the Homepage and Inventory templates). */\n[data-bz-node=\"logo\"] .bz-logo__img{height:40px;width:auto;max-width:none}\n[data-bz-node=\"footer-logo\"] .bz-logo__img{height:36px;width:auto;max-width:none}\n@media (max-width:640px){[data-bz-node=\"logo\"] .bz-logo__img{height:32px}}\n",
+  "css": "/* Logo sizes. The platform sets images inside blocks to height:auto, which beats the logo block's own height,\n   so the heights are stated here (same approach as the Homepage and Inventory templates). */\n[data-bz-node=\"logo\"] .bz-logo__img{height:24px;width:auto;max-width:none}\n[data-bz-node=\"footer-logo\"] .bz-logo__img{height:36px;width:auto;max-width:none}\n@media (max-width:640px){[data-bz-node=\"logo\"] .bz-logo__img{height:32px}}\n",
   "nodes": [
     {
       "id": "header",
@@ -19,7 +19,7 @@
               "id": "header-brand",
               "type": "column",
               "props": { "span": 3, "align": "center" },
-              "children": [{ "id": "logo", "type": "logo", "props": { "image": { "src": "/logos/rechtien-truck-group-logo-black.png", "alt": "International Rechtien International Trucks and Carolina International Trucks", "width": 1200, "height": 199 }, "url": "/", "height": 40 } }]
+              "children": [{ "id": "logo", "type": "logo", "props": { "image": { "src": "/logos/international-wordmark-black.png", "alt": "International", "width": 1000, "height": 101 }, "url": "/", "height": 24 } }]
             },
             {
               "id": "header-nav",
