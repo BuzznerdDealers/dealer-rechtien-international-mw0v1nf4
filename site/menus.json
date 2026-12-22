@@ -587,15 +587,19 @@
               "id": "item-69",
               "label": "Shop Forklifts",
               "type": "label",
-              "url": null,
               "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "item-70",
-                  "label": "Forklifts",
+                  "label": "Navigator Forklifts",
                   "type": "inventory",
-                  "url": null,
                   "ref": "showrooms?fvid=1099",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
                   "children": []
                 }
               ]
