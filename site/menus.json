@@ -564,7 +564,7 @@
                   "id": "item-60",
                   "label": "East Trailers",
                   "type": "inventory",
-                  "ref": "showrooms?fvid=1078",
+                  "ref": "inventory/trailer?fvid=1266",
                   "url": null,
                   "newTab": false,
                   "icon": null,
