@@ -663,6 +663,21 @@
                   "phone": "(239) 334-1000",
                   "phoneUrl": "tel:+12393341000",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Ft.%20Myers%2C%20FL%2033916"
+                },
+                {
+                  "name": "Charleston",
+                  "street": "2580 Oscar Johnson",
+                  "city": "Dr Charleston, SC 29405",
+                  "phone": "(843) 747-3040",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
+                  "phoneUrl": "tel:(843) 747-3040"
+                },
+                {
+                  "name": "Columbia",
+                  "street": "1619 Bluff Road",
+                  "city": "Columbia, SC 29201",
+                  "phone": "(803) 799-4923",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=1619%20Bluff%20Road%2C%20Columbia%2C%20SC%2C%2029201"
                 }
               ]
             }
