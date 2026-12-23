@@ -448,13 +448,19 @@
               "icon": null,
               "children": [
                 {
-                  "id": "item-50",
+                  "id": "item-71",
+                  "label": "International",
+                  "type": "inventory",
+                  "url": null,
+                  "ref": "/store/showrooms?fvid=1013",
+                  "children": []
+                },
+                {
+                  "id": "item-72",
                   "label": "Hino",
                   "type": "inventory",
-                  "ref": "showrooms?fvid=1021",
                   "url": null,
-                  "newTab": false,
-                  "icon": null,
+                  "ref": "showrooms?fvid=1021",
                   "children": []
                 }
               ]
