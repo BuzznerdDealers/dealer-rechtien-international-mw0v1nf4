@@ -663,21 +663,60 @@
                   "phone": "(239) 334-1000",
                   "phoneUrl": "tel:+12393341000",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=2761%20Edison%20Avenue%2C%20Ft.%20Myers%2C%20FL%2033916"
-                },
+                }
+              ]
+            },
+            {
+              "region": "South Carolina· 6 locations",
+              "intro": "Visit any Rechtien International Trucks and Carolina International Trucks location to talk through the International eMV Series.",
+              "locations": [
                 {
                   "name": "Charleston",
                   "street": "2580 Oscar Johnson",
                   "city": "Dr Charleston, SC 29405",
                   "phone": "(843) 747-3040",
-                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405",
-                  "phoneUrl": "tel:(843) 747-3040"
+                  "phoneUrl": "tel:(843) 747-3040",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=2580%20Oscar%20Johnson%2C%20Dr%20Charleston%2C%20SC%2C%2029405"
                 },
                 {
                   "name": "Columbia",
                   "street": "1619 Bluff Road",
                   "city": "Columbia, SC 29201",
                   "phone": "(803) 799-4923",
+                  "phoneUrl": "tel:(803) 799-4923",
                   "mapUrl": "https://www.google.com/maps/search/?api=1&query=1619%20Bluff%20Road%2C%20Columbia%2C%20SC%2C%2029201"
+                },
+                {
+                  "name": "Conway",
+                  "street": "299 East Cox Ferry Road",
+                  "city": "Conway, SC 29526",
+                  "phone": "(843) 438-3130",
+                  "phoneUrl": "tel:(843) 438-3130",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=299%20East%20Cox%20Ferry%20Road%2C%20Conway%2C%20SC%2C%2029526"
+                },
+                {
+                  "name": "Florence",
+                  "street": "350 E Campground Rd",
+                  "city": "Florence, SC 29506",
+                  "phone": "(843) 468-9560",
+                  "phoneUrl": "tel:(843) 468-9560",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=350%20E%20Campground%20Rd%2C%20Florence%2C%20SC%2C%2029506"
+                },
+                {
+                  "name": "Greenville",
+                  "street": "1501 Whitehorse Rd",
+                  "city": "Greenville, SC 29605",
+                  "phone": "(864) 335-0440",
+                  "phoneUrl": "tel:(864) 335-0440",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=1501%20Whitehorse%20Rd%2C%20Greenville%2C%20SC%2C%2029605"
+                },
+                {
+                  "name": "Greer",
+                  "street": "2520 Hwy 14 S",
+                  "city": "Greer, SC 29650",
+                  "phone": "(864) 848-0050",
+                  "phoneUrl": "tel:(864) 848-0050",
+                  "mapUrl": "https://www.google.com/maps/search/?api=1&query=2520%20Hwy%2014%20S%2C%20Greer%2C%20SC%2C%2029650"
                 }
               ]
             }
