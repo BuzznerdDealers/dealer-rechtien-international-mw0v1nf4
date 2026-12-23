@@ -451,16 +451,20 @@
                   "id": "item-71",
                   "label": "International",
                   "type": "inventory",
+                  "ref": "showrooms?fvid=1013",
                   "url": null,
-                  "ref": "/store/showrooms?fvid=1013",
+                  "newTab": false,
+                  "icon": null,
                   "children": []
                 },
                 {
                   "id": "item-72",
                   "label": "Hino",
                   "type": "inventory",
-                  "url": null,
                   "ref": "showrooms?fvid=1021",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
                   "children": []
                 }
               ]
