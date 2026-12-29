@@ -1031,6 +1031,45 @@
                   }
                 },
                 {
+                  "id": "image-2",
+                  "type": "image",
+                  "props": {
+                    "width": "full",
+                    "image": {
+                      "src": "https://vendure.buzznerdrv.com/assets/source/a6/fleetrite-launch-assets_linkedin-banner-opt-2.jpg_1024_-1xoxar_.png",
+                      "alt": "Fleetrite"
+                    }
+                  }
+                },
+                {
+                  "id": "video",
+                  "type": "video",
+                  "props": {
+                    "width": "full",
+                    "video": {
+                      "src": "https://youtu.be/JCVBR2pJLjU?si=Cnmlh8AwmKMpxbyx"
+                    }
+                  }
+                },
+                {
+                  "id": "text",
+                  "type": "text",
+                  "props": {
+                    "align": "center",
+                    "width": "full",
+                    "text": "We are your one-stop solution for truck & bus parts. We have parts for all makes & models. For your convenience, 24/7 online parts ordering is available on Rechtien.com and through the all-new Fleetrite.com. No need to call multiple distributors—order everything online through our eCommerce stores!\n\n"
+                  }
+                },
+                {
+                  "id": "near-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "FLEETRITE SPECIAL DISCOUNTED PRICING ONLY AVAILABLE TO ACCOUNT HOLDERS AND ONLY ON ONLINE ORDERS - REGISTER ON FLEETRITE TODAY!",
+                    "headingLevel": 4,
+                    "align": "center"
+                  }
+                },
+                {
                   "id": "fleetrite-cta",
                   "type": "buttons",
                   "props": {
@@ -1074,7 +1113,7 @@
               },
               "children": [
                 {
-                  "id": "near-h",
+                  "id": "heading",
                   "type": "heading",
                   "props": {
                     "text": "Never far from the help you need.",
@@ -1189,7 +1228,7 @@
                   }
                 },
                 {
-                  "id": "inv-a-h",
+                  "id": "heading-2",
                   "type": "heading",
                   "props": {
                     "text": "Rechtien International Trucks and Carolina International Trucks · South Carolina",
