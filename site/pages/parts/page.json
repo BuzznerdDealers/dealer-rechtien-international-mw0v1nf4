@@ -1086,7 +1086,7 @@
                           "id": "spacer-2",
                           "type": "spacer",
                           "props": {
-                            "size": 6
+                            "size": 10
                           }
                         },
                         {
